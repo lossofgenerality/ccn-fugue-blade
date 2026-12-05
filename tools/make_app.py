@@ -14,8 +14,9 @@ html = (ROOT / "tools/app_template.html").read_text()
 html = (html.replace("__CATALOGUE__", json.dumps(cat, ensure_ascii=False))
             .replace("__GORIN__", json.dumps(gorin, ensure_ascii=False))
             .replace("__UPDATED__", updated))
-(ROOT / "index.html").write_text(html)
 h = hashlib.sha256(html.encode()).hexdigest()[:10]
+html = html.replace("__RELEASE__", "fugueblade-" + h)   # the page knows its own release, for the Update button
+(ROOT / "index.html").write_text(html)
 sw = (ROOT / "tools/sw_template.js").read_text().replace("__VERSION__", "fugueblade-" + h)
 (ROOT / "sw.js").write_text(sw)
 print("built index.html and sw.js", h, updated)

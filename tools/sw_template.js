@@ -15,6 +15,7 @@ self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
+  if (url.searchParams.has('fb-net')) return;   // the Update button's checks: the network only
   if (req.mode === 'navigate') {            // the app page: network first, cache when offline
     e.respondWith(fetch(req).then((res) => { const copy = res.clone(); caches.open(VERSION).then((c) => c.put(req, copy)); return res; })
       .catch(() => caches.match(req).then((hit) => hit || caches.match('./index.html'))));

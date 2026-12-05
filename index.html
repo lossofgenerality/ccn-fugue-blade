@@ -35,7 +35,12 @@ header.top{position:sticky;top:0;z-index:20;background:var(--ink);color:#F3EFE6;
 nav.tabs{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
 nav.tabs button{background:transparent;border:0;color:#F3EFE6;opacity:.75;font:500 14px var(--sans);padding:8px 12px;border-radius:8px;cursor:pointer}
 nav.tabs button.on{opacity:1;background:rgba(255,255,255,.12)}
-#installBtn{display:none;background:var(--accent);color:#fff;border:0;border-radius:8px;padding:8px 12px;font:600 13px var(--sans);cursor:pointer}
+.appbtns{display:flex;gap:6px}
+.appbtns button{background:transparent;color:#F3EFE6;border:1px solid rgba(255,255,255,.35);border-radius:8px;padding:7px 12px;font:600 13px var(--sans);cursor:pointer}
+.appbtns button:hover{border-color:#fff}
+.appbtns button.new,#installBtn.offer{background:var(--accent);border-color:var(--accent);color:#fff}
+.upd-say{position:fixed;z-index:100;top:calc(12px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);margin:0;max-width:min(92vw,560px);white-space:pre-line;background:#1f1c17;color:#F3EFE6;padding:10px 16px;border-radius:10px;font:14px/1.45 var(--sans);box-shadow:0 6px 24px rgba(0,0,0,.25);cursor:pointer}
+.upd-say[hidden]{display:none}
 main{max-width:1180px;margin:0 auto;padding:18px 16px 60px}
 section.view{display:none} section.view.on{display:block}
 h1,h2,h3{font-family:var(--serif);font-weight:600;margin:.2em 0 .4em}
@@ -111,7 +116,7 @@ a{color:var(--accent2)}
     <button data-v="gorin">五輪書</button>
     <button data-v="about">About</button>
   </nav>
-  <button id="installBtn">Install</button>
+  <div class="appbtns"><button id="installBtn" type="button" title="Install Fugue Blade as an app on this device">Install</button><button id="updateBtn" type="button" title="Fetch the newest release; your place and settings are kept">Update</button></div>
 </header>
 <main>
 <section class="view on" id="v-library">
@@ -194,7 +199,7 @@ a{color:var(--accent2)}
     <p><b>The Art of Fugue.</b> Bach's notes are in the public domain. The scores are engraved with LilyPond from the Mutopia Project's sources, which follow the Bach-Gesellschaft edition (Breitkopf &amp; Härtel, 1885) and which their typesetters placed in the public domain (Contrapunctus I typeset by Pierre-Luc Gauthier; the rest by Arnaud Gossart). Playback uses the recorded instruments of CCN's Fugue Composer: Salamander Grand Piano V3 by Alexander Holm, CC BY 3.0; harpsichord and pipe organ (VCSL) and strings (VSCO 2 CE) by Versilian Studios, CC0. Playback follows the notes; the highlighted page is an estimate.</p>
     <p><b>The Fugue Blade.</b> © Computational Classnotes, CC BY-NC-SA 4.0. Story, layout and lettering by CCN; Hoshino's art made with an image model from CCN's own drawings.</p>
     <p><b>五輪書.</b> Miyamoto Musashi's text is in the public domain. The Japanese is transcribed from 宮本武蔵遺蹟顕彰会 編『宮本武蔵』(金港堂書籍, 1909), National Diet Library Digital Collections, open on the internet; page images are shown from the Library's IIIF service. We transcribed all five scrolls by eye (pp. 146–236), and the English is our own translation. Transcription and translation © Computational Classnotes, CC BY-NC-SA 4.0; each transcribed page carries this notice. Proofreading against the page images continues.</p>
-    <p class="muted">Last updated: 5 December 2026, 22:07 UTC</p>
+    <p class="muted">Last updated: 5 December 2026, 22:21 UTC · <span id="appVersion"></span></p>
   </div>
 </section>
 </main>
@@ -336,11 +341,76 @@ $("gDir").onclick = e => { const d = e.target.dataset.d; if (!d) return; $("gDir
 let fs = 19; const setFs = () => document.documentElement.style.setProperty("--fs", fs + "px");
 $("gSmaller").onclick = () => { fs = Math.max(14, fs - 1); setFs(); }; $("gLarger").onclick = () => { fs = Math.min(30, fs + 1); setFs(); };
 
-/* ---------- install / offline ---------- */
-let deferred = null;
-addEventListener("beforeinstallprompt", e => { e.preventDefault(); deferred = e; $("installBtn").style.display = "inline-block"; });
-$("installBtn").onclick = async () => { if (deferred) { deferred.prompt(); await deferred.userChoice; deferred = null; $("installBtn").style.display = "none"; } };
-if ("serviceWorker" in navigator && location.protocol === "https:" && !/claudeusercontent|claude\.ai/.test(location.host)) navigator.serviceWorker.register("sw.js").catch(() => {});
+/* ---------- install / update / offline (as in Fugue Composer's app/release_v002.js; common/app-delivery.md) ----------
+   Install: the browser's own offer where there is one; otherwise the steps for the device; "Installed ✓" when installed.
+   Update: on a click, replaces the app's files with the newest release (the cache is emptied, the service worker
+   re-registered, the page reloaded); offline nothing is changed; never while music plays. It also looks for a new
+   release on opening, on coming back to the screen and every half hour, and then shows "Update now". The release
+   compared is VERSION in sw.js, stamped by tools/make_app.py. Your place in the books (local storage) is kept. */
+const RELEASE = "fugueblade-66e40236d8", NET = "fb-net", FROM = "fugueblade-update-from", SITE = new URL("./", location.href).href;
+const swOK = "serviceWorker" in navigator && isSecureContext && !/claudeusercontent|claude\.ai/.test(location.host);
+let deferred = null, newer = "", told = "", justUpdated = null;
+let sayEl = null;
+function say(text, ms = 4500) {
+  if (!sayEl) { sayEl = document.createElement("p"); sayEl.className = "upd-say"; sayEl.setAttribute("role", "status"); sayEl.setAttribute("aria-live", "polite");
+    sayEl.onclick = () => { sayEl.hidden = true; }; document.body.append(sayEl); }
+  sayEl.textContent = text; sayEl.hidden = false; clearTimeout(say.t); say.t = setTimeout(() => { sayEl.hidden = true; }, ms);
+}
+const installed = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+const versionLine = (v = RELEASE) => "release " + v.replace("fugueblade-", "");
+function paintApp() {
+  $("installBtn").textContent = installed() ? "Installed ✓" : "Install"; $("installBtn").classList.toggle("offer", !!deferred);
+  $("updateBtn").textContent = newer ? "Update now" : "Update"; $("updateBtn").classList.toggle("new", !!newer);
+  $("appVersion").textContent = versionLine();
+}
+function installHelp() {
+  const ua = navigator.userAgent, ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  if (ios) return "On iPhone and iPad: tap Share (the square with an arrow), then Add to Home Screen, then Add.";
+  if (/SamsungBrowser/.test(ua)) return "In Samsung Internet: tap ≡, then Add page to, then Home screen.";
+  if (/Firefox/.test(ua) && /Android/.test(ua)) return "In Firefox: tap ⋮, then Install (or Add to Home screen).";
+  if (/Safari/.test(ua) && !/Chrome|Chromium|Edg/.test(ua)) return "In Safari on a Mac: File, then Add to Dock.";
+  if (/Android/.test(ua)) return "In Chrome: tap ⋮, then Install app (or Add to Home screen).";
+  return "In Chrome or Edge: click the install icon at the right of the address bar, or ⋮, then Cast, save and share, then Install page as app.";
+}
+addEventListener("beforeinstallprompt", e => { e.preventDefault(); deferred = e; paintApp(); });
+addEventListener("appinstalled", () => { deferred = null; say("Fugue Blade is installed: look for it among your apps."); paintApp(); });
+$("installBtn").onclick = async () => {
+  if (installed()) return say("Fugue Blade is already installed: this is the app.");
+  if (deferred) { deferred.prompt(); const r = await deferred.userChoice.catch(() => null); deferred = null; paintApp(); if (r && r.outcome === "accepted") say("Installing Fugue Blade…"); return; }
+  say(installHelp(), 12000);
+};
+if (/[?&]reinstall=/.test(location.search)) {
+  try { justUpdated = sessionStorage.getItem(FROM) || ""; sessionStorage.removeItem(FROM); } catch (e) { justUpdated = ""; }
+  history.replaceState(null, "", location.pathname + location.hash);
+}
+$("updateBtn").onclick = async () => {
+  if (location.protocol === "file:") return say("Updating needs the app's web address.");
+  if (P) return say("Music is playing: stop it first, then update.");
+  say("Updating…", 15000);
+  try { const r = await fetch(location.pathname + "?" + NET + "=" + Date.now(), { cache: "no-store" }); if (!r.ok) throw new Error(String(r.status)); }
+  catch (e) { return say("No connection: the app was not changed. Try again online."); }
+  const own = [location.href.split(/[?#]/)[0], SITE, SITE + "index.html", SITE + "sw.js", SITE + "manifest.webmanifest"];
+  try { for (const k of await caches.keys()) if (k.startsWith("fugueblade-")) await caches.delete(k); } catch (e) { /* no caches */ }
+  try { const regs = await navigator.serviceWorker?.getRegistrations?.(); for (const r of regs || []) if (r.scope.startsWith(SITE)) await r.unregister(); } catch (e) { /* none */ }
+  await Promise.all(own.map(u => fetch(u, { cache: "reload" }).catch(() => {})));
+  try { sessionStorage.setItem(FROM, RELEASE); } catch (e) { /* private mode */ }
+  location.replace(location.pathname + "?reinstall=" + Date.now() + location.hash);
+};
+async function checkRelease() {
+  if (location.protocol === "file:" || !navigator.onLine) return;
+  try {
+    const v = await (await fetch(SITE + "sw.js?" + NET + "=" + Date.now(), { cache: "no-store" })).text();
+    const b = /const VERSION = '([^']+)'/.exec(v)?.[1] || "";
+    newer = b && b !== RELEASE && !RELEASE.startsWith("__") ? b : ""; paintApp();
+    if (newer && told !== newer && justUpdated === null) { told = newer; say(`A new release is ready (${versionLine(newer)}).\nClick Update now.`, 8000); }
+    if (swOK) (await navigator.serviceWorker.getRegistration(SITE))?.update().catch(() => {});
+  } catch (e) { /* offline: nothing to say */ }
+}
+if (justUpdated !== null) say(`Updated · ${versionLine()}\n${!justUpdated || justUpdated === RELEASE ? "Already the newest" : "Was " + versionLine(justUpdated)}`, 6000);
+if (swOK) navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).catch(() => {});
+paintApp(); checkRelease();
+document.addEventListener("visibilitychange", () => { if (!document.hidden) checkRelease(); });
+setInterval(checkRelease, 30 * 60 * 1000);
 
 show((location.hash || "#library").slice(1).replace(/[^a-z]/g, "") || "library");
 </script>

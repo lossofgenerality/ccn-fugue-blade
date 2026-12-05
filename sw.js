@@ -1,7 +1,7 @@
 /* Fugue Blade service worker: keeps the app working offline.
    VERSION is set by tools/make_app.py from the app's content, so installed copies update by themselves.
    © Computational Classnotes · CC BY-NC-SA 4.0 */
-const VERSION = 'fugueblade-20c3116fb8';
+const VERSION = 'fugueblade-66e40236d8';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png',
   './icon-maskable-512.png', './apple-touch-icon.png', './favicon-32.png', './samples/manifest.json'];
 self.addEventListener('install', (e) => {
@@ -15,6 +15,7 @@ self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
+  if (url.searchParams.has('fb-net')) return;   // the Update button's checks: the network only
   if (req.mode === 'navigate') {            // the app page: network first, cache when offline
     e.respondWith(fetch(req).then((res) => { const copy = res.clone(); caches.open(VERSION).then((c) => c.put(req, copy)); return res; })
       .catch(() => caches.match(req).then((hit) => hit || caches.match('./index.html'))));
