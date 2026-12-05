@@ -99,7 +99,7 @@ pages.append(PAGE('Ch. 1 · 1', G("'b a' 1.3fr 'c c' 150px 'e d' 1.2fr/1fr 1.2fr
   P('b', '', IMG('hoshino-eyes.png', 'left:-150px;top:0;width:470px;height:100%;object-fit:cover;object-position:60% 50%') + B('Four bars. One subject.<br>And every voice must answer it.', 'left:6px;bottom:34px;width:178px;padding:14px 16px;font-size:15px', 'tr', '主題は四小節。')) +
   P('c', '', N('The subject 主題 · alto · D minor', 'right:8px;top:6px;font-size:12.5px') + staff(SUBJECT) + X('ボォォン', 'the organ', 'left:10px;top:4px;transform:rotate(-5deg)', 's')) +
   P('d', 'speed', IMG('hoshino-kiri-ink.png', 'left:-4px;top:40px;width:300px') + X('ザンッ', '', 'right:14px;top:30px', 'l v') + X('', 'ZAN!', 'right:12px;top:6px', 's') + N('<b>Kiri-oroshi 切り下ろし</b>: the downward cut, on the first note.', 'left:8px;bottom:8px;right:8px;font-size:12.5px')) +
-  P('e', 'dots gr', C('mochi-surprise', 150, 'left:-12px;bottom:-6px') + C('onigiri-think', 130, 'right:-8px;bottom:-6px', 'flipx') + B('Nya! She cuts on the beat!', 'left:4px;top:8px;width:150px;padding:10px 12px;font-size:14px', 'tl', '拍で斬った！') + B('Only the strong beats. Watch for the leaps.', 'right:4px;top:118px;width:138px;padding:10px 12px;font-size:13px', 'tr'))
+  P('e', 'dots gr', C('mochi-surprise', 150, 'left:-12px;bottom:-6px') + C('onigiri-think', 130, 'right:-8px;bottom:-6px', 'flipx') + B('She cuts on the beat. Naturally.', 'left:4px;top:8px;width:150px;padding:10px 12px;font-size:14px', 'tl', '拍で斬る。当然か。') + B('Only the strong beats. Watch for the leaps.', 'right:4px;top:118px;width:138px;padding:10px 12px;font-size:13px', 'tr'))
 ), '— 1 —'))
 
 # Page 2: the bow
@@ -113,7 +113,7 @@ pages.append(PAGE('Ch. 1 · 2 The bow', G("'a a' 200px 'c b' 1fr 'c d' 170px/1fr
 # Page 3: the drawing cut
 pages.append(PAGE('Ch. 1 · 3 Nukitsuke', G("'a b' 1.2fr 'a c' 1fr 'd d' 150px/1.35fr 1fr",
   P('a', 'spd', IMG('pose-2.3-nukitsuke.jpg', 'left:-60px;top:0;height:100%') + X('シャッ', 'shaa', 'right:8px;bottom:70px', 'xl v') + N('<b>Nukitsuke 抜き付け</b>: the drawing cut.', 'left:8px;bottom:8px;width:200px;font-size:13px')) +
-  P('b', 'tn', C('onigiri-sing', 150, 'left:50%;bottom:-8px;transform:translateX(-50%)') + B('And the soprano answers, a fifth higher!', 'left:6px;top:8px;width:170px;padding:10px;font-size:13px', 'tl', 'ソプラノが答える！')) +
+  P('b', 'tn', C('onigiri-sing', 150, 'left:50%;bottom:-8px;transform:translateX(-50%)') + B('And the soprano answers, a fifth higher.', 'left:6px;top:8px;width:170px;padding:10px;font-size:13px', 'tl', 'ソプラノが答える。')) +
   P('c', 'focus', structure(11, 7, spread=.7, pad='46px') + X('ニョキッ', 'sprout', 'left:8px;top:6px', '') + N('Where her foot lands, something grows.', 'right:6px;bottom:8px;width:150px;font-size:12px')) +
   P('d', '', N('The answer 答唱 · soprano · A minor', 'right:8px;top:6px;font-size:12.5px') + staff(ANSWER, flat=False) + X('ボォン', '', 'left:10px;top:4px;transform:rotate(-5deg)', 's'))
 ), '— 3 —'))
@@ -123,16 +123,16 @@ pages.append(PAGE('Ch. 1 · 4 Growth', G("'a a' 1.15fr 'c b' 1fr 'd b' 1fr/1fr 1
   P('a', 'night', structure(5, 14, 600, 330, spread=1.4, glow=True) + N('One branch for each voice.<br><b>声ごとに枝が一本。</b>', 'right:8px;top:8px;font-size:12.5px', 'inv') + X('グン グン', 'grow, grow', 'left:10px;top:10px', 's')) +
   P('b', '', IMG('pose-2.4-jodan.jpg', 'left:50%;top:-8px;height:108%;transform:translateX(-50%)') + B('Each voice grows its own branch.', 'left:6px;bottom:24px;width:150px;padding:10px;font-size:13.5px', 'tr', '<b>Jōdan 上段</b>')) +
   P('c', 'tn', C('onigiri-think', 170, 'right:0;bottom:-6px', 'flipx') + B('Every note is a sphere. The long notes are the big ones.', 'left:6px;top:8px;width:150px;padding:10px;font-size:12.5px', 'tr')) +
-  P('d', 'spdv', structure(8, 6, 300, 260, spread=.6) + C('mochi-jump', 120, 'left:30px;top:6px') + B('Nya! It’s a staircase!', 'right:6px;top:10px;width:118px;padding:8px;font-size:13px', 'tl'))
+  P('d', 'spdv', structure(8, 6, 300, 260, spread=.6) + C('mochi-jump', 120, 'left:30px;top:6px') + B('A staircase. How considerate.', 'right:6px;top:10px;width:118px;padding:8px;font-size:13px', 'tl'))
 ), '— 4 —'))
 
 # Page 5: mischief
 pages.append(PAGE('Ch. 1 · 5 Mischief', G("'b a' 1fr 'c c' 150px 'e d' 1.1fr/1fr 1.1fr",
   P('a', '', structure(8, 6, 300, 260, spread=.6) + C('mochi-run', 120, 'left:20px;top:30px') + '<svg viewBox="0 0 60 60" style="right:30px;bottom:30px;width:44px"><circle cx="30" cy="30" r="22" fill="url(#dot)" stroke="#111" stroke-width="3"/></svg>' + X('コロコロ', 'roll, roll', 'right:14px;top:10px', 's')) +
-  P('b', 'tn2', C('onigiri-surprise', 140, 'left:50%;bottom:-10px;transform:translateX(-50%)') + B('Mochi, no!', 'left:6px;top:8px;width:110px;padding:8px;font-size:14px', 'tr')) +
+  P('b', 'tn2', C('onigiri-surprise', 140, 'left:50%;bottom:-10px;transform:translateX(-50%)') + B('Mochi. Don’t.', 'left:6px;top:8px;width:110px;padding:8px;font-size:14px', 'tr')) +
   P('c', '', N('A wrong note: a C♯ where a D should be.', 'right:8px;top:6px;font-size:12.5px') + staff(WRONG, crooked=3) + X('ブッ', 'bwomp', 'left:12px;top:6px;transform:rotate(-8deg)', 's')) +
   P('d', 'spd', IMG('hoshino-kesa-ink.png', 'left:0;top:30px;width:320px') + B('Mochi. That one was not in the score.', 'right:6px;top:8px;width:160px;padding:10px;font-size:13px', 'tl', '楽譜にない音です。') + Q('役に立ぬ事をせざる事', 'Do nothing that is of no use.', 'right:6px;bottom:8px;width:170px')) +
-  P('e', 'dots gr', C('mochi-heart', 170, 'left:50%;bottom:-10px;transform:translateX(-50%)') + B('It sounded lonely…', 'left:8px;top:10px;width:140px;padding:8px;font-size:14px', 'tr', 'さみしそうだったの…'))
+  P('e', 'dots gr', C('mochi-heart', 170, 'left:50%;bottom:-10px;transform:translateX(-50%)') + B('It looked lonely up there.', 'left:8px;top:10px;width:140px;padding:8px;font-size:14px', 'tr', '寂しそうだった。'))
 ), '— 5 —'))
 
 # Page 6: stretto
@@ -154,8 +154,8 @@ pages.append(PAGE('Ch. 1 · 7 Cadence', G("'b a' 1.2fr 'd c' 1fr/1fr 1fr",
 pages.append(PAGE('Ch. 1 · 8 The lesson', G("'a b' 1.4fr 'a c' 1fr 'l l' 110px/1.15fr 1fr",
   P('a', '', IMG('pose-2.10-with-creatures.jpg', 'left:50%;top:-10px;height:106%;transform:translateX(-50%)') + C('mochi-wave', 120, 'right:0;bottom:6px') + C('onigiri-wave', 110, 'right:100px;bottom:6px', 'flipx')) +
   P('b', 'tn', B('A fugue is one idea, answered by every voice.<br>Tomorrow, you two write the subject.', 'left:8px;top:16px;right:8px;padding:22px 18px;font-size:14px', 'tr', '明日は君たちが主題を書く番。') + Q('千日の稽古を鍛とし、万日の稽古を錬とす', 'A thousand days of practice to forge; ten thousand days to refine.', 'left:10px;right:10px;bottom:10px')) +
-  P('c', 'focus', C('both-hop', 250, 'left:50%;bottom:-6px;transform:translateX(-50%)') + X('にゃっ！', 'nya!', 'right:10px;top:8px', 'l')) +
-  P('l', 'bare', L('<b>Lesson 1.</b> A fugue begins with a <b>subject</b> in one voice. Another voice gives the <b>answer</b>, a fifth higher. When the voices crowd in together it is a <b>stretto</b>, and the ending is a <b>cadence</b>. <i>Next: Chapter 2 · The Answer 答唱.</i>', 'inset:0'))
+  P('c', 'focus', C('both-friends', 250, 'left:50%;bottom:-6px;transform:translateX(-50%)') + X('やれやれ', 'here we go', 'right:10px;top:8px', '')) +
+  P('l', 'bare', L('<b>Notes on the form, 1.</b> A fugue begins with a <b>subject</b> in one voice. Another voice gives the <b>answer</b>, a fifth higher. When the voices crowd in together it is a <b>stretto</b>, and the ending is a <b>cadence</b>. <i>Next: Chapter 2 · The Answer 答唱.</i>', 'inset:0'))
 ), '— 8 —'))
 
 extra = '''html,body{overflow:visible;height:auto;background:#1a1a1a}
@@ -184,6 +184,7 @@ extra = '''html,body{overflow:visible;height:auto;background:#1a1a1a}
 .qt{position:absolute;z-index:9;color:#111;background:#fff;border:2px solid #111;box-shadow:3px 3px 0 #111;padding:6px 9px}
 .qt .j{font:900 14px/1.4 var(--jpm);letter-spacing:.04em}.qt .e{font:italic 700 12px/1.3 Georgia,serif;margin-top:2px}.qt .s{font:700 9.5px var(--jp);color:#555;margin-top:3px;text-align:right}
 .qt.cv{background:rgba(255,255,255,.9)}
+.lesson::before{content:'覚\\A書';white-space:pre;writing-mode:horizontal-tb;line-height:1.25;padding:6px 3px}
 '''
 html = f'''<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>フーガの剣 The Fugue Blade · Chapter 1 · Computational Classnotes</title><style>{css}{extra}</style></head><body>{poses}{DEFS}

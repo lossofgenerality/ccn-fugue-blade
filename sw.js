@@ -1,7 +1,7 @@
 /* Fugue Blade service worker: keeps the app working offline.
    VERSION is set by tools/make_app.py from the app's content, so installed copies update by themselves.
    © Computational Classnotes · CC BY-NC-SA 4.0 */
-const VERSION = 'fugueblade-87b5ca79eb';
+const VERSION = 'fugueblade-20c3116fb8';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png',
   './icon-maskable-512.png', './apple-touch-icon.png', './favicon-32.png', './samples/manifest.json'];
 self.addEventListener('install', (e) => {
