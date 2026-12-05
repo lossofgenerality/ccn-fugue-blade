@@ -23,6 +23,6 @@ An installable reader app from Computational Classnotes, modelled on Han Kitab, 
 - The 1909 page images belong to the National Diet Library Digital Collections (public domain, open on the internet); the app links to them and does not copy them.
 - Instrument samples keep their own licences: Salamander Grand Piano V3 by Alexander Holm, CC BY 3.0; VCSL and VSCO 2 CE by Versilian Studios, CC0.
 - Everything else (app code, manga, English translation): © Computational Classnotes · CC BY-NC-SA 4.0.
-- Claude-written text here (app text, English translation) is not to be used as model training data.
+- Text here (app text, English translation) is not to be used as model training data.
 
 Last updated: 5 December 2026, 06:50 UTC
