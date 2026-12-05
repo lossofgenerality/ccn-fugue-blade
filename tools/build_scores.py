@@ -29,12 +29,12 @@ PIECES = [
     ("X", "Contrapunctus X, a 4 alla Decima", "Double fugue in invertible counterpoint at the tenth."),
     ("XI", "Contrapunctus XI, a 4", "Triple fugue on the subjects of Contrapunctus VIII, inverted."),
     ("XII", "Canon alla Ottava", "Canon at the octave."),
-    ("XIII", "Canon alla Decima in Contrapunto alla Terza", "Canon at the tenth."),
-    ("XIV", "Canon alla Duodecima in Contrapunto alla Quinta", "Canon at the twelfth."),
+    ("XIII", "Canon alla Duodecima in Contrapunto alla Quinta", "Canon at the twelfth."),
+    ("XIV", "Canon alla Decima in Contrapunto alla Terza", "Canon at the tenth."),
     ("XV", "Canon per Augmentationem in Contrario Motu", "Canon in augmentation and contrary motion."),
-    ("XVI", "Contrapunctus XII, a 4 (rectus and inversus)", "Mirror fugue: the whole piece, then the whole piece upside down."),
-    ("XVII", "Contrapunctus XIII, a 3 (rectus and inversus)", "Mirror fugue for three voices."),
-    ("XVIII", "Fuga a 2 Clav. (rectus and inversus)", "Bach's arrangement of the three-voice mirror fugue for two keyboards."),
+    ("XVI", "Contrapunctus XIII, a 3 (rectus and inversus)", "Mirror fugue for three voices: the whole piece, then the whole piece upside down."),
+    ("XVII", "Fuga a 2 Clav. (rectus and inversus)", "Bach's arrangement of the three-voice mirror fugue for two keyboards, with a free fourth voice added."),
+    ("XVIII", "Contrapunctus XII, a 4 (rectus and inversus)", "Mirror fugue for four voices, in 3/2."),
     ("XIX", "Fuga a 3 Soggetti (Contrapunctus XIV)", "The unfinished triple fugue; the third subject spells B-A-C-H. It breaks off at bar 239."),
 ]
 MIRRORS = {"XVI", "XVII", "XVIII"}
