@@ -1,0 +1,173 @@
+[
+ {
+  "id": "I",
+  "title": "Contrapunctus I",
+  "note": "Simple fugue on the main subject, in its original form.",
+  "pages": 8,
+  "voices": 4,
+  "seconds": 156,
+  "notes": 898
+ },
+ {
+  "id": "II",
+  "title": "Contrapunctus II",
+  "note": "Simple fugue; the subject in dotted rhythm.",
+  "pages": 4,
+  "voices": 4,
+  "seconds": 175,
+  "notes": 1078
+ },
+ {
+  "id": "III",
+  "title": "Contrapunctus III",
+  "note": "Simple fugue on the subject inverted.",
+  "pages": 3,
+  "voices": 4,
+  "seconds": 150,
+  "notes": 1053
+ },
+ {
+  "id": "IV",
+  "title": "Contrapunctus IV",
+  "note": "Simple fugue on the inverted subject, with long episodes.",
+  "pages": 5,
+  "voices": 4,
+  "seconds": 276,
+  "notes": 1803
+ },
+ {
+  "id": "V",
+  "title": "Contrapunctus V",
+  "note": "Counter-fugue: the subject and its inversion answer each other.",
+  "pages": 3,
+  "voices": 4,
+  "seconds": 182,
+  "notes": 1246
+ },
+ {
+  "id": "VI",
+  "title": "Contrapunctus VI, a 4 in Stylo Francese",
+  "note": "Counter-fugue with the subject in diminution, in French overture style.",
+  "pages": 7,
+  "voices": 4,
+  "seconds": 211,
+  "notes": 1684
+ },
+ {
+  "id": "VII",
+  "title": "Contrapunctus VII, a 4 per Augmentationem et Diminutionem",
+  "note": "Counter-fugue in augmentation and diminution.",
+  "pages": 4,
+  "voices": 4,
+  "seconds": 225,
+  "notes": 1525
+ },
+ {
+  "id": "VIII",
+  "title": "Contrapunctus VIII, a 3",
+  "note": "Triple fugue for three voices.",
+  "pages": 7,
+  "voices": 3,
+  "seconds": 450,
+  "notes": 2682
+ },
+ {
+  "id": "IX",
+  "title": "Contrapunctus IX, a 4 alla Duodecima",
+  "note": "Double fugue in invertible counterpoint at the twelfth.",
+  "pages": 5,
+  "voices": 4,
+  "seconds": 284,
+  "notes": 1691
+ },
+ {
+  "id": "X",
+  "title": "Contrapunctus X, a 4 alla Decima",
+  "note": "Double fugue in invertible counterpoint at the tenth.",
+  "pages": 5,
+  "voices": 4,
+  "seconds": 261,
+  "notes": 1728
+ },
+ {
+  "id": "XI",
+  "title": "Contrapunctus XI, a 4",
+  "note": "Triple fugue on the subjects of Contrapunctus VIII, inverted.",
+  "pages": 7,
+  "voices": 4,
+  "seconds": 491,
+  "notes": 3037
+ },
+ {
+  "id": "XII",
+  "title": "Canon alla Ottava",
+  "note": "Canon at the octave.",
+  "pages": 3,
+  "voices": 2,
+  "seconds": 268,
+  "notes": 2310
+ },
+ {
+  "id": "XIII",
+  "title": "Canon alla Decima in Contrapunto alla Terza",
+  "note": "Canon at the tenth.",
+  "pages": 2,
+  "voices": 2,
+  "seconds": 232,
+  "notes": 1897
+ },
+ {
+  "id": "XIV",
+  "title": "Canon alla Duodecima in Contrapunto alla Quinta",
+  "note": "Canon at the twelfth.",
+  "pages": 4,
+  "voices": 2,
+  "seconds": 268,
+  "notes": 1397
+ },
+ {
+  "id": "XV",
+  "title": "Canon per Augmentationem in Contrario Motu",
+  "note": "Canon in augmentation and contrary motion.",
+  "pages": 4,
+  "voices": 2,
+  "seconds": 262,
+  "notes": 1374
+ },
+ {
+  "id": "XVI",
+  "title": "Contrapunctus XII, a 4 (rectus and inversus)",
+  "note": "Mirror fugue: the whole piece, then the whole piece upside down.",
+  "pages": 6,
+  "voices": 6,
+  "seconds": 312,
+  "notes": 2318
+ },
+ {
+  "id": "XVII",
+  "title": "Contrapunctus XIII, a 3 (rectus and inversus)",
+  "note": "Mirror fugue for three voices.",
+  "pages": 9,
+  "voices": 8,
+  "seconds": 310,
+  "notes": 3278
+ },
+ {
+  "id": "XVIII",
+  "title": "Fuga a 2 Clav. (rectus and inversus)",
+  "note": "Bach's arrangement of the three-voice mirror fugue for two keyboards.",
+  "pages": 6,
+  "voices": 8,
+  "seconds": 290,
+  "notes": 2040
+ },
+ {
+  "id": "XIX",
+  "title": "Fuga a 3 Soggetti (Contrapunctus XIV)",
+  "note": "The unfinished triple fugue; the third subject spells B-A-C-H. It breaks off at bar 239.",
+  "pages": 8,
+  "voices": 4,
+  "seconds": 478,
+  "notes": 2620
+ }
+]

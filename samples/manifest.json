@@ -1,0 +1,805 @@
+{
+"sampleRate": 44100,
+"instruments": {
+"harpsichord": {
+"label": "Harpsichord (French)",
+"sustain": false,
+"layers": {
+"main": {
+"26": {
+"file": "harpsichord/26.mp3",
+"source": "Harpsi2_Normal_D0_rr1_Main.wav",
+"seconds": 4.0
+},
+"32": {
+"file": "harpsichord/32.mp3",
+"source": "Harpsi2_Normal_G#0_rr1_Main.wav",
+"seconds": 4.0
+},
+"34": {
+"file": "harpsichord/34.mp3",
+"source": "Harpsi2_Normal_A#0_rr1_Main.wav",
+"seconds": 4.0
+},
+"36": {
+"file": "harpsichord/36.mp3",
+"source": "Harpsi2_Normal_C1_rr1_Main.wav",
+"seconds": 4.0
+},
+"38": {
+"file": "harpsichord/38.mp3",
+"source": "Harpsi2_Normal_D1_rr1_Main.wav",
+"seconds": 4.0
+},
+"40": {
+"file": "harpsichord/40.mp3",
+"source": "Harpsi2_Normal_E1_rr1_Main.wav",
+"seconds": 4.0
+},
+"42": {
+"file": "harpsichord/42.mp3",
+"source": "Harpsi2_Normal_F#1_rr1_Main.wav",
+"seconds": 4.0
+},
+"44": {
+"file": "harpsichord/44.mp3",
+"source": "Harpsi2_Normal_G#1_rr1_Main.wav",
+"seconds": 4.0
+},
+"46": {
+"file": "harpsichord/46.mp3",
+"source": "Harpsi2_Normal_A#1_rr1_Main.wav",
+"seconds": 4.0
+},
+"48": {
+"file": "harpsichord/48.mp3",
+"source": "Harpsi2_Normal_C2_rr1_Main.wav",
+"seconds": 4.0
+},
+"50": {
+"file": "harpsichord/50.mp3",
+"source": "Harpsi2_Normal_D2_rr1_Main.wav",
+"seconds": 4.0
+},
+"52": {
+"file": "harpsichord/52.mp3",
+"source": "Harpsi2_Normal_E2_rr1_Main.wav",
+"seconds": 4.0
+},
+"54": {
+"file": "harpsichord/54.mp3",
+"source": "Harpsi2_Normal_F#2_rr1_Main.wav",
+"seconds": 4.0
+},
+"56": {
+"file": "harpsichord/56.mp3",
+"source": "Harpsi2_Normal_G#2_rr1_Main.wav",
+"seconds": 4.0
+},
+"58": {
+"file": "harpsichord/58.mp3",
+"source": "Harpsi2_Normal_A#2_rr1_Main.wav",
+"seconds": 4.0
+},
+"60": {
+"file": "harpsichord/60.mp3",
+"source": "Harpsi2_Normal_C3_rr1_Main.wav",
+"seconds": 4.0
+},
+"62": {
+"file": "harpsichord/62.mp3",
+"source": "Harpsi2_Normal_D3_rr1_Main.wav",
+"seconds": 4.0
+},
+"64": {
+"file": "harpsichord/64.mp3",
+"source": "Harpsi2_Normal_E3_rr1_Main.wav",
+"seconds": 4.0
+},
+"66": {
+"file": "harpsichord/66.mp3",
+"source": "Harpsi2_Normal_F#3_rr1_Main.wav",
+"seconds": 4.0
+},
+"68": {
+"file": "harpsichord/68.mp3",
+"source": "Harpsi2_Normal_G#3_rr1_Main.wav",
+"seconds": 4.0
+},
+"70": {
+"file": "harpsichord/70.mp3",
+"source": "Harpsi2_Normal_A#3_rr1_Main.wav",
+"seconds": 4.0
+},
+"72": {
+"file": "harpsichord/72.mp3",
+"source": "Harpsi2_Normal_C4_rr1_Main.wav",
+"seconds": 4.0
+},
+"74": {
+"file": "harpsichord/74.mp3",
+"source": "Harpsi2_Normal_D4_rr1_Main.wav",
+"seconds": 4.0
+},
+"76": {
+"file": "harpsichord/76.mp3",
+"source": "Harpsi2_Normal_E4_rr1_Main.wav",
+"seconds": 4.0
+},
+"78": {
+"file": "harpsichord/78.mp3",
+"source": "Harpsi2_Normal_F#4_rr1_Main.wav",
+"seconds": 4.0
+},
+"80": {
+"file": "harpsichord/80.mp3",
+"source": "Harpsi2_Normal_G#4_rr1_Main.wav",
+"seconds": 4.0
+},
+"82": {
+"file": "harpsichord/82.mp3",
+"source": "Harpsi2_Normal_A#4_rr1_Main.wav",
+"seconds": 4.0
+},
+"84": {
+"file": "harpsichord/84.mp3",
+"source": "Harpsi2_Normal_C5_rr1_Main.wav",
+"seconds": 4.0
+}
+}
+}
+},
+"organ": {
+"label": "Pipe organ (principal)",
+"sustain": true,
+"layers": {
+"main": {
+"24": {
+"file": "organ/24.mp3",
+"source": "Rode_Man3Open_C1.wav",
+"seconds": 6.0
+},
+"27": {
+"file": "organ/27.mp3",
+"source": "Rode_Man3Open_D#1.wav",
+"seconds": 6.0
+},
+"30": {
+"file": "organ/30.mp3",
+"source": "Rode_Man3Open_F#1.wav",
+"seconds": 6.0
+},
+"33": {
+"file": "organ/33.mp3",
+"source": "Rode_Man3Open_A1.wav",
+"seconds": 6.0
+},
+"36": {
+"file": "organ/36.mp3",
+"source": "Rode_Man3Open_C2.wav",
+"seconds": 6.0
+},
+"39": {
+"file": "organ/39.mp3",
+"source": "Rode_Man3Open_D#2.wav",
+"seconds": 6.0
+},
+"42": {
+"file": "organ/42.mp3",
+"source": "Rode_Man3Open_F#2.wav",
+"seconds": 6.0
+},
+"45": {
+"file": "organ/45.mp3",
+"source": "Rode_Man3Open_A2.wav",
+"seconds": 6.0
+},
+"48": {
+"file": "organ/48.mp3",
+"source": "Rode_Man3Open_C3.wav",
+"seconds": 6.0
+},
+"51": {
+"file": "organ/51.mp3",
+"source": "Rode_Man3Open_D#3.wav",
+"seconds": 6.0
+},
+"54": {
+"file": "organ/54.mp3",
+"source": "Rode_Man3Open_F#3.wav",
+"seconds": 6.0
+},
+"57": {
+"file": "organ/57.mp3",
+"source": "Rode_Man3Open_A3.wav",
+"seconds": 6.0
+},
+"60": {
+"file": "organ/60.mp3",
+"source": "Rode_Man3Open_C4.wav",
+"seconds": 6.0
+},
+"63": {
+"file": "organ/63.mp3",
+"source": "Rode_Man3Open_D#4.wav",
+"seconds": 6.0
+},
+"66": {
+"file": "organ/66.mp3",
+"source": "Rode_Man3Open_F#4.wav",
+"seconds": 6.0
+},
+"69": {
+"file": "organ/69.mp3",
+"source": "Rode_Man3Open_A4.wav",
+"seconds": 6.0
+},
+"72": {
+"file": "organ/72.mp3",
+"source": "Rode_Man3Open_C5.wav",
+"seconds": 6.0
+},
+"75": {
+"file": "organ/75.mp3",
+"source": "Rode_Man3Open_D#5.wav",
+"seconds": 6.0
+},
+"78": {
+"file": "organ/78.mp3",
+"source": "Rode_Man3Open_F#5.wav",
+"seconds": 6.0
+},
+"81": {
+"file": "organ/81.mp3",
+"source": "Rode_Man3Open_A5.wav",
+"seconds": 6.0
+},
+"84": {
+"file": "organ/84.mp3",
+"source": "Rode_Man3Open_C6.wav",
+"seconds": 6.0
+}
+}
+}
+},
+"piano": {
+"label": "Grand piano (Salamander)",
+"sustain": false,
+"layers": {
+"p": {
+"21": {
+"file": "piano/21_p.mp3",
+"source": "A0v7.flac",
+"seconds": 7.0
+},
+"24": {
+"file": "piano/24_p.mp3",
+"source": "C1v7.flac",
+"seconds": 7.0
+},
+"27": {
+"file": "piano/27_p.mp3",
+"source": "D#1v7.flac",
+"seconds": 7.0
+},
+"30": {
+"file": "piano/30_p.mp3",
+"source": "F#1v7.flac",
+"seconds": 7.0
+},
+"33": {
+"file": "piano/33_p.mp3",
+"source": "A1v7.flac",
+"seconds": 7.0
+},
+"36": {
+"file": "piano/36_p.mp3",
+"source": "C2v7.flac",
+"seconds": 7.0
+},
+"39": {
+"file": "piano/39_p.mp3",
+"source": "D#2v7.flac",
+"seconds": 7.0
+},
+"42": {
+"file": "piano/42_p.mp3",
+"source": "F#2v7.flac",
+"seconds": 7.0
+},
+"45": {
+"file": "piano/45_p.mp3",
+"source": "A2v7.flac",
+"seconds": 7.0
+},
+"48": {
+"file": "piano/48_p.mp3",
+"source": "C3v7.flac",
+"seconds": 7.0
+},
+"51": {
+"file": "piano/51_p.mp3",
+"source": "D#3v7.flac",
+"seconds": 7.0
+},
+"54": {
+"file": "piano/54_p.mp3",
+"source": "F#3v7.flac",
+"seconds": 7.0
+},
+"57": {
+"file": "piano/57_p.mp3",
+"source": "A3v7.flac",
+"seconds": 7.0
+},
+"60": {
+"file": "piano/60_p.mp3",
+"source": "C4v7.flac",
+"seconds": 7.0
+},
+"63": {
+"file": "piano/63_p.mp3",
+"source": "D#4v7.flac",
+"seconds": 7.0
+},
+"66": {
+"file": "piano/66_p.mp3",
+"source": "F#4v7.flac",
+"seconds": 7.0
+},
+"69": {
+"file": "piano/69_p.mp3",
+"source": "A4v7.flac",
+"seconds": 7.0
+},
+"72": {
+"file": "piano/72_p.mp3",
+"source": "C5v7.flac",
+"seconds": 7.0
+},
+"75": {
+"file": "piano/75_p.mp3",
+"source": "D#5v7.flac",
+"seconds": 7.0
+},
+"78": {
+"file": "piano/78_p.mp3",
+"source": "F#5v7.flac",
+"seconds": 7.0
+},
+"81": {
+"file": "piano/81_p.mp3",
+"source": "A5v7.flac",
+"seconds": 7.0
+},
+"84": {
+"file": "piano/84_p.mp3",
+"source": "C6v7.flac",
+"seconds": 6.152
+},
+"87": {
+"file": "piano/87_p.mp3",
+"source": "D#6v7.flac",
+"seconds": 6.673
+},
+"90": {
+"file": "piano/90_p.mp3",
+"source": "F#6v7.flac",
+"seconds": 6.137
+},
+"93": {
+"file": "piano/93_p.mp3",
+"source": "A6v7.flac",
+"seconds": 6.763
+},
+"96": {
+"file": "piano/96_p.mp3",
+"source": "C7v7.flac",
+"seconds": 4.39
+},
+"99": {
+"file": "piano/99_p.mp3",
+"source": "D#7v7.flac",
+"seconds": 4.786
+},
+"102": {
+"file": "piano/102_p.mp3",
+"source": "F#7v7.flac",
+"seconds": 4.6
+},
+"105": {
+"file": "piano/105_p.mp3",
+"source": "A7v7.flac",
+"seconds": 3.582
+},
+"108": {
+"file": "piano/108_p.mp3",
+"source": "C8v7.flac",
+"seconds": 3.58
+}
+},
+"f": {
+"21": {
+"file": "piano/21_f.mp3",
+"source": "A0v12.flac",
+"seconds": 7.0
+},
+"24": {
+"file": "piano/24_f.mp3",
+"source": "C1v12.flac",
+"seconds": 7.0
+},
+"27": {
+"file": "piano/27_f.mp3",
+"source": "D#1v12.flac",
+"seconds": 7.0
+},
+"30": {
+"file": "piano/30_f.mp3",
+"source": "F#1v12.flac",
+"seconds": 7.0
+},
+"33": {
+"file": "piano/33_f.mp3",
+"source": "A1v12.flac",
+"seconds": 7.0
+},
+"36": {
+"file": "piano/36_f.mp3",
+"source": "C2v12.flac",
+"seconds": 7.0
+},
+"39": {
+"file": "piano/39_f.mp3",
+"source": "D#2v12.flac",
+"seconds": 7.0
+},
+"42": {
+"file": "piano/42_f.mp3",
+"source": "F#2v12.flac",
+"seconds": 7.0
+},
+"45": {
+"file": "piano/45_f.mp3",
+"source": "A2v12.flac",
+"seconds": 7.0
+},
+"48": {
+"file": "piano/48_f.mp3",
+"source": "C3v12.flac",
+"seconds": 7.0
+},
+"51": {
+"file": "piano/51_f.mp3",
+"source": "D#3v12.flac",
+"seconds": 7.0
+},
+"54": {
+"file": "piano/54_f.mp3",
+"source": "F#3v12.flac",
+"seconds": 7.0
+},
+"57": {
+"file": "piano/57_f.mp3",
+"source": "A3v12.flac",
+"seconds": 7.0
+},
+"60": {
+"file": "piano/60_f.mp3",
+"source": "C4v12.flac",
+"seconds": 7.0
+},
+"63": {
+"file": "piano/63_f.mp3",
+"source": "D#4v12.flac",
+"seconds": 7.0
+},
+"66": {
+"file": "piano/66_f.mp3",
+"source": "F#4v12.flac",
+"seconds": 7.0
+},
+"69": {
+"file": "piano/69_f.mp3",
+"source": "A4v12.flac",
+"seconds": 7.0
+},
+"72": {
+"file": "piano/72_f.mp3",
+"source": "C5v12.flac",
+"seconds": 7.0
+},
+"75": {
+"file": "piano/75_f.mp3",
+"source": "D#5v12.flac",
+"seconds": 7.0
+},
+"78": {
+"file": "piano/78_f.mp3",
+"source": "F#5v12.flac",
+"seconds": 7.0
+},
+"81": {
+"file": "piano/81_f.mp3",
+"source": "A5v12.flac",
+"seconds": 7.0
+},
+"84": {
+"file": "piano/84_f.mp3",
+"source": "C6v12.flac",
+"seconds": 6.247
+},
+"87": {
+"file": "piano/87_f.mp3",
+"source": "D#6v12.flac",
+"seconds": 6.813
+},
+"90": {
+"file": "piano/90_f.mp3",
+"source": "F#6v12.flac",
+"seconds": 6.124
+},
+"93": {
+"file": "piano/93_f.mp3",
+"source": "A6v12.flac",
+"seconds": 6.724
+},
+"96": {
+"file": "piano/96_f.mp3",
+"source": "C7v12.flac",
+"seconds": 4.479
+},
+"99": {
+"file": "piano/99_f.mp3",
+"source": "D#7v12.flac",
+"seconds": 5.026
+},
+"102": {
+"file": "piano/102_f.mp3",
+"source": "F#7v12.flac",
+"seconds": 4.786
+},
+"105": {
+"file": "piano/105_f.mp3",
+"source": "A7v12.flac",
+"seconds": 3.766
+},
+"108": {
+"file": "piano/108_f.mp3",
+"source": "C8v12.flac",
+"seconds": 3.59
+}
+}
+}
+},
+"violin": {
+"label": "Solo violin",
+"sustain": true,
+"layers": {
+"main": {
+"55": {
+"file": "violin/55.mp3",
+"source": "LLVln_ArcoVib_G3_f.wav",
+"seconds": 6.0
+},
+"57": {
+"file": "violin/57.mp3",
+"source": "LLVln_ArcoVib_A3_f.wav",
+"seconds": 6.0
+},
+"60": {
+"file": "violin/60.mp3",
+"source": "LLVln_ArcoVib_C4_f.wav",
+"seconds": 6.0
+},
+"64": {
+"file": "violin/64.mp3",
+"source": "LLVln_ArcoVib_E4_f.wav",
+"seconds": 6.0
+},
+"67": {
+"file": "violin/67.mp3",
+"source": "LLVln_ArcoVib_G4_f.wav",
+"seconds": 6.0
+},
+"69": {
+"file": "violin/69.mp3",
+"source": "LLVln_ArcoVib_A4_f.wav",
+"seconds": 6.0
+},
+"72": {
+"file": "violin/72.mp3",
+"source": "LLVln_ArcoVib_C5_f.wav",
+"seconds": 6.0
+},
+"76": {
+"file": "violin/76.mp3",
+"source": "LLVln_ArcoVib_E5_f.wav",
+"seconds": 6.0
+},
+"79": {
+"file": "violin/79.mp3",
+"source": "LLVln_ArcoVib_G5_f.wav",
+"seconds": 6.0
+},
+"81": {
+"file": "violin/81.mp3",
+"source": "LLVln_ArcoVib_A5_f.wav",
+"seconds": 6.0
+},
+"84": {
+"file": "violin/84.mp3",
+"source": "LLVln_ArcoVib_C6_f.wav",
+"seconds": 6.0
+},
+"88": {
+"file": "violin/88.mp3",
+"source": "LLVln_ArcoVib_E6_f.wav",
+"seconds": 6.0
+},
+"91": {
+"file": "violin/91.mp3",
+"source": "LLVln_ArcoVib_G6_f.wav",
+"seconds": 6.0
+},
+"93": {
+"file": "violin/93.mp3",
+"source": "LLVln_ArcoVib_A6_f.wav",
+"seconds": 6.0
+},
+"96": {
+"file": "violin/96.mp3",
+"source": "LLVln_ArcoVib_C7_f.wav",
+"seconds": 6.0
+}
+}
+}
+},
+"viola": {
+"label": "Violas",
+"sustain": true,
+"layers": {
+"main": {
+"48": {
+"file": "viola/48.mp3",
+"source": "ViolaEns_susvib_C2_v2_1.wav",
+"seconds": 6.0
+},
+"50": {
+"file": "viola/50.mp3",
+"source": "ViolaEns_susvib_D2_v2_1.wav",
+"seconds": 6.0
+},
+"52": {
+"file": "viola/52.mp3",
+"source": "ViolaEns_susvib_E2_v2_1.wav",
+"seconds": 6.0
+},
+"55": {
+"file": "viola/55.mp3",
+"source": "ViolaEns_susvib_G2_v2_1.wav",
+"seconds": 6.0
+},
+"59": {
+"file": "viola/59.mp3",
+"source": "ViolaEns_susvib_B2_v2_1.wav",
+"seconds": 6.0
+},
+"62": {
+"file": "viola/62.mp3",
+"source": "ViolaEns_susvib_D3_v2_1.wav",
+"seconds": 6.0
+},
+"65": {
+"file": "viola/65.mp3",
+"source": "ViolaEns_susvib_F3_v2_1.wav",
+"seconds": 6.0
+},
+"69": {
+"file": "viola/69.mp3",
+"source": "ViolaEns_susvib_A3_v2_1.wav",
+"seconds": 6.0
+},
+"72": {
+"file": "viola/72.mp3",
+"source": "ViolaEns_susvib_C4_v2_1.wav",
+"seconds": 6.0
+},
+"76": {
+"file": "viola/76.mp3",
+"source": "ViolaEns_susvib_E4_v2_1.wav",
+"seconds": 6.0
+},
+"79": {
+"file": "viola/79.mp3",
+"source": "ViolaEns_susvib_G4_v2_1.wav",
+"seconds": 6.0
+},
+"83": {
+"file": "viola/83.mp3",
+"source": "ViolaEns_susvib_B4_v2_1.wav",
+"seconds": 6.0
+},
+"86": {
+"file": "viola/86.mp3",
+"source": "ViolaEns_susvib_D5_v2_1.wav",
+"seconds": 6.0
+}
+}
+}
+},
+"cello": {
+"label": "Cellos",
+"sustain": true,
+"layers": {
+"main": {
+"36": {
+"file": "cello/36.mp3",
+"source": "susvib_C1_v3_1.wav",
+"seconds": 6.0
+},
+"40": {
+"file": "cello/40.mp3",
+"source": "susvib_E1_v3_1.wav",
+"seconds": 6.0
+},
+"43": {
+"file": "cello/43.mp3",
+"source": "susvib_G1_v3_1.wav",
+"seconds": 6.0
+},
+"47": {
+"file": "cello/47.mp3",
+"source": "susvib_B1_v3_1.wav",
+"seconds": 6.0
+},
+"50": {
+"file": "cello/50.mp3",
+"source": "susvib_D2_v3_1.wav",
+"seconds": 6.0
+},
+"53": {
+"file": "cello/53.mp3",
+"source": "susvib_F2_v3_1.wav",
+"seconds": 6.0
+},
+"57": {
+"file": "cello/57.mp3",
+"source": "susvib_A2_v3_1.wav",
+"seconds": 6.0
+},
+"60": {
+"file": "cello/60.mp3",
+"source": "susvib_C3_v3_1.wav",
+"seconds": 6.0
+},
+"64": {
+"file": "cello/64.mp3",
+"source": "susvib_E3_v3_1.wav",
+"seconds": 6.0
+},
+"67": {
+"file": "cello/67.mp3",
+"source": "susvib_G3_v3_1.wav",
+"seconds": 6.0
+},
+"71": {
+"file": "cello/71.mp3",
+"source": "susvib_B3_v3_1.wav",
+"seconds": 6.0
+},
+"74": {
+"file": "cello/74.mp3",
+"source": "susvib_D4_v3_1.wav",
+"seconds": 6.0
+},
+"77": {
+"file": "cello/77.mp3",
+"source": "susvib_F4_v3_1.wav",
+"seconds": 6.0
+}
+}
+}
+}
+}
+}

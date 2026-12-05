@@ -1,0 +1,38 @@
+{
+ "title": "五輪書 · The Book of Five Rings",
+ "author": "宮本武蔵 Miyamoto Musashi (1584–1645), written 1643–1645",
+ "source": {
+  "label": "宮本武蔵遺蹟顕彰会 編『宮本武蔵』金港堂書籍, 1909, 第九章「五輪書」 pp. 146–",
+  "ndl": "https://dl.ndl.go.jp/pid/992019/1/97",
+  "iiif": "https://dl.ndl.go.jp/api/iiif/992019/",
+  "note": "Japanese transcribed by us from the 1909 printing (public domain, National Diet Library Digital Collections, open on the internet). Old character forms and the printing's punctuation are kept. English: our own translation, CC BY-NC-SA 4.0. Draft: being proofread against the facsimile."
+ },
+ "books": [
+  {"id": "jo", "ja": "序", "en": "Preface", "passages": [
+   {"frame": 97, "page": 146,
+    "ja": "兵法の道二天一流と號し數年鍛錬の事初て書物に書き顯はさんと思ふ、時に寛永二十年十月上旬の頃、九州肥後の地巖殿山に上り天を拜し觀音を禮し佛前に向ひ、生國播磨の武士新免武藏藤原玄信年つもりて六十、",
+    "en": "For many years I have trained in the way of strategy that I call Niten Ichi-ryū, the school of two heavens as one, and now for the first time I mean to set it down in writing. It is early in the tenth month of Kan'ei 20 (late 1643). I have climbed Mount Iwato in Higo, in Kyūshū, to bow to heaven, pay reverence to Kannon and stand before the Buddha. I am Shinmen Musashi Fujiwara no Genshin, a warrior born in Harima, and my years have piled up to sixty."},
+   {"frame": 97, "page": 146,
+    "ja": "我若年のむかしより、兵法の道に心をかけ、十三歳にして初て勝負を爲す、その相手新當流の有馬喜兵衞といふ兵法者に打勝ち、十六歳にして但馬國秋山といふ强力の兵法者に打勝ち、廿一歳にして都に上り、天下の兵法者に逢ひて、數度の勝負を決すといへども、勝利を得ずといふことなし、その後國々所々に至り、諸流の兵法者に行逢ひ、六十餘度まで勝負すといへども、一度もその利を失はず、その程年十三より二十八九までのことなり、",
+    "en": "From my youth my heart was set on the way of strategy. At thirteen I fought my first duel, and beat a swordsman of the Shintō school named Arima Kihei. At sixteen I beat a strong swordsman called Akiyama, from Tajima. At twenty-one I went up to the capital, met swordsmen from all over the land and fought them many times, and there was no bout I did not win. After that I went from province to province, met swordsmen of every school, and fought more than sixty times without once losing the advantage. All this was between the ages of thirteen and twenty-eight or twenty-nine."},
+   {"frame": 97, "page": 147,
+    "ja": "三十を越えて跡をおもひ見るに、兵法至極して勝つにはあらず、おのづから道の器用ありて、天理を離れざるが故か、又は他流の兵法不足なる所にや、その後猶も深き道理を得んと朝鍛夕錬して見れば、おのづから兵法の道にあふこと、我五十歳のころなり、",
+    "en": "Past thirty, I looked back and saw that I had not won because I had mastered strategy. Perhaps I had some natural gift for the way and never strayed from the order of heaven; or perhaps the other schools fell short. After that I forged in the morning and refined in the evening, to reach a deeper principle, and it was around the age of fifty that I found I had come, of itself, to meet the way of strategy."},
+   {"frame": 98, "page": 148,
+    "ja": "それより以來は尋ね入るべき道なくして、光陰をおくる、兵法の利にまかせて、諸藝諸能の道となせば、萬事に於て我に師匠なし、今この書を作るといへども、佛法儒道の古語をもからず、軍記軍法の古きことをも用ゐず、この一流の見立實の心をあらはすこと、天道と觀世音とを鏡として、十月十日の夜寅の一點に筆を把りて書き初るものなり、",
+    "en": "Since then I have had no further way to search for, and the days and nights have passed. When I let the principle of strategy lead me into the other arts and crafts, I have needed no teacher in anything. In writing this book I borrow no old sayings from Buddhism or Confucianism, and I use nothing from the old war chronicles or military manuals. To show the outlook and the true heart of this school, with the way of heaven and Kannon as my mirror, I take up the brush and begin on the night of the tenth day of the tenth month, at the first stroke of the hour of the tiger (about four in the morning)."}
+  ]},
+  {"id": "chi", "ja": "地の巻", "en": "The Earth Scroll", "passages": [
+   {"frame": 98, "page": 148,
+    "ja": "夫兵法と云事武家の法也、將たる者はとりわき此法を行なひ、卒たる者も此道を知るべき事なり、今世の中に兵法の道慥に辨まへたるといふ武士なし、",
+    "en": "Strategy is the craft of the warrior house. Those who lead must above all practise it, and those in the ranks should know this way too. Yet in the world today there is no warrior who can truly say he understands the way of strategy."}
+  ]}
+ ],
+ "quoted": [
+  {"ja": "物ごとにつき、拍子ハ有ものなれども", "en": "In all things there is rhythm.", "where": "地の巻, 拍子の事", "manga": 0},
+  {"ja": "役に立ぬ事をせざる事", "en": "Do nothing that is of no use.", "where": "地の巻, the ninth rule", "manga": 5},
+  {"ja": "観の目つよく、見の目よわく", "en": "See into things strongly; merely look at them lightly.", "where": "水の巻, 目付", "manga": 6},
+  {"ja": "空なる事におゐても、拍子ハあり", "en": "Even in emptiness there is rhythm.", "where": "地の巻, 拍子の事", "manga": 7},
+  {"ja": "千日の稽古を鍛とし、万日の稽古を錬とす", "en": "A thousand days of practice to forge; ten thousand days to refine.", "where": "水の巻, closing", "manga": 8}
+ ]
+}
