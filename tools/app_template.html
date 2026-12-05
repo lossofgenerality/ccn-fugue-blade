@@ -89,6 +89,9 @@ p{line-height:1.55}
 .en{font-family:var(--serif);font-size:var(--fs);line-height:1.6}
 .vert .ja{writing-mode:vertical-rl;max-height:24em;overflow-x:auto;line-height:2.1}
 .src{font:12px var(--sans);color:var(--muted);margin-top:6px}
+.copy{font:11px var(--sans);color:var(--muted);margin-top:2px}
+.colophon .ja,.colophon .en{white-space:pre-line;font-size:calc(var(--fs) - 1px);color:var(--muted)}
+.vert .colophon .ja{white-space:normal}
 .src a{color:var(--accent2)}
 .bookh{font-family:var(--ja);font-size:24px;margin:22px 0 4px;color:var(--accent)}
 .quote{display:grid;grid-template-columns:1fr 1fr auto;gap:14px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
@@ -177,6 +180,7 @@ a{color:var(--accent2)}
     <div class="seg" id="gMode"><button data-m="both" class="on">日本語 + English</button><button data-m="ja">日本語</button><button data-m="en">English</button></div>
     <div class="seg" id="gDir"><button data-d="h" class="on">横書き</button><button data-d="v">縦書き</button></div>
     <div class="seg"><button id="gSmaller">A−</button><button id="gLarger">A+</button></div>
+    <div class="seg" id="gBooks"></div>
   </div>
   <div id="gText"></div>
   <h3 style="margin-top:30px">Quoted in The Fugue Blade</h3>
@@ -189,7 +193,7 @@ a{color:var(--accent2)}
   <div class="card">
     <p><b>The Art of Fugue.</b> Bach's notes are in the public domain. The scores are engraved with LilyPond from the Mutopia Project's sources, which follow the Bach-Gesellschaft edition (Breitkopf &amp; Härtel, 1885) and which their typesetters placed in the public domain (Contrapunctus I typeset by Pierre-Luc Gauthier; the rest by Arnaud Gossart). Playback uses the recorded instruments of CCN's Fugue Composer: Salamander Grand Piano V3 by Alexander Holm, CC BY 3.0; harpsichord and pipe organ (VCSL) and strings (VSCO 2 CE) by Versilian Studios, CC0. Playback follows the notes; the highlighted page is an estimate.</p>
     <p><b>The Fugue Blade.</b> © Computational Classnotes, CC BY-NC-SA 4.0. Story, layout and lettering by CCN; Hoshino's art made with an image model from CCN's own drawings.</p>
-    <p><b>五輪書.</b> Miyamoto Musashi's text is in the public domain. The Japanese is transcribed from 宮本武蔵遺蹟顕彰会 編『宮本武蔵』(金港堂書籍, 1909), National Diet Library Digital Collections, open on the internet; page images are shown from the Library's IIIF service. The English is our own translation, CC BY-NC-SA 4.0. The transcription is a draft being proofread against the page images.</p>
+    <p><b>五輪書.</b> Miyamoto Musashi's text is in the public domain. The Japanese is transcribed from 宮本武蔵遺蹟顕彰会 編『宮本武蔵』(金港堂書籍, 1909), National Diet Library Digital Collections, open on the internet; page images are shown from the Library's IIIF service. We transcribed all five scrolls by eye (pp. 146–236), and the English is our own translation. Transcription and translation © Computational Classnotes, CC BY-NC-SA 4.0; each transcribed page carries this notice. Proofreading against the page images continues.</p>
     <p class="muted">Last updated: __UPDATED__</p>
   </div>
 </section>
@@ -319,8 +323,11 @@ document.addEventListener("keydown", e => { if (!$("v-manga").classList.contains
 const esc = s => s.replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
 $("gAuthor").textContent = GORIN.author;
 const iiif = f => `${GORIN.source.iiif}R${String(f).padStart(7, "0")}/full/1600,/0/default.jpg`;
-$("gText").innerHTML = GORIN.books.map(b => `<div class="bookh">${b.ja} <span style="font:500 15px var(--sans);color:var(--muted)">${b.en}</span></div>` +
-  b.passages.map(p => `<div class="passage"><div class="ja">${esc(p.ja)}<div class="src">1909 printing p. ${p.page} · <a href="${iiif(p.frame)}" target="_blank" rel="noopener">page image</a> · <a href="https://dl.ndl.go.jp/pid/992019/1/${p.frame}" target="_blank" rel="noopener">NDL viewer</a></div></div><div class="en">${esc(p.en)}</div></div>`).join("")).join("");
+const pages = p => p.pageEnd && p.pageEnd !== p.page ? `pp. ${p.page}–${p.pageEnd}` : `p. ${p.page}`;
+$("gBooks").innerHTML = GORIN.books.map(b => `<button data-b="${b.id}">${b.ja.replace(/の巻$/, "")}</button>`).join("");
+$("gBooks").onclick = e => { const b = e.target.dataset.b; if (b) $("gb-" + b).scrollIntoView({behavior: "smooth"}); };
+$("gText").innerHTML = GORIN.books.map(b => `<div class="bookh" id="gb-${b.id}" style="scroll-margin-top:70px">${b.ja} <span style="font:500 15px var(--sans);color:var(--muted)">${b.en}</span></div>` +
+  b.passages.map(p => `<div class="passage${p.kind ? " " + p.kind : ""}"><div class="ja">${esc(p.ja)}<div class="src">1909 printing ${pages(p)} · <a href="${iiif(p.frame)}" target="_blank" rel="noopener">page image</a> · <a href="https://dl.ndl.go.jp/pid/992019/1/${p.frame}" target="_blank" rel="noopener">NDL viewer</a></div><div class="copy">${GORIN.copyright}</div></div><div class="en">${esc(p.en)}<div class="copy">${GORIN.copyright}</div></div></div>`).join("")).join("");
 $("gQuotes").innerHTML = GORIN.quoted.map(q => `<div class="quote"><div class="ja">「${esc(q.ja)}」<div class="src">${q.where}</div></div><div class="en">“${esc(q.en)}”</div><a data-p="${q.manga}">${q.manga ? "Manga page " + q.manga : "Manga cover"} →</a></div>`).join("");
 $("gQuotes").onclick = e => { if (e.target.dataset.p != null) { show("manga"); mangaGo(+e.target.dataset.p); } };
 $("gSource").innerHTML = `Source: ${GORIN.source.label}. <a href="${GORIN.source.ndl}" target="_blank" rel="noopener">National Diet Library</a>. ${GORIN.source.note}`;

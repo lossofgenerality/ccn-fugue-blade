@@ -2,37 +2,776 @@
  "title": "五輪書 · The Book of Five Rings",
  "author": "宮本武蔵 Miyamoto Musashi (1584–1645), written 1643–1645",
  "source": {
-  "label": "宮本武蔵遺蹟顕彰会 編『宮本武蔵』金港堂書籍, 1909, 第九章「五輪書」 pp. 146–",
+  "label": "宮本武蔵遺蹟顕彰会 編『宮本武蔵』金港堂書籍, 1909, 第九章「五輪書」 pp. 146–236",
   "ndl": "https://dl.ndl.go.jp/pid/992019/1/97",
   "iiif": "https://dl.ndl.go.jp/api/iiif/992019/",
-  "note": "Japanese transcribed by us from the 1909 printing (public domain, National Diet Library Digital Collections, open on the internet). Old character forms and the printing's punctuation are kept. English: our own translation, CC BY-NC-SA 4.0. Draft: being proofread against the facsimile."
+  "note": "Musashi's text is in the public domain. We transcribed the Japanese by eye from the 1909 printing (National Diet Library Digital Collections, open on the internet), keeping its old character forms and punctuation; the English is our own translation. Our transcription and translation: © Computational Classnotes, CC BY-NC-SA 4.0. Proofreading against the facsimile continues; each passage links to its page image."
  },
  "books": [
-  {"id": "jo", "ja": "序", "en": "Preface", "passages": [
-   {"frame": 97, "page": 146,
-    "ja": "兵法の道二天一流と號し數年鍛錬の事初て書物に書き顯はさんと思ふ、時に寛永二十年十月上旬の頃、九州肥後の地巖殿山に上り天を拜し觀音を禮し佛前に向ひ、生國播磨の武士新免武藏藤原玄信年つもりて六十、",
-    "en": "For many years I have trained in the way of strategy that I call Niten Ichi-ryū, the school of two heavens as one, and now for the first time I mean to set it down in writing. It is early in the tenth month of Kan'ei 20 (late 1643). I have climbed Mount Iwato in Higo, in Kyūshū, to bow to heaven, pay reverence to Kannon and stand before the Buddha. I am Shinmen Musashi Fujiwara no Genshin, a warrior born in Harima, and my years have piled up to sixty."},
-   {"frame": 97, "page": 146,
-    "ja": "我若年のむかしより、兵法の道に心をかけ、十三歳にして初て勝負を爲す、その相手新當流の有馬喜兵衞といふ兵法者に打勝ち、十六歳にして但馬國秋山といふ强力の兵法者に打勝ち、廿一歳にして都に上り、天下の兵法者に逢ひて、數度の勝負を決すといへども、勝利を得ずといふことなし、その後國々所々に至り、諸流の兵法者に行逢ひ、六十餘度まで勝負すといへども、一度もその利を失はず、その程年十三より二十八九までのことなり、",
-    "en": "From my youth my heart was set on the way of strategy. At thirteen I fought my first duel, and beat a swordsman of the Shintō school named Arima Kihei. At sixteen I beat a strong swordsman called Akiyama, from Tajima. At twenty-one I went up to the capital, met swordsmen from all over the land and fought them many times, and there was no bout I did not win. After that I went from province to province, met swordsmen of every school, and fought more than sixty times without once losing the advantage. All this was between the ages of thirteen and twenty-eight or twenty-nine."},
-   {"frame": 97, "page": 147,
-    "ja": "三十を越えて跡をおもひ見るに、兵法至極して勝つにはあらず、おのづから道の器用ありて、天理を離れざるが故か、又は他流の兵法不足なる所にや、その後猶も深き道理を得んと朝鍛夕錬して見れば、おのづから兵法の道にあふこと、我五十歳のころなり、",
-    "en": "Past thirty, I looked back and saw that I had not won because I had mastered strategy. Perhaps I had some natural gift for the way and never strayed from the order of heaven; or perhaps the other schools fell short. After that I forged in the morning and refined in the evening, to reach a deeper principle, and it was around the age of fifty that I found I had come, of itself, to meet the way of strategy."},
-   {"frame": 98, "page": 148,
-    "ja": "それより以來は尋ね入るべき道なくして、光陰をおくる、兵法の利にまかせて、諸藝諸能の道となせば、萬事に於て我に師匠なし、今この書を作るといへども、佛法儒道の古語をもからず、軍記軍法の古きことをも用ゐず、この一流の見立實の心をあらはすこと、天道と觀世音とを鏡として、十月十日の夜寅の一點に筆を把りて書き初るものなり、",
-    "en": "Since then I have had no further way to search for, and the days and nights have passed. When I let the principle of strategy lead me into the other arts and crafts, I have needed no teacher in anything. In writing this book I borrow no old sayings from Buddhism or Confucianism, and I use nothing from the old war chronicles or military manuals. To show the outlook and the true heart of this school, with the way of heaven and Kannon as my mirror, I take up the brush and begin on the night of the tenth day of the tenth month, at the first stroke of the hour of the tiger (about four in the morning)."}
-  ]},
-  {"id": "chi", "ja": "地の巻", "en": "The Earth Scroll", "passages": [
-   {"frame": 98, "page": 148,
-    "ja": "夫兵法と云事武家の法也、將たる者はとりわき此法を行なひ、卒たる者も此道を知るべき事なり、今世の中に兵法の道慥に辨まへたるといふ武士なし、",
-    "en": "Strategy is the craft of the warrior house. Those who lead must above all practise it, and those in the ranks should know this way too. Yet in the world today there is no warrior who can truly say he understands the way of strategy."}
-  ]}
+  {
+   "id": "jo",
+   "ja": "序",
+   "en": "Preface",
+   "passages": [
+    {
+     "frame": 97,
+     "page": 146,
+     "ja": "兵法の道二天一流と號し數年鍛錬の事初て書物に書き顯はさんと思ふ、時に寛永二十年十月上旬の頃、九州肥後の地巖殿山に上り天を拜し觀音を禮し佛前に向ひ、生國播磨の武士新免武藏藤原玄信年つもりて六十、",
+     "en": "For many years I have trained in the way of strategy that I call Niten Ichi-ryū, the school of two heavens as one, and now for the first time I mean to set it down in writing. It is early in the tenth month of Kan'ei 20 (late 1643). I have climbed Mount Iwato in Higo, in Kyūshū, to bow to heaven, pay reverence to Kannon and stand before the Buddha. I am Shinmen Musashi Fujiwara no Genshin, a warrior born in Harima, and my years have piled up to sixty."
+    },
+    {
+     "frame": 97,
+     "page": 146,
+     "ja": "我若年のむかしより、兵法の道に心をかけ、十三歳にして初て勝負を爲す、その相手新當流の有馬喜兵衞といふ兵法者に打勝ち、十六歳にして但馬國秋山といふ强力の兵法者に打勝ち、廿一歳にして都に上り、天下の兵法者に逢ひて、數度の勝負を決すといへども、勝利を得ずといふことなし、その後國々所々に至り、諸流の兵法者に行逢ひ、六十餘度まで勝負すといへども、一度もその利を失はず、その程年十三より二十八九までのことなり、",
+     "en": "From my youth my heart was set on the way of strategy. At thirteen I fought my first duel, and beat a swordsman of the Shintō school named Arima Kihei. At sixteen I beat a strong swordsman called Akiyama, from Tajima. At twenty-one I went up to the capital, met swordsmen from all over the land and fought them many times, and there was no bout I did not win. After that I went from province to province, met swordsmen of every school, and fought more than sixty times without once losing the advantage. All this was between the ages of thirteen and twenty-eight or twenty-nine."
+    },
+    {
+     "frame": 97,
+     "page": 147,
+     "ja": "三十を越えて跡をおもひ見るに、兵法至極して勝つにはあらず、おのづから道の器用ありて、天理を離れざるが故か、又は他流の兵法不足なる所にや、その後猶も深き道理を得んと朝鍛夕錬して見れば、おのづから兵法の道にあふこと、我五十歳のころなり、",
+     "en": "Past thirty, I looked back and saw that I had not won because I had mastered strategy. Perhaps I had some natural gift for the way and never strayed from the order of heaven; or perhaps the other schools fell short. After that I forged in the morning and refined in the evening, to reach a deeper principle, and it was around the age of fifty that I found I had come, of itself, to meet the way of strategy."
+    },
+    {
+     "frame": 98,
+     "page": 148,
+     "ja": "それより以來は尋ね入るべき道なくして、光陰をおくる、兵法の利にまかせて、諸藝諸能の道となせば、萬事に於て我に師匠なし、今この書を作るといへども、佛法儒道の古語をもからず、軍記軍法の古きことをも用ゐず、この一流の見立實の心をあらはすこと、天道と觀世音とを鏡として、十月十日の夜寅の一點に筆を把りて書き初るものなり、",
+     "en": "Since then I have had no further way to search for, and the days and nights have passed. When I let the principle of strategy lead me into the other arts and crafts, I have needed no teacher in anything. In writing this book I borrow no old sayings from Buddhism or Confucianism, and I use nothing from the old war chronicles or military manuals. To show the outlook and the true heart of this school, with the way of heaven and Kannon as my mirror, I take up the brush and begin on the night of the tenth day of the tenth month, at the first stroke of the hour of the tiger (about four in the morning)."
+    }
+   ]
+  },
+  {
+   "id": "chi",
+   "ja": "地の巻",
+   "en": "The Earth Scroll",
+   "passages": [
+    {
+     "frame": 98,
+     "page": 148,
+     "ja": "夫兵法と云事武家の法也、將たる者はとりわき此法を行なひ、卒たる者も此道を知るべき事なり、今世の中に兵法の道慥に辨まへたるといふ武士なし、先道を顯して有は佛法として人をたすくる道、又儒道として文の道を糺し、醫者といひて諸病を治する道、或は歌道者とて和歌の道をしへ、或は數寄者弓法者、其外諸藝諸能までも思ひ〳〵に稽古し、こころ〳〵にすくものなり、兵法の道にはすく人まれ也、先武士は文武二道と云ひて、二ツの道を嗜む事是道也、縱此道ぶきようなり共、武士たるものはおのれ〳〵が分際程は兵の法をばつとむべき事也、大形武士の思ふ心をはかるに、武士は只死ぬると云ふ道を嗜む事と覺ゆる程の儀也、死する道に於ては武士ばかりに限らず、出家にても女にても百姓以下に至るまで義理を知り恥を思ひ死するべきを思ひきる事は、其差別なきものなり、武士の兵法をおこなふ道は、何事に於ても人にすぐるゝところを本とし、或は一身の切合にかち、或は數人の戰に勝、主君の爲我身の爲名をあげ身をたてんと思ふ、是兵法の德をもつてなり、又世の中に兵法の道をならひても、實の時の役にはたつまじきと思ふ心あるべし、其儀に於ては何時にても役に立やうに稽古し、萬事に至り役に立樣に教る事、是兵法の實の道也、",
+     "en": "Strategy is the craft of the warrior house. Those who lead must above all practise it, and those in the ranks should know this way too. Yet in the world today there is no warrior who can truly say he understands the way of strategy. Look at the ways that are openly practised. Buddhism is a way of saving people. Confucianism is a way of setting letters right. Physicians follow a way of curing illness. Poets teach the way of waka. Tea masters, archers and the followers of every other art and craft each train as they see fit and love what their hearts lean to. Few people love the way of strategy. A warrior is said to follow the twin ways of letters and arms, and to cultivate both is his way. Even if he is clumsy at it, every warrior should work at strategy as far as his station allows. If I gauge what most warriors think, they seem to believe that the warrior's way is simply a readiness to die. But readiness to die is not the warrior's alone. Monks, women, farmers and those below them also know duty, feel shame and resolve to die when they must; in this there is no difference. The warrior's way of strategy rests on surpassing others in everything: winning a single fight with swords, winning a battle among many, raising his name and making his place, for his lord and for himself. All this comes through the virtue of strategy. Some will think that even if they learn the way of strategy, it will be of no use when the real moment comes. On that point: train so that it is useful at any time, and teach so that it is useful in everything. That is the true way of strategy.",
+     "pageEnd": 150
+    },
+    {
+     "frame": 99,
+     "page": 150,
+     "ja": "一兵法の道と云事、漢土和朝迄も此道を行なふ者を兵法の達者と云傳へたり、武士として此法を學ばずと云事有べからず、近代兵法者と云て世を渡る者、是は劍術一通の事也、常陸國かしまかんとりの社人共、明神の傳へとして流々をたてゝ國々を廻り人に傳ゆる事、近き頃の儀也、古しへより十能七藝と有うちに、利方と云て藝にわたると云へ共、利方と云出すより劍術一通にかぎるべからず、劍術一へんの利までにては、劍術も知りがたし、勿論兵の法には叶べからず、世の中を見るに、諸藝をうり物にして、我身をうり物のやうに思ひ、諸道具につけてもうり物にこしらゆる心、花實の二ツにして、花よりも實のすくなき所也、とりわき此兵法の道に色をかざり花をさかせて術をてらひ、或は一道場或は二道場など云て、此道を教へ此道を習ひて利を得んと思ふ事、誰か云ふ、なまへいはう大疵のもと、まこと成べし、凡人の世を渡る事、士農工商とて四ツの道也、一ツには農の道、農人は色々の農具を設け、四季轉變の心得いとまなくして、春秋を送る事是農の道也、二ツにはあきないの道、酒を作るものは、夫々の道具をもとめ、其善惡の利を得て渡世をおくる、いづれもあきないの道、其身々々のかせぎ、其利を以て世を渡る也、是商の道、三ツには士の武士に於ては、さま〴〵の兵具をこしらへ、",
+     "en": "On the way of strategy. In China and in Japan alike, those who practise this way have been called masters of strategy. No warrior should fail to learn it. In recent times men who make their living as strategists teach swordsmanship and nothing more. The shrine priests of Kashima and Katori in Hitachi founded schools on what they say the gods handed down, and travel from province to province teaching them; this is a recent thing. Among the ancient ten skills and seven arts there is one called rikata, the art of advantage, and it counts as an art; but once you speak of advantage, it cannot be confined to swordsmanship. If you know only the advantages of the sword, you will not even understand the sword, let alone the whole of strategy. Look at the world: people make their arts into goods for sale, think of themselves as goods for sale, and shape even their tools to sell. Of flower and fruit, there is more flower than fruit. In strategy above all, people dress the way in colour and make it bloom, show off their technique, speak of their first school and their second school, and teach and learn this way hoping for profit. Someone once said that half-learned strategy is the source of great wounds, and it is true. There are four ways by which people make their way in the world: warrior, farmer, artisan and merchant. The first is the farmer's way. The farmer lays in all kinds of tools, keeps his mind on the turning of the four seasons without rest, and spends spring and autumn so; this is the way of farming. The second is the way of trade. The brewer gathers his tools and lives on what he gains from good and bad. All trade is like this: each earns by his own work and lives on the profit; this is the merchant's way. Third is the warrior: he provides himself with every kind of weapon,",
+     "pageEnd": 151
+    },
+    {
+     "frame": 99,
+     "page": 151,
+     "ja": "兵具しな〴〵の德を辨へたらんこそ武士の道なるべけれ、兵具をもたしなまず、其具々の利をも覺ざる事、武家は少々たしなみのあさきもの歟、四ツには工の道、大工の道に於ては、種々樣々の道具をたくみこしらへ、其具々を能つかひ覺え、すみかねを以て其さしづをたゞし、いとまもなくそのわざをして世を渡る、是士農工商四ツの道也、兵法を大工の道にたとへて云あらはす也、大工にたとゆる事、家といふ事につけての儀也、公家武家四家其家のやぶれ家のつゞくと云事、其流其風其家などゝ云へば、家と云より大工の道にたとへたり、大工は大きにたくむと書なれば、兵法の道大きなるたくみによつて、大工に云なぞらへて書顯す也、兵の法を學ばんと思はゞ、此書を思案して、師ははり弟子は糸と成て、たえず稽古有るべき事也、",
+     "en": "and it is surely the warrior's way to understand the virtues of each weapon. A warrior who does not keep weapons and does not know the use of each is, I think, a little shallow in his calling. The fourth is the artisan's way. The carpenter makes all kinds of tools with skill, learns to use each one well, checks his plans true with ink line and square, and makes his living at his craft without rest. These are the four ways of warrior, farmer, artisan and merchant. I will explain strategy by comparing it to carpentry. The comparison comes from the idea of a house. We speak of noble houses and warrior houses and the four houses; of a house falling or a house lasting; of a school, a style, a house. Because of the word house, I compare it to carpentry. The word for carpenter is written with characters meaning great skill, and since strategy is a matter of great skill, I write of it in the carpenter's terms. If you want to learn strategy, think this book through: let the teacher be the needle and the student the thread, and practise without ceasing.",
+     "pageEnd": 152
+    },
+    {
+     "frame": 100,
+     "page": 153,
+     "ja": "一兵法の道大工にたとへたる事　大將は大工の統領として、天下のかねを辨へ、其國のかねを糺し、其家のかねを知る事、統領の道也、大工の統領は堂塔伽藍のすみかねを覺え、くうでんろうかくのさしづを知り、人々をつかひ家々を取立る事、大工の統領も武家の統領も同じ事也、家を立るに木配りをする事、直にして節もなく見つきのよきを表の柱とし、少し節有り共直につよきをうちの柱とし、たとひかよはくとも節なき木の見ざまよきをば、敷居鴨居戸障子と夫々に遣ひ、節有り共ゆがみたり共、强き木をは其家の强み〳〵を見分て、能吟味して遣ふに於ては、其家久しくくづれがたし、又材木のうちにしても、節多くゆがみて弱きをばあししろ共なし、後には薪共なすべき也、統領に於て大工を遣ふ事、其上中下を知り、或はとこまわり、或は戸障子、或は敷居鴨居天井以下、夫々に遣ひて、あしきは根太をはらせ、猶惡きにはくさびをけづらせ、人を見分て遣へば、其はか行て手際よきもの也、果敢の行き手際よきを云ふ所、物每をゆるさゞる事、たいゆう知事、氣の上中下を知る事、いさみを付ると云事、むたいを知るといふ事、箇樣の事共統領の心持に有事也、兵法の利かくのごとし、",
+     "en": "The way of strategy compared to carpentry. A general is like a master carpenter. To know the measure of the realm, to set right the measure of the province and to know the measure of the house is the master's way. The master carpenter learns the measures of temples, towers and halls, knows the plans of palaces and pavilions, and employs people to raise houses. In this the master carpenter and the master of warriors are the same. When building a house, one sorts the timber. Straight wood without knots and good to look at goes for the front pillars. Wood that is straight and strong though a little knotted goes for the inner pillars. Wood without knots and handsome, even if weak, goes for sills, lintels, doors and screens, each in its place. Wood that is knotted or bent but strong goes where the house needs strength, after careful study. Used this way, the house will stand long and not easily fall. Among the timber, wood that is knotted, bent and weak can be used for scaffolding, and later burnt as firewood. When the master employs carpenters, he knows who is skilled, middling and poor, and gives each his task: one the alcove, one the doors and screens, one the sills, lintels and ceilings. The unskilled lay joists, and the worst cut wedges. If he sorts people this way and uses them, the work goes forward and is done neatly. Going forward and doing it neatly; letting nothing slide; knowing what is of real use; knowing high, middling and low spirit; putting heart into people; knowing what is unreasonable: such things belong to the master's frame of mind. The principle of strategy is the same.",
+     "pageEnd": 154
+    },
+    {
+     "frame": 101,
+     "page": 154,
+     "ja": "一兵法の道　士卒たる者は、大工にして手つから其道具をとぎ、色々のせめ道具をこしらへ、大工の箱に入て持、統領云付る所をうけ、柱かやうりやう共てうのにてけづり、とこだなをもかんなにてけづり、すかし物ほり物をもして、よくかねを糺し、すみ〳〵めんどう迄も手際能く仕立る所、大工の法也、大工のわざ手にかけて能くしおほへ、すみかねを能知りて後は、統領となる者也、大工のたしなみ能きるゝ道具を持、透々にとぐ事肝要也、其道具をとつてみづし書棚机卓、又はあんどんまないた鍋のふた迄も、達者にする所大工の專なり、士卒たる者このごとく也、能々吟味有べし、大工のたしなみひすまざる事、とめをあはする事、かんなにて能くけづる事、すりみかゝざる事、後にひすかさる事肝要也、此道を學ばんと思はゞ、書顯す所のこと〴〵に心を入て能吟味有べきもの也、",
+     "en": "The way of strategy for those in the ranks. The carpenter sharpens his own tools, makes all kinds of jigs, keeps them in his box, takes the master's orders, planes pillars and beams with the adze, smooths shelves with the plane, does fretwork and carving, checks the measure well and finishes every corner and joint neatly. This is the carpenter's craft. When he has learned the craft with his own hands and knows the line and square well, he can become a master. It is essential for the carpenter to keep tools that cut well and to sharpen them whenever he has a moment. With those tools he makes cupboards, bookshelves, desks and tables, even lanterns, chopping boards and pot lids, with ease; this is the carpenter's business. Those in the ranks are the same. Study it well. The carpenter's care is that the wood does not warp, that the joints meet, that the plane cuts clean, that nothing needs rubbing down, and that nothing warps later. If you want to learn this way, put your heart into each thing written here and study it well.",
+     "pageEnd": 155
+    },
+    {
+     "frame": 101,
+     "page": 155,
+     "ja": "一此兵法の書五卷に仕立る事　五ツの道を分ち、一まき一まきにして其利を知らしめんが爲に、地水火風空として五卷に書顯す也、地の卷に於ては兵法の道の大體、我一流の見立、劍術一通にしては、まことの道を得がたし、大きなる所よりちいさき所を知り、淺きより深きに至る、直なる道の地形を引ならすによつて、初を地の卷と名付也、第二水の卷、水を本として心も水になる也、水は方圓のうつわものに隨ひ、一滴と也、さう海となる、水に碧潭の色有り、淸き所を用ひて一流の事を此卷に書顯す也、劍術一通の理さだかに見分け、一人の敵に自由に勝時は、世界の人に皆勝所也、人に勝と云心は、千萬の敵にも同意也、將たる者の兵法ちいさきを大きになす事、尺のかたを以て大佛をたつるに同じ、箇樣の義こまやかには書分がたし、一を以て萬を知る事兵法の利也、一流の事此水の卷に書しるす也、第三火の卷、此卷に戰の事を書記也、火は大小となり、けやけき心有によつて、",
+     "en": "On making this book of strategy in five scrolls. I divide the way into five and set each out in its own scroll so that its principle can be known: earth, water, fire, wind and void. In the Earth scroll I set out the general shape of the way of strategy and how my school sees it. Swordsmanship alone will not give you the true way. Know the small from the great, reach the deep from the shallow. Because it levels the ground for a straight road, I call the first scroll Earth. Second is the Water scroll. Take water as the model and the mind becomes water. Water takes the shape of a square or round vessel; it is a single drop, and it is the ocean. Water has the colour of a deep blue pool. Using that clearness, I write the matters of my school in this scroll. When you see clearly the principle of swordsmanship and can beat one enemy at will, you can beat anyone in the world. The heart that beats one person is the same against ten thousand. A general's strategy makes the small into the great, as a full-size Buddha is built from a one-foot model. Such things are hard to write in detail: to know ten thousand things from one is the principle of strategy. The matters of my school are written in this Water scroll. Third is the Fire scroll. In this scroll I write about fighting. Fire grows large and small and has a fierce spirit, so",
+     "pageEnd": 156
+    },
+    {
+     "frame": 102,
+     "page": 156,
+     "ja": "合戰の事を書也、合戰の道一人と一人との戰ひも、萬と萬との戰ひも同じ道也、心を大きなる事になし、心を小さくなして、能く吟味して見るべし、大きなる所は見えやすし、小さき所は見えがたし、其子細大人數の事は卽座にもとをりがたし、一人の事は心一つにてかわる事はやきによつて、小さき所知る事得がたし、能吟味有べし、此火の卷の事はやき間のことなるによつて、日々に手馴常の如く思ひ、心のかわらぬ所兵法の肝要也、然るによつて戰勝負の所を火の卷に書顯す也、第四風の卷、此卷を風の卷としるす事、我一流の事にはあらず、世の中の兵法其流々の事を書載する所也、風と云に於ては昔の風今の風、其家々の風などゝあれば、世間の兵法其流々のしわざをさだかに書顯す、是風也、他の事を能知らずしては、自のわきまへ成がたし、道々事々をおこなふに、外道と云ふ心有り、日々に其道を勤むると云ふ共、心のそむけは其身のよき道と思ふ共、直なる所より見れば、實の道には有らず、實の道をきわめざれは、少心のゆがみに付て後には大きにゆがむもの也、吟味すべし、他の兵法劍術ばかりと世に思ふ事尤也、我兵法の利わざに於ても、各別の儀也、世間の兵法を知しめん爲に、風の卷として他流の事を書顯す也、第五空の卷、此卷空と書顯す事、空と云ひ出すよりしては、何をか奧と云、何をか口といはん、道理を得ては道理をはなれ、兵法の道におのれと自由ありて、おのれと奇特をす、時にあいてはひやうしを知り、自ら打自あたる、是皆空の道也、おのずと實の道に入事を空の卷にして、書とゞむるもの也、",
+     "en": "I write here about battle. The way of battle is the same whether one fights one or ten thousand fight ten thousand. Make the mind large, make the mind small, and look carefully. The large is easy to see; the small is hard to see. A great body of people cannot change course at once, but one person can change with a single thought, quickly, so the small is hard to know. Study this well. What the Fire scroll covers happens in an instant, so make it familiar every day as if ordinary, and let the mind not change: this is the heart of strategy. That is why I write of fighting and winning in the Fire scroll. Fourth is the Wind scroll. I call this scroll Wind because it is not about my school; it records the strategies of the world and their schools. Wind is used of old styles and new styles and the style of each house, so here I set out clearly what the world's schools do. This is wind. Without knowing others well, you cannot know yourself. In every way and every matter there is a heart that strays. You may work at your way every day and think it good, but if the heart turns aside, then seen from what is straight it is not the true way. If you do not go to the end of the true way, a small crookedness in the heart later becomes a great one. Study this. It is natural that people think other schools are only swordsmanship. The principle and technique of my strategy are of a different order. To make the world's strategy known, I write of other schools in the Wind scroll. Fifth is the Void scroll. Once you speak of the void, what is deep and what is the entrance? Having grasped the principle, you leave the principle behind; in the way of strategy you are free of yourself, and wonders come of themselves. When the moment comes you know its rhythm; you strike of yourself, you land of yourself. All this is the way of the void. How one enters the true way of oneself I set down in the Void scroll.",
+     "pageEnd": 158
+    },
+    {
+     "frame": 103,
+     "page": 159,
+     "ja": "一此一流二刀と名付る事　二刀と云出す所、武士は將卒共にぢきに二刀を腰に付る役也、昔は太刀刀と云、今は刀脇差と云、武士たる者の此兩腰を持事、こまかに書顯すに及ばず、我朝に於てしるもしらぬも腰におぶ事武士の道也、此二つの利をしらしめん爲に、二刀一流と云也、鑓長刀よりしては、外の物と云て武道具の內也、一流の道初心の者に於て、太刀刀兩手に持て、道を仕習ふ事實の所也、一命を捨る時は、道具を殘さず役に立たきもの也、道具を役に立てず、腰に納めて死する事、本意に有べからず、然共兩手に物を持事、左右共に自由には叶ひがたし、太刀を片手に取習せん爲なり、鑓長刀大道具は是非に及ばず、刀脇差に於ては、いづれも片手にて持道具也、太刀を兩手にて持てあしき事、馬上にてあし、",
+     "en": "On naming this school Two Swords. I speak of two swords because every warrior, general or soldier, wears two swords at his waist as his duty. In the past they were called tachi and katana; now katana and wakizashi. There is no need to explain at length why warriors carry both. In our country, whether they know why or not, to wear them is the warrior's way. To make known the advantage of the two, I call my school Nitō Ichi-ryū, two swords as one. Spear and halberd are called outside weapons, though they are warriors' arms too. In my school the beginner trains holding the long and the short sword in both hands. This is the real point. When you lay down your life, you want every weapon you carry to be of use. To die with a weapon unused, still at your waist, cannot be what you intend. Yet holding something in each hand, it is hard to work both freely. The aim is to learn to wield the long sword in one hand. Spear and halberd, the large weapons, need two hands, but the long and short swords are both one-handed weapons. To hold the sword with both hands is bad on horseback,"
+    },
+    {
+     "frame": 103,
+     "page": 159,
+     "ja": "かけ走る時あしゝ、沼いけ石原さかしき道人こみにあしく、左に弓鑓を持、其外何れの道具を持ても、みな片手にて太刀をつかふものなれば、兩手に太刀を構ゆる事、實の道に非ず、若片手にて打ころしがたき時は、兩手にても打とむべし、手間の入る事にても有べからず、先片手にて太刀を振り習はん爲に、二刀として太刀を片手にて振覺ゆる道也、人每に初てとる時は、太刀おもくて振廻しがたきものなれ共、萬初めてとり付時は、弓も引がたし、長刀も振りかたし、いづれも其道具々々になれては、弓も力つよくなり、太刀も振つけぬれば、道の力を得て、振よくなるなり、太刀の道と云事、はやくふるに非ず、第二水の卷にて知るへし、太刀はひろき所にて振り、脇差はせまき所にて振事、先道の本意也、此一流に於て長きにても勝、短かきにても勝、故によつて太刀の寸を定めず、何にても勝事を得る心一流の道也、太刀一ツ持たるよりも二ツ持てよき所、大勢を一人して戰ふ時、又とり籠り者などの時によき事有、箇樣之義今委しく書顯すに及ばず、一を以て萬を知るべし、兵法の道行ひ得ては、一ツも見えずと云事なし、能々吟味有べき也、",
+     "en": "bad when running, bad in marshes, ponds, stony ground, steep paths and crowds. If you hold a bow or spear in the left hand, or any other weapon, you wield the sword with one hand. So holding the sword in both hands is not the true way. If you cannot kill with one hand, then finish with both; it takes no great effort. The two-sword way is a way of learning to swing the sword with one hand. When anyone first takes up the sword, it feels heavy and hard to swing, but everything is hard at first: the bow is hard to draw and the halberd hard to swing. Once you are used to each weapon, the bow grows strong, and the sword, once you are accustomed to it, gains the strength of the way and swings well. The way of the sword is not about swinging fast; you will learn this in the second scroll, Water. To swing the long sword in open places and the short sword in tight places is the first intention of the way. In this school one wins with the long and wins with the short, so we do not fix the length of the sword; the spirit of winning with anything is the way of this school. Two swords are better than one when one person fights many, or against someone barricaded inside. There is no need to write such things in detail here: from one, know ten thousand. Once you have practised the way of strategy, there will be nothing you cannot see. Study it well.",
+     "pageEnd": 161
+    },
+    {
+     "frame": 104,
+     "page": 161,
+     "ja": "一兵法二ツの字の利を知事　此道に於て、太刀を振得たる者を兵法者と世に言傳へたり、武藝の道に至て、弓を能く射れば射手と云、鐵炮を得たる者は鐵炮打と云ふ、鑓を遣ひ得ては鑓遣と云ひ、長刀を覺えては長刀遣と云ふ、然るに於ては太刀の道を覺えたる者を、太刀遣脇差遣といはん事也、弓鐵炮鑓長刀皆是武家の道具なれば、いづれも兵法の道也、然共太刀よりして兵法と云事道理也、太刀の德よりして世を納め身を納る事なれば、太刀は道法のおわる所也、太刀の德を得ては、一人して十人に勝事也、一人にして十人に勝なれば百人して千人に勝、千人にして萬人に勝、然るによつて我一流の兵法に、一人も萬人も同じ事にして、武士の法を殘らず兵法と云所也、道に於て儒者佛者數寄者しつけ者亂舞者、此等の事は武士の道にはなし、其道に有らざると云ふ共、道を廣く知れば、物事に出あふ事なり、何れも人間に於て、我道〳〵を能みがく事肝要也、",
+     "en": "On knowing the meaning of the two characters hei-hō. In this world, one who has mastered the sword is called a strategist. In the martial arts, one who shoots the bow well is called an archer; one who has mastered the gun, a gunner; one who can wield the spear, a spearman; one who has learned the halberd, a halberdier. By that reckoning, one who has learned the way of the sword should be called a swordsman or a short-swordsman. Bow, gun, spear and halberd are all warriors' weapons, so all belong to the way of strategy. Still, it is reasonable that strategy is named from the sword. Since by the virtue of the sword the world is governed and the self is governed, the sword is where the way begins. Gain the virtue of the sword and one person beats ten. If one beats ten, a hundred beat a thousand, and a thousand beat ten thousand. So in my school's strategy, one and ten thousand are the same, and the whole of the warrior's way is called strategy. Among the ways there are Confucians, Buddhists, tea masters, masters of etiquette and dancers; these are not the warrior's way. Yet even if they are not of the way, if you know the way broadly you will meet it in everything. For every person, it is essential to polish their own way well.",
+     "pageEnd": 162
+    },
+    {
+     "frame": 105,
+     "page": 162,
+     "ja": "一兵法に武具の利を知ると云事　武道具の利をわきまゆるに、何れの道具にても、おりにふれ時にしたがひ出合もの也、脇差は座のせまき所、敵の身ぎわへよりて其利多し、太刀は何れの所にても、大形出合ふ利有り、長刀は戰場にては鑓におとる心有、鑓は先手なり、長刀は後手也、同じ位のまなびにしては、鑓は少し强く、鑓長刀も事によりつまりたる所にては其利少し、取籠り者などにも然るべからず、只戰場の道具なるべし、合戰の場にしては肝要の道具なり、されど共座敷にての利をおほへ、こまやかに思ひ、實の道を忘るゝに於ては、出合がたるべし、弓は合戰の場にてかけひきにも出合、鑓わき其外物きわ〳〵にてはやく取合するものなれば、野相の合戰などにとりわきよき物也、城攻など、又敵相二十間をこへては不足なるもの也、當世に於ては弓は申に及ばず、諸藝花多して實少なし、左樣の藝能は肝要の時役に立がたし、城廓の內にしては鐵炮にしく事なし、野相などにても合戰のはじまらぬうちは其利多し、戰はじまりては不足なるべし、弓の一の德は放つ矢人の目に見えてよし、鐵炮の玉は目に見えざる所不足也、此儀能々吟味有べき也、馬の事つよくこたへてくせなき事肝要也、總て武道具につけ、馬も大形にありき、刀脇差も大形にきれ、鑓長刀も大形にとほり、弓鐵炮もつよくそこねざる樣に有べし、道具以下にも、かたわけてすく事有べからず、あまりたる事はたらぬと同じ事也、人まねをせずとも、我身に隨ひ武道具は手にあふ樣に有べし、將卒共に物にすき物を嫌ふ事惡し、工夫肝要也、",
+     "en": "On knowing the advantages of weapons in strategy. When you understand the advantages of weapons, you find that each comes into its own at its proper time and place. The short sword is most useful in a cramped room or close against the enemy's body. The long sword is useful almost anywhere. On the battlefield the halberd is somewhat inferior to the spear: the spear leads, the halberd follows. With equal training, the spear is a little stronger. Both spear and halberd are of little use in tight places, and not suited against someone barricaded inside; they are battlefield weapons, essential in a pitched battle. But if you learn their indoor uses, think about fine points and forget the true way, you will not be ready when the time comes. The bow serves in battle for advancing and withdrawing, and because it can be brought quickly into play beside the spear ranks and at every edge, it is especially good in battle on open fields. It falls short in sieges, or when the enemy is beyond twenty ken. Nowadays, the bow of course, and all the arts, have much flower and little fruit. Arts like that are of no use when it matters. Inside a fortress nothing beats the gun. In the field too it has great advantage before the battle starts, but once fighting begins it falls short. One virtue of the bow is that you can see the arrow in flight; the gun's bullet cannot be seen, and that is its lack. Study this well. A horse should be strong, enduring and without vices. With all weapons: a horse should walk well, the long and short swords should cut well, spear and halberd should pierce well, and bow and gun should be strong and not easily damaged. With weapons and the rest, do not have favourites. Too much is the same as too little. Do not imitate others: your weapons should suit you and fit your hand. For general and soldier alike, it is bad to like some things and dislike others. Thought is essential.",
+     "pageEnd": 164
+    },
+    {
+     "frame": 106,
+     "page": 164,
+     "ja": "一兵法の拍子の事　物每に付拍子は有る物なれ共、とりわけ兵法の拍子鍛煉なくては及がたき所也、世の中の拍子あらはれて有事、亂舞の道れい人管絃の拍子など、是皆能あふ所のろくなる拍子也、武藝の道にわたつて、弓を射鐵炮を放ち、馬に乘る事迄も、拍子調子は有り、諸藝諸能に至ても、拍子をそむく事は有るべからず、又空なる事に於ても拍子は有り、武士の身の上にして奉公に身をしあぐる拍子、しさぐる拍子、筈のあふ筈のちがふ拍子有、或は商の道分限になる拍子、分限にても其たゆる拍子、道々に付けて拍子の相違有事也、物每のさかゆる拍子おとろふる拍子、能々分別すべし、兵法の拍子に於て樣々有事也、先あふ拍子を知つて、ちがふ拍子を辨へ、大小遲速の拍子の中にも、あたる拍子を知り、間の拍子を知り、背く拍子を知る事兵法の專也、此背く拍子辨へ得ずしては、兵法たしかならざる事也、兵法の戰に其敵〳〵の拍子を知り、敵の思ひよらざる拍子を以て、空の拍子を智慧の拍子より發して勝所也、何れの卷にも拍子の事を專書記也、其書付の吟味をして、能々鍛煉すべきもの也、",
+     "en": "On rhythm in strategy. There is rhythm in everything, but the rhythm of strategy cannot be reached without training. Rhythms that show themselves in the world are those of dance and of musicians with strings and winds; they are true rhythms where all fits together. Across the martial arts, in shooting the bow, firing the gun, even riding a horse, there is rhythm and tuning. In every art and craft, one must not go against the rhythm. And even in emptiness there is rhythm. In a warrior's life there is the rhythm of rising in service and the rhythm of falling, the rhythm where things fit and the rhythm where they go wrong. In the way of trade there is the rhythm of becoming rich, and the rhythm by which the rich lose it all. Each way has its own rhythms. Discern well the rhythm by which things flourish and the rhythm by which they decline. In strategy there are many rhythms. First know the rhythm that fits and understand the rhythm that is off; among large and small, slow and fast rhythms, know the rhythm that strikes, know the rhythm of the interval, and know the rhythm that runs counter. This is the essence of strategy. If you do not grasp the counter rhythm, your strategy will not be sure. In a fight, know each enemy's rhythm, and win with a rhythm the enemy does not expect, bringing forth the rhythm of emptiness from the rhythm of wisdom. In every scroll I write chiefly about rhythm. Study what is written and train it well.",
+     "pageEnd": 166
+    },
+    {
+     "frame": 107,
+     "page": 166,
+     "ja": "右一流の兵法の道、朝な〳〵夕な〳〵勤め行ふによつて、自ら廣き心になつて、多分一分の兵法として、世に傳ふる所、初て書顯す事、地水火風空是五卷也、我兵法を學ばんと思ふ人は、道を行ふ法有り、第一によこしまになき事を思ふ所、第二に道の鍛煉する所、第三に諸藝にさわる所、第四に諸職の道を知事、第五に物每の損德を辨ゆる事、第六に諸事目利を仕覺る事、第七に目に見えぬ所をさとつて知る事、第八にわづかなる事にも氣を付る事、第九に役に立ぬ事をせざる事、大形如此理を心に懸て、兵法の道鍛煉すべき也、此道に限て、直なる所を廣く見立ざれば、兵法の達者とは成がたし、此法を學び得ては、一身にして二十三十の敵にも負べき道にあらず、先氣に兵法をたへさず、直なる道を勤ては、手にて打勝、目に見る事も人に勝ち、又鍛煉を以て總體自由なれば、身よりも人に勝ち、又此道になれたるなれば、心を以ても人に勝ち、此所に至ては、いかにとして人にまくる道有んや、又大きなる兵法にしては、善人をもつ事に勝、人數を遣ふ事に勝、身を正しく行ふ道に勝、國を治る事に勝、民をやしなふ事に勝、世の例法をおこなふに勝、何れの道に於ても人に負ざる所を知りて、身をたすけ名をたすくる所、是兵法の道也、",
+     "en": "The way of strategy of this school, practised morning after morning and evening after evening, makes the heart broad of itself. As strategy for the many and for the one, I hand it down to the world, and for the first time set it out in writing in five scrolls: earth, water, fire, wind and void. For those who want to learn my strategy, there are rules for walking the way. First, think of what is not crooked. Second, train in the way. Third, touch upon every art. Fourth, know the ways of every trade. Fifth, understand the loss and gain in all things. Sixth, learn to judge the worth of everything. Seventh, perceive and know what cannot be seen with the eyes. Eighth, pay attention even to small things. Ninth, do nothing that is of no use. Keep principles like these in your heart and train in the way of strategy. In this way above all, unless you see what is straight in a broad view, you cannot become a master of strategy. Once you have learned this, you will not lose even alone against twenty or thirty enemies. First keep strategy always in your spirit and work at the straight way; then you will win with your hands, and win by what your eyes see. Through training your whole body becomes free, so you win with your body. Once you are at home in this way, you win with your heart. When you reach this point, how could you lose to anyone? And in strategy on the large scale, you win in having good people, win in commanding numbers, win in conducting yourself rightly, win in governing a country, win in caring for the people, win in carrying out the world's customs and laws. To know how not to lose in any way, and so to help yourself and help your name: this is the way of strategy.",
+     "pageEnd": 167
+    },
+    {
+     "frame": 107,
+     "page": 167,
+     "pageEnd": 168,
+     "kind": "colophon",
+     "ja": "正保二歳五月十二日　新免武藏\n寺尾孫之丞殿\n寛文七年二月五日　寺尾夢世勝延（花押）\n山本源介殿",
+     "en": "Shōhō 2, fifth month, twelfth day (1645). Shinmen Musashi.\nTo Terao Magonojō.\nKanbun 7, second month, fifth day (1667). Terao Yumeyo Katsunobu (seal).\nTo Yamamoto Gensuke."
+    }
+   ]
+  },
+  {
+   "id": "mizu",
+   "ja": "水の巻",
+   "en": "The Water Scroll",
+   "passages": [
+    {
+     "frame": 108,
+     "page": 168,
+     "ja": "兵法二天一流の心　水を本として利方の法を行ふによつて、水の卷として一流の太刀筋、此書に書顯すもの也、此道いづれもこまやかに心の儘には書分がたし、縱ことはつゞかざると云ふ共、利は自ら聞ゆべし、此書に書付たる所へこと〳〵一字々々にて思案すべし、大形に思ひては道のちがふ事多かるべし、兵法の利に於て一人と一人との勝負の樣に書付たる所なり共、萬人と萬人との合戰の利に、心得大きに見立所肝要也、此道に限つて少なり共道を見違へ、道の迷ひ有りては、惡道へ落るもの也、此書付計を見て兵法の道には及事に非ず、此書に書付たるを、我身にとつて書付を見ると思はずならふと思はず、にせものにせずして、則ち我心より見出したる利にして、常に其身になつて能々工夫すべし、",
+     "en": "The spirit of the Niten Ichi-ryū strategy takes water as its model and practises the method of advantage, so I call this the Water scroll and set out here the sword lines of my school. None of this way can be written down in fine detail just as the heart knows it. Even where the words do not run smoothly, the principle should make itself heard. Think over every word of what is written here, one character at a time. If you read it roughly, you will often stray from the way. Though much of what I write about the principle of strategy is put as a contest between one person and another, it is essential to understand it broadly, as the principle of a battle between ten thousand and ten thousand. In this way above all, if you misread the way even a little, if you lose your path, you fall into a bad way. Merely reading what is written will not bring you to the way of strategy. Do not think of this text as something you read or something you learn; do not make an imitation of it. Take it as a principle you have found in your own heart, always put yourself in its place, and work it out well.",
+     "pageEnd": 169
+    },
+    {
+     "frame": 108,
+     "page": 169,
+     "ja": "一兵法心持の事　兵法の道に於て、心の持樣は常の心に替る事なかれ、常にも兵法の時にも少も替らずして、心を廣く直にして、きつくひつはらず、少もたるまず、心のかたよらぬ樣に心をまん中におきて、心を靜にゆるがせて、其ゆるぎのせつなもゆるぎやまぬ樣に、能々吟味すべし、靜なる時も心は靜ならず、何とはやき時も心は少もはやからず、心は體につれず、體は心につれず、心に用心して、身は用心せず、心のたらぬ事なくして、心を少もあやまらさず、すへの心はよわく共、そこの心をつよく、心を人に見分られざる樣にして、小身なるものは、心に大きなる事を殘らず知り、大身なるものは心に小さき事を能知りて、大身も小身も心を直にして、我身のひいきをせざる樣に、心を持事肝要也、心の內にこらす廣くして廣き所へ智慧を置べき也、智慧も心もひたとみがく事專也、智慧をとき天下の利非を辨へ、物每の善惡を知り、萬の藝能其道〳〵をわたり、世間の人に少しもだまされざる樣にして、後、兵法の智慧となる心也、兵法の智慧に於て、とりわきちがふ事有もの也、戰の場萬事せはき時なれ共、兵法の道理をきはめ、うごきなき心能々吟味すべし、",
+     "en": "On the mind in strategy. In the way of strategy, do not let your mind be any different from your everyday mind. In daily life and in combat alike, without the least change, keep the mind broad and straight, neither drawn tight nor the least bit slack. Keep it from leaning to one side; set it in the middle, let it sway quietly, and study well that the swaying never stops, not even for an instant. When all is still, the mind is not still; however fast things move, the mind is not the least bit hurried. The mind is not carried along by the body, and the body is not carried along by the mind. Take care in the mind and not in the body. Let the mind lack nothing, and let it not err in the least. The surface of the mind may be gentle, but keep its depths strong, and do not let others read your mind. One of small stature should know all the great things in his heart; one of large stature should know the small things well. Large or small, keep the mind straight and do not favour yourself: this is essential. Within the mind, keep things unclouded and wide, and place wisdom in that wide space. It is the first business to polish both wisdom and mind without pause. Sharpen your wisdom, understand right and wrong in the world, know good and bad in all things, pass through the ways of every art and craft, and be fooled by no one in the world; then it becomes the wisdom of strategy. The wisdom of strategy is something quite different. Even on the field of battle, when everything is pressing, go to the end of the principle of strategy and study well a mind that does not move.",
+     "pageEnd": 170
+    },
+    {
+     "frame": 109,
+     "page": 170,
+     "ja": "一兵法の身なりの事　身のかゝり、顏はうつむかず、あをのかず、かたむかず、ひずまず、目をみださず、ひたいにしはをよせず、まゆあいにしわをよせて、目の玉のうごかざる樣にして、またゝきせぬ樣に思ひて、目を少しすくめる樣にして、うらやかに見ゆるかを、鼻すぢ直にして、少しおとがひを出す心也、首はうしろのすぢを直に、うなじに力を入れて、肩より總身はひとしく覺へ、兩の肩をさげ、脊すぢをろくに、尻を出さず、ひざより足先まで、力を入て腰のかゞまざる樣に、腹をはり、くさびをしむると云ひて、脇差のさやに腹をもたせて、帶のくつろがざる樣に、くさびをしむると云敎有り、總て兵法の身に於て、常の身を兵法の身とし、兵法の身を常の身とする事肝要なり、能々吟味すべし、",
+     "en": "On posture in strategy. Hold your body thus. Do not tilt your face down or up, do not lean it or twist it. Do not let the eyes wander. Do not wrinkle the forehead, but draw the space between the brows together a little; keep the eyeballs from moving, try not to blink, and narrow the eyes slightly. Keep a calm look, the line of the nose straight, the chin a little forward. Keep the back of the neck straight, with strength in the nape. From the shoulders down, feel the whole body as one. Lower both shoulders, keep the spine straight, do not stick out the buttocks. Put strength from the knees to the toes, and keep the hips from bending. Push out the belly; the teaching called 'tightening the wedge' means resting the belly against the scabbard of the short sword so that the sash does not slacken. In all of this, it is essential to make your everyday body your body for strategy, and your body for strategy your everyday body. Study it well.",
+     "pageEnd": 171
+    },
+    {
+     "frame": 109,
+     "page": 171,
+     "ja": "一兵法の目付と云事　目の付樣は大きに廣く付る目也、觀見二ツの事、觀の目つよく見の目よはく、遠き所を近く見、近き所を遠く見る事兵法の專也、敵の太刀を知り、聊敵の太刀を見ずと云事、兵法の大事也、工夫有べし、此目付ちいさき兵法にも大きなる兵法にも同じ事也、目の玉動かずして、兩脇を見る事肝要也、箇樣の事いそがしき時、俄には辨へがたし、此書付を覺え、常住此目付になりて、何事にも目付の替らざる所、能々吟味有べきもの也、",
+     "en": "On the gaze in strategy. The gaze is broad and wide. There are two kinds of seeing, kan and ken: make the eye that perceives strong and the eye that merely looks weak. To see far things as if near and near things as if far is the essence of strategy. To know the enemy's sword without in the least looking at the enemy's sword is a great matter in strategy. Work at it. This gaze is the same in small strategy and great strategy. It is essential to see to both sides without moving the eyes. Such things are hard to grasp all at once when things are hurried. Learn what is written here, make this gaze your constant way of seeing, and study well how to keep it unchanged in everything.",
+     "pageEnd": 172
+    },
+    {
+     "frame": 110,
+     "page": 172,
+     "ja": "一太刀の持樣の事　太刀の取樣は、大指人さしを浮べる心に持、たけ高指しめずゆるまず、くすし指小指をしむる心にして持也、手の內にはくつろぎの有事惡し、敵をきるものなりと思ひて、太刀を取るべし、敵をきる時も、手の內に替りなく、手のすくまざる樣に持べし、もし敵の太刀をはる事、うくる事、あたる事、おさゆる事有り共、大指人さし指斗を少替る心にして、兎にも角にもきると思ひて太刀を取るべし、ためしものなどきる時の手の內も、兵法にしてきる時の手の內も、人をきると云手の內に替る事なし、總て太刀にても手にても、いつくと云事を嫌ふ、いつくはしぬる手也、いつかざるは生る手也、能々心得べきもの也、",
+     "en": "On how to hold the sword. Hold the sword with the thumb and forefinger as if floating, the middle finger neither tight nor loose, and the ring and little fingers tightened. It is bad to have slack in the grip. Take up the sword thinking that it is a thing for cutting the enemy. When you cut, do not change the grip; hold it so the hands do not freeze. Even when you parry, receive, strike or press the enemy's sword, change only the thumb and forefinger a little, and in any case take up the sword thinking to cut. The grip for test-cutting and the grip for cutting in a fight are no different from the grip for cutting a person. With the sword and with the hands alike, dislike fixing. A fixed hand is a dead hand; a hand that does not fix is a living hand. Understand this well.",
+     "pageEnd": 173
+    },
+    {
+     "frame": 110,
+     "page": 173,
+     "ja": "一足つかひの事　足の運び樣の事、つま先を少うけて、きびすを强く踏べし、足遣ひはことによりて、大小遲速は有共、常にあゆむが如し、足に飛足浮足ふみすゆる足とて、是三ツ嫌ふ足也、此道の大事にいはく、陰陽の足と云是肝心也、陰陽の足とは、片足斗動かさぬもの也、きる時ひく時うくる時迄も、陰陽とて右左々々踏む足也、返す〳〵片足踏事有べからず、能々吟味すべきもの也、",
+     "en": "On footwork. In moving the feet, float the toes a little and tread firmly with the heels. Footwork may be large or small, slow or fast, as the case demands, but always it is like ordinary walking. The flying foot, the floating foot and the stamped, planted foot: these three are to be disliked. A key teaching of this way is what we call yin-yang feet; this is essential. Yin-yang feet means never moving one foot alone. When you cut, when you withdraw, even when you receive, step right, left, right, left, as yin and yang. Again and again: never step with one foot only. Study this well."
+    },
+    {
+     "frame": 110,
+     "page": 173,
+     "ja": "一五方の構の事　五方の構は上段中段下段、右のわきに構ゆる事、左のわきに構ゆる事是五法也、構五ッに分つと云へ共、皆人をきらん爲也、構五ツより外はなし、何れの構なり共、かまゆるは思はずきる事也と思ふべし、構の大小はことにより利にしたがふべし、上中下は體の構也、兩脇はゆふの構也、右左の構うへのつまりてわき一方つまりたる所などにての構也、右左は所によりて分別有、此道の大事に曰く、構のきわまりは中段と心得べし、中段構の本意也、兵法大きにして見よ、中段は大將の坐也、大將につきあと四段の構也、能々吟味すべし、",
+     "en": "On the five guards. The five guards are upper, middle, lower, guard on the right side and guard on the left side. Though the guards are divided into five, all are for cutting the enemy. There are no guards beyond these five. Whatever guard you take, do not think of it as guarding: think of it as cutting. Whether the guard is large or small depends on the situation and follows the advantage. Upper, middle and lower are the solid guards; the two side guards are the fluid ones. The right and left guards are for places where above is cramped or one side is blocked; choose right or left by the place. A key teaching of this way says: understand that the highest guard is the middle guard. The middle guard is the true meaning of guarding. Look at it as strategy on the large scale: the middle guard is the general's seat, and the other four guards follow the general. Study this well.",
+     "pageEnd": 174
+    },
+    {
+     "frame": 111,
+     "page": 174,
+     "ja": "一太刀の道と云事　太刀の道を知ると云事は、常に我さす刀をゆび二ツにて振る時も、道すじ能知りては自由に振もの也、太刀をはやく振らんとするによつて、太刀の道ちがひて振がたし、太刀は振りよき程に靜に振る也、或は扇或は小刀など遣ふ樣に、はやく振らんと思ふによつて、太刀の道ちがひて振がたし、夫は小刀きざみといひて、太刀にては人のきれざるもの也、太刀を打さげては、あげよき道にあげ、横に振りては横にもどり、よき道へもどし、いかにも大きにひぢをのべて强く振る事、是太刀の道也、我兵法の五ツの表を遣ひ覺ゆれば、太刀の道定まりて振よき所也、能々鍛煉すべし、",
+     "en": "On the path of the sword. To know the path of the sword is to be able to swing freely even the sword you always wear, held with two fingers, once you know its path well. If you try to swing the sword fast, you leave its path and it becomes hard to swing. Swing the sword calmly, just as it swings easily. If you try to swing it fast, as you would a fan or a small knife, you leave the sword's path and it is hard to swing. That is called knife-chopping, and with it you cannot cut a person with a sword. When you strike down, bring the sword back up along the path where it rises easily; when you swing across, return across, back along the good path. Extend the elbows fully and swing strongly: this is the path of the sword. When you have learned to use the five forms of my strategy, the path of the sword becomes settled and easy to swing. Train well.",
+     "pageEnd": 175
+    },
+    {
+     "frame": 111,
+     "page": 175,
+     "ja": "一五ツのおもての次第第一の事　第一の構中段、太刀先を敵の顏へ付て、敵に行相時、敵太刀打かくる時、右へ太刀をはづして乘り、又敵打かくる時、きつさきかへしにて打、うち落したる太刀其儘置、又敵の打かくる時、下より敵の手はる、是第一也、總別此五ツの表、書付る斗にては、合點なりがたし、五ツの表のぶんは、手にとつて太刀の道稽古する所也、此五ツの太刀筋にて我太刀の道をも知り、如何樣にも敵の打太刀知るゝ所也、是二刀の太刀の構五ツより外に有らずと知らする所也、鍛煉すべきなり、",
+     "en": "On the order of the five forms: the first. The first guard is the middle guard. Point the sword tip at the enemy's face. When you meet the enemy and they strike at you, deflect their sword to the right and ride over it. When they strike again, strike with the tip turned back, leave the sword where it falls, and when they strike once more, hit their hands from below. This is the first. In general these five forms cannot be grasped from writing alone. The five forms are where you take the sword in hand and practise the path of the sword. Through these five sword lines you learn your own sword's path and come to read any blow the enemy makes. They show that the guards of the two-sword school are no more than these five. Train them.",
+     "pageEnd": 176
+    },
+    {
+     "frame": 112,
+     "page": 176,
+     "ja": "一おもての第二の次第の事　第二の太刀上段に構へ、敵打かくる所、一度に敵を打也、敵を打はづしたる太刀其儘置きて、又敵の打所を下よりすくひ上て打つ、今一ツ打も同じ事也、此表の內に於ては樣々の心持色々の拍子、此表のうちを以て、一流の鍛煉をすれば、五ツの太刀の道こまやかに知つて如何樣にも勝所有、稽古すべき也、",
+     "en": "On the second form. Take the upper guard with the second sword, and as the enemy strikes, strike them at once. If you miss, leave the sword where it is, and when the enemy strikes again, scoop up from below and strike. The next blow is the same. Within this form there are many states of mind and many rhythms. If you train your school through this form, you will know the five sword paths in detail and win in any way. Practise it."
+    },
+    {
+     "frame": 112,
+     "page": 176,
+     "ja": "一おもて第三の次第の事　第三の構下段に持ひつさげたる心にして、敵の打かくる所を、下より手をはる也、手をはる所を亦敵はる太刀を打落さんとする所をこす拍子にて、敵打たるあと二のうでを横にきる心也、下段にて敵の打所を一度に打留る事也、下段の構道をはこぶには、はやき時も遲き時も出合ものゝ也、太刀を取て鍛煉有るべき也、",
+     "en": "On the third form. The third guard is the lower guard, holding the sword as if hanging down. As the enemy strikes, hit their hands from below. When the enemy tries to knock down the sword that hits their hands, take the passing-over rhythm and, after their strike, cut across their upper arm. In the lower guard you stop the enemy's blow at a single stroke. Carrying the way of the lower guard, you will meet it in fast moments and slow ones. Take up the sword and train it.",
+     "pageEnd": 177
+    },
+    {
+     "frame": 112,
+     "page": 177,
+     "ja": "一おもて第四の次第の事　第四の構左の脇に横に構へて、敵の打かくる手を下よりはるべし、下よりはるを敵打落さんとするを、手をはる心にて、其儘太刀の道をうけ我肩の上へすぢかひにきるべし、是太刀の道也、又敵の打かくる時も、太刀の道をうけて勝道也、能々吟味有べし、",
+     "en": "On the fourth form. The fourth guard is held crosswise on the left side. Hit the enemy's striking hands from below. When the enemy tries to knock down your rising sword, keep the sense of hitting their hands, follow the sword's path and cut slanting up over your own shoulder. This is the path of the sword. When the enemy strikes again, you also win by following the path of the sword. Study this well."
+    },
+    {
+     "frame": 112,
+     "page": 177,
+     "ja": "一おもて第五の次第の事　第五の次第太刀の構、我右の脇に横に構へて、敵打かくる所のくらゐをうけ、我太刀の下の横よりすぢかへて、上段に振あげ、上より直にきるべし、是も太刀の道能知らん爲也、此おもてにてふりつけぬれは、おもき太刀自由にふらるゝ所也、此五ツのおもてに於て、こまかに書付る事に非ず、我家の一通太刀の道を知り、亦大形拍子をも覺え、敵の太刀を見分る事、先づ此五ツにて不斷手をからす所也、敵と戰ひの內にも、此太刀すぢをからして敵の心を受け、色々の拍子にて、如何樣にも勝所也、能々分別すべし、",
+     "en": "On the fifth form. In the fifth, the sword is held crosswise on your right side. Read the position of the enemy's strike, sweep your sword slanting from low at the side up into the upper guard, and cut straight down from above. This too is for knowing the path of the sword well. Once you are used to swinging in this form, you can swing a heavy sword freely. I will not write these five forms in detail. To know the path of the sword of my house, learn rhythm broadly and read the enemy's sword: first work your hands constantly through these five. Even in the middle of a fight with an enemy, with these sword lines worn into your hands, you receive the enemy's intent and win in any way through many rhythms. Discern this well.",
+     "pageEnd": 178
+    },
+    {
+     "frame": 113,
+     "page": 178,
+     "ja": "一有構無構の敎の事　有構無構と云ふは、太刀を構ふると云事有べき事に非ず、されど共五方に置事あれば、構へ共成べし、太刀は敵の緣により所により、けいきにしたがひ、何れの方に置たり共、其敵きりよき樣に持心なり、上段も時に隨ひ少さかる心なれば中段となり、中段を利により少あぐれば上段となる、下段もおりにふれ、少あぐれば中段となる、兩脇の構もくらゐにより少し中へ出さば、中段下段共なる心なり、然るに依て構は有りて、構は無きと云ふ理也、先太刀を執ては何れにしてなり共、敵を切ると云心也、若敵の切る太刀を受るはるあたるねばるさわるなど云ふ事あれ共、皆敵を切る緣也と心得べし、受ると思ひはると思ひあたると思ひねばると思ひさわると思ふに依て、切る事不足なるべし、何事も切る緣と思ふ事肝要也、能々吟味すべし、兵法大きにして、人數たてと云ふも構也、皆合戰に勝儀也、いつくと云ふ事惡し、能々工夫すべし、",
+     "en": "On the teaching of guard and no guard. Guard and no guard means that there should be no such thing as holding the sword in a guard. Yet since there are five positions, they may be called guards. Hold the sword, in whatever direction, so that it is easy to cut the enemy, according to the enemy's moves, the place and the situation. The upper guard, lowered a little as the moment requires, becomes the middle guard; the middle guard, raised a little for advantage, becomes the upper guard. The lower guard raised a little when the occasion arises becomes the middle guard. The side guards, brought a little toward the centre according to position, become the middle or lower guard. So the principle is: there are guards, and there are no guards. Once you take up the sword, whatever you do, your intent is to cut the enemy. Though there is receiving, parrying, striking, sticking and touching the enemy's cutting sword, understand that all of these are occasions for cutting the enemy. If you think 'receive', 'parry', 'strike', 'stick' or 'touch', your cutting will fall short. It is essential to think of everything as an occasion for cutting. Study it well. In strategy on the large scale, the deployment of troops is also a guard; all of it is for winning the battle. Fixing is bad. Work at this well.",
+     "pageEnd": 179
+    },
+    {
+     "frame": 113,
+     "page": 179,
+     "ja": "一敵を打に一拍子の打の事　敵を打つ拍子に一拍子と云ひて、敵我あたるほどの位を得て、敵のわきまへぬうちを心に得て、其身も動かさず心も付ず、如何にも早く直ぐに打拍子也、敵の太刀ひかんはづさん打たんと思ふ心のなき內を打拍子、是一拍子也、此拍子能習得て、間の拍子を早く打事鍛錬すべし、",
+     "en": "On the single-beat strike. The single-beat rhythm of striking the enemy means: take a position where you and the enemy can just reach each other, catch the moment before the enemy has made up their mind, and without moving your body or setting your mind on it, strike straight and as fast as possible. To strike before the enemy's mind turns to drawing back, dodging or striking is the single beat. Learn this rhythm well, and train to strike fast in the beat of the interval.",
+     "pageEnd": 180
+    },
+    {
+     "frame": 114,
+     "page": 180,
+     "ja": "一二のこしの拍子の事　二のこしの拍子、我打たんとする時、敵はやく引早くはりのくる樣なる時は、我打と見せて、敵のはりてたるむ所を打、ひきてたるむ所を打、是二のこしの打也、此書付斗にては、中々打得がたかるべし、敎受ては忽合點のゆく所也、",
+     "en": "On the two-step rhythm. In the two-step rhythm, when you are about to strike and the enemy quickly draws back or quickly parries, feint a strike, then strike where the enemy slackens after parrying, or slackens after drawing back. This is the two-step strike. From this writing alone it will be very hard to do. Once you are taught, you will understand at once."
+    },
+    {
+     "frame": 114,
+     "page": 180,
+     "ja": "一無念無想の打と云事　敵も打たさんとし、我も打たさんと思ふ時、身も打身になり、心も打心になつて、手はいつとなく空より後はやにつよく打事、是無念無想とて、一大事の打也、此打度々出合打也、能く習ひ得て鍛煉有べき義也、",
+     "en": "On the strike of no thought and no form. When the enemy means to strike and you mean to strike, make your body a striking body and your mind a striking mind, and the hands, from emptiness, before you know it, strike late, fast and strong. This is called no thought, no form, and it is the most important strike. You will meet this strike often. Learn it well and train it."
+    },
+    {
+     "frame": 114,
+     "page": 180,
+     "ja": "一流水の打と云事　流水の打と云て、敵相になりてせり合ふ時、敵早くひかん早くはづさん早く太刀をはりのけんとする時、我身も心も大きになつて、太刀を我身のあとより、いかほどもゆる〳〵とよどみのある樣に、大きにつよく打事有、此打習ひ得ては慥に打よきもの也、敵の位を見分る事肝要也、",
+     "en": "On the flowing-water strike. In the flowing-water strike, when you are engaged and pressing the enemy, and the enemy tries to draw back quickly, dodge quickly or quickly push your sword aside, make your body and mind large and strike with the sword trailing behind your body, as slowly as you like, as water lingers in a pool, broad and strong. Once you have learned this strike, it lands surely. It is essential to read the enemy's position.",
+     "pageEnd": 181
+    },
+    {
+     "frame": 114,
+     "page": 181,
+     "ja": "一緣のあたりと云事　我打出す時、敵打とめんはりのけんとする時、我打一ツにしてあたまをも打、足をも打、太刀の道一ツを以て何れなり共打所、是緣の打也、此打よく〳〵打習ひ、何時も出合打也、細々打合ひて、分別有べき事也、",
+     "en": "On the strike by chance contact. When you strike out and the enemy tries to stop or parry it, with one strike you hit the head, hit the hands, hit the legs: hitting whatever is there along a single path of the sword. This is the chance-contact strike. Learn it very well; you will meet it all the time. Strike back and forth in detail and come to understand it."
+    },
+    {
+     "frame": 114,
+     "page": 181,
+     "ja": "一石火のあたりと云事　石火のあたりは敵の太刀と我太刀と付合ほどにて、我太刀少もあけずして、いかにもつよく打也、是は足もつよく身もつよく手もつよく、三所を以て早く打べき也、此打度々打習はずしては打がたし、よく鍛錬すれば强くあたるもの也、",
+     "en": "On the spark strike. In the spark strike, when your sword and the enemy's are close to touching, you strike as hard as you can without lifting your sword at all. Strike fast with strong legs, strong body and strong hands, all three. It is hard to do without practising it many times. If you train it well, it lands hard.",
+     "pageEnd": 182
+    },
+    {
+     "frame": 115,
+     "page": 182,
+     "ja": "一紅葉の打と云事　紅葉の打、敵の太刀を打落し太刀取なをす心也、敵前に太刀を構へ打んはらんうけんと思ふ時、我打心は無念無想の打、又石火の打にても、敵の太刀を强く打、其儘あとをねばる心にて、きつさきさがりにうてば、敵の太刀必ず落るもの也、此打鍛錬すれば打落す事やすし、能々稽古有るべし、",
+     "en": "On the autumn-leaf strike. The autumn-leaf strike means knocking down the enemy's sword and taking control of it. When the enemy holds their sword in front of you and means to strike, parry or receive, strike the enemy's sword hard with the strike of no thought or the spark strike, then keep sticking to it and strike with the tip angled down, and the enemy's sword will surely fall. If you train this strike, knocking down the sword is easy. Practise it well."
+    },
+    {
+     "frame": 115,
+     "page": 182,
+     "ja": "一太刀にかはる身と云事　身にかはる太刀共いふべし、惣て敵を打身に、太刀も身も一度には打ざるもの也、敵の打緣により、身をばさきへうつ身になり、太刀は身にかまはず打所也、若は身はゆるがず、太刀にて打事は有れ共、大形は身を先へ打、太刀をあとより打ものなり、能々吟味して打習ふべき也、",
+     "en": "On the body taking the sword's place. One could also say the sword takes the body's place. In general, when you strike the enemy, the sword and the body do not strike at the same moment. As the enemy's strike allows, the body moves first into the striking position, and the sword strikes without regard to the body. Sometimes the body does not move and only the sword strikes, but for the most part the body goes first and the sword strikes after. Study this well and learn to strike.",
+     "pageEnd": 183
+    },
+    {
+     "frame": 115,
+     "page": 183,
+     "ja": "一打とあたると云事　打と云ふ事あたると云事二ツ也、打と云ふ心は何れの打にも思ひうけて慥に打也、あたるは行あたる程の心にて、何と强うあたり、忽ち敵の死る程にても、是はあたる也、打と云ふは心得て打と云所也、吟味すべし、敵の手にても足にてもあたると云ふは、先あたる也、あたりて後を强く打たん爲也、あたるはさはる程の心、能習得ては各別の事也、工夫すべし、",
+     "en": "On striking and hitting. Striking and hitting are two things. To strike is to strike surely, whatever the strike, with full intent. To hit is like bumping into something; however hard it lands, even if the enemy dies at once, it is a hit. Striking is striking with understanding. Study this. Hitting the enemy's hand or leg is first a hit; you hit so as to strike hard afterwards. A hit is something like a touch. Once you have learned it well, they are quite different. Work at this."
+    },
+    {
+     "frame": 115,
+     "page": 183,
+     "ja": "一しうこうの身と云事　秋猴の身とは、手を出さぬ心也、敵へ入身に少しも手を出す心なく、敵打前身をはやく入心也、手を出さんと思へば、必ず身の遠のくものなるに依て、惣身をはやくうつり入心也、手にて受合する程の間には、身も入やすきもの也、能々吟味すべし、",
+     "en": "On the body of the short-armed monkey. The monkey's body means not reaching out with the hands. When you enter against the enemy, have no thought of reaching out; get your body in fast, before the enemy strikes. If you think of reaching out with your hands, your body is sure to stay far off, so move your whole body in fast. At a distance where you could exchange blows with the hands, it is also easy to get the body in. Study this well.",
+     "pageEnd": 184
+    },
+    {
+     "frame": 116,
+     "page": 184,
+     "ja": "一しつこうの身と云事　漆膠とは入身に能付てはなれぬ心也、敵の身に入時、頭をもつけ身をもつけ足をもつけ强く付所也、人每に顏足は早く入れども、身ののくもの也、敵の身へ我身をよく付け、少しも身のあひのなき樣につくもの也、能々吟味有るべし、",
+     "en": "On the lacquer-and-glue body. Lacquer and glue means sticking close when you enter and not coming apart. When you enter on the enemy's body, stick your head, your body and your legs to them firmly. Most people get their face and feet in fast, but the body holds back. Fix your body close to the enemy's, so there is no gap between you at all. Study this well."
+    },
+    {
+     "frame": 116,
+     "page": 184,
+     "ja": "一たけくらべと云事　たけくらべと云は、何れにても敵へ入込時は、我身のちゞまざる樣にして、足をも延べ腰をも延べ首をも延べて强く入、敵の顏と顏とをならべ、身のたけをくらぶるに、くらべ勝と思ふ程高くなつて、强く入所肝心也、能々工夫すべし、",
+     "en": "On comparing height. Comparing height means that whenever you close in on the enemy, you do not shrink: stretch your legs, stretch your hips, stretch your neck and go in strongly, set your face beside the enemy's face, and as if measuring height, make yourself tall enough to win the comparison. This is essential. Work at it well."
+    },
+    {
+     "frame": 116,
+     "page": 185,
+     "ja": "一ねばりをかくると云ふ事　敵も打かけ我も太刀打かくるに、敵うくる時、我太刀敵の太刀に付てねばる心にして入也、ねばるは太刀なれがたき心、餘り强くなき心に入るべし、敵の太刀につけてねばりをかけ入時は、いか程も靜に入ても苦しからず、ねばると云事ともつるゝと云事、ねばるは强くもつるゝはよわし、此事分別有べし、",
+     "en": "On applying stickiness. When the enemy strikes and you strike too, and the enemy receives your blow, keep your sword stuck to theirs and go in. Stickiness means the swords hardly part; go in without too much force. When you go in with your sword stuck to the enemy's, you may go in as calmly as you like. Sticking and tangling are different: sticking is strong, tangling is weak. Distinguish them."
+    },
+    {
+     "frame": 116,
+     "page": 185,
+     "ja": "一身のあたりと云事　身のあたりは敵のきわへ入込て、身にて敵にあたる心也、少し我顏をそばめ、我左の肩を出し、敵の胸にあたる事、我身をいか程も强くなりあたる事、いきあい拍子にてはづむ心に入べし、此入る事入習得ては、敵二間も三間もはねのく程强きもの也、敵死入ほどもあたる也、能々鍛錬有べし、",
+     "en": "On the body strike. The body strike means closing right in on the enemy and hitting them with your body. Turn your face a little aside, put your left shoulder forward and strike the enemy's chest. Make your body as strong as you can and strike, going in on the rhythm of the breath with a springing force. Once you have learned this entry, it is strong enough to throw the enemy back two or three ken; strong enough to knock them senseless. Train it well."
+    },
+    {
+     "frame": 117,
+     "page": 186,
+     "ja": "一三ツのうけの事　三ツのうけと云は、敵へ入込時、敵打出す太刀をうくるに、我太刀にて敵の目をつく樣にして、敵の太刀を我右の肩へ引ながして受るべし、亦つきうけと云ひて、敵打太刀を敵の右の目をつく樣にして、くびをはさむ心につきかけて受る所、又敵の打時短き太刀にて入に、受る太刀はさのみかまはず、我左の手にて敵のつらをつく樣にして入込む、是三ツのうけ也、左の手をにぎりてこぶしにて、つらをつく樣に思ふべし、能々鍛錬有べきもの也、",
+     "en": "On the three receptions. The three receptions: when you close in on the enemy and receive the sword they strike out, first, as if thrusting at the enemy's eyes with your sword, receive their sword and let it flow away over your right shoulder. Second, the thrusting reception: as if thrusting at the enemy's right eye, receive the strike by thrusting as though to pin the neck. Third, when the enemy strikes and you go in with the short sword, do not worry about the receiving sword, and close in as if thrusting at the enemy's face with your left hand. These are the three receptions. Clench the left hand and think of thrusting at the face with the fist. Train this well."
+    },
+    {
+     "frame": 117,
+     "page": 186,
+     "ja": "一面をさすと云事　面をさすとは、敵太刀相になりて、敵の太刀の間、我太刀の間に、敵の顏を我太刀さきにて突く心に、常に思ふ所肝心也、敵の顏を突く心有れば、敵の顏身ものるもの也、敵をのらする樣にしては、色々勝つ所の利有、能々工夫すべし、戰の內に敵の身のる心有ては、はや勝所也、夫によつて面をさすと云事忘るべからず、兵法稽古の內に、此利鍛錬有べきもの也、",
+     "en": "On stabbing at the face. Stabbing at the face means that when you are engaged with the enemy, between their sword and yours, it is essential to keep in mind always to thrust at their face with the tip of your sword. If you mean to thrust at the face, the enemy's face and body will lean back. When you make the enemy lean back, there are many advantages for winning. Work at this well. In a fight, once the enemy's body leans back, you have already won. So never forget stabbing at the face. Train this principle in your practice of strategy.",
+     "pageEnd": 187
+    },
+    {
+     "frame": 117,
+     "page": 187,
+     "ja": "一心をさすと云事　心をさすと云は、戰の內にうへつまりわきつまりたる所などにてきる事、何れもなりがたき時、敵をつく事、敵の打太刀をはづす心は、我太刀のむねを直に敵に見せて、太刀を刀先ゆがまざる樣に引とりて、敵のむねを突く事也、若我くたびれたる時か、又は刀のきれざる時など、此儀專ら用ゐる心也、能々分別すべし、",
+     "en": "On stabbing at the heart. Stabbing at the heart means thrusting at the enemy when, in a fight, there is no room above or at the sides and cutting is impossible. To evade the enemy's striking sword, show the back of your blade straight to the enemy, draw the sword back so that its point does not waver, and thrust at the enemy's chest. Use this above all when you are tired or your sword will not cut. Discern this well."
+    },
+    {
+     "frame": 117,
+     "page": 187,
+     "ja": "一かつとつと云事　喝咄と云は何れも、我打かけ敵をおつこむ時、敵また打かへす樣なる所、下より敵を突く樣にあげて返しにて打事、何れも早き拍子を以て、喝咄と打、喝と突あげ、咄と打心也、此拍子何時も打合の內には、專ら出合事なり、喝咄のしやうきつさきあぐる心にして、敵を突と思ひあぐると、一度に打拍子能く稽古して吟味有るべき事也、",
+     "en": "On katsu-totsu. Katsu-totsu: whenever you press in to strike and drive the enemy back, and the enemy seems about to strike back, lift your sword from below as if to thrust at them and strike on the return. Strike both with a fast rhythm, katsu-totsu: katsu, thrust up; totsu, strike. You will meet this rhythm all the time in exchanges of blows. The way of katsu-totsu is to raise the tip as if to thrust the enemy and strike in the same beat as you raise it. Practise this rhythm well and study it.",
+     "pageEnd": 188
+    },
+    {
+     "frame": 118,
+     "page": 188,
+     "ja": "一はりうけと云事　はりうけと云は、敵と打合時とたんとたんと云ふ拍子になるに、敵の打所を我太刀にてはり合せ打也、はり合する心はさのみきつくはるには非ず、亦うくるに非ず、敵の打太刀に應じて、打太刀をはりて、はるより早く敵を打事也、はるにて先をとり、うつにて先をとる所肝要也、はる拍子能合へば、敵何と强く打ても少しはる心有れば、太刀先の落る事に非ず、能習得て吟味有べし、",
+     "en": "On the parrying reception. In the parrying reception, when the exchange with the enemy falls into a clashing ton-tan rhythm, you meet the enemy's strike with your sword and parry it. Parrying does not mean striking hard, nor receiving. In response to the enemy's sword, you parry it and strike the enemy faster than the parry itself. It is essential to take the initiative with the parry and take the initiative with the strike. If the rhythm of the parry fits, however hard the enemy strikes, with even a little parry your sword tip will not drop. Learn it well and study it."
+    },
+    {
+     "frame": 118,
+     "page": 188,
+     "ja": "一多敵の位の事　多敵の位と云ふは、一身にして大勢と戰ふ時の事也、我刀脇差をぬきて、左右へひろく太刀を橫にすてゝ構る也、敵は四方よりかゝる共、一方へおひまはす心也、敵かゝる位前後を見分て、先へ進む者に早くゆき合ひ、大きに目を付て、敵打出すくらゐを得て、右の太刀も左の太刀も、一度にふりちがへて待事惡し、早く兩脇の位に構へ、敵の出たる所を强く切込み、おつくつして、其儘又敵の出たる方へかゝりふりくづす心也、いかにもして敵をひとへにうをつなぎにおいなす心にしかけて、敵のかさなると見えば、其儘間をすかさず、强くはらひこむべし、敵あいこむ所ひたと追まはしぬれば、はかのゆきがたし、又敵の出るかた〳〵と思へは待心有りて、はかゆきがたし、敵の拍子をうけてくづる所を知り勝事也、折々相手を餘り多くよせ追込付て、其心を得れば、一人の敵も十二十の敵も心やすき事也、能稽古して吟味有るべき也、",
+     "en": "On facing many enemies. Facing many enemies means fighting alone against many. Draw both long and short swords and hold them wide to left and right, flung out to the sides. Though enemies come from all four directions, drive them round to one side. Read the order in which they come, front and back; meet fast whoever comes first; keep a wide gaze; catch the moment the enemy strikes out, and cut right and left at once, crossing your swords. It is bad to wait. Quickly take the side guards again, cut in hard where an enemy comes out, cut them down, and at once go at the side where the next comes out and break them. Whatever you do, work to drive the enemies into a single line, like fish strung on a cord, and when you see them pile up, without a gap in time, sweep in hard. If you keep chasing them only where they crowd together, you will make no headway. If you think 'where will they come from next?', you will have a waiting mind and make no headway. Take the enemies' rhythm, know where they break, and win. From time to time gather many opponents, drive them in, and learn the feeling; then one enemy, or ten, or twenty, are easy. Practise well and study this.",
+     "pageEnd": 190
+    },
+    {
+     "frame": 119,
+     "page": 190,
+     "ja": "一打あいの利の事　此の打あいの利と云事にて、兵法太刀にての勝利を辨ふる所也、こまかに書しるすに非ず、能稽古有りて、勝所を知るべきもの也、大形兵法の實の道をあらはす太刀也、（口傳）",
+     "en": "On the principle of the exchange. Through this principle of the exchange of blows you come to understand winning with the sword in strategy. I will not write it in detail. Through good practice you should come to know where victory lies. In general it is the sword that shows the true way of strategy. (Taught by word of mouth.)"
+    },
+    {
+     "frame": 119,
+     "page": 190,
+     "ja": "一一ツの打と云事　此一ツの打と云心をもつて、慥に勝所を得る事也、兵法能學ばざれば心得がたし、此儀能鍛煉すれば、兵法心の儘になつて思ふ儘に勝道也、能々稽古すべし、",
+     "en": "On the single strike. With the spirit called the single strike, you surely find the place of victory. It is hard to understand unless you study strategy well. If you train this well, strategy becomes your own, and it is a way of winning as you will. Practise it well."
+    },
+    {
+     "frame": 119,
+     "page": 190,
+     "ja": "一直通の位と云事　直通の心、二刀一流の實の道をうけて傳ふる所也、能々鍛煉して此兵法に身を爲す事肝要なり、（口傳）",
+     "en": "On the state of direct transmission. The spirit of direct transmission is what is handed down by receiving the true way of Nitō Ichi-ryū. It is essential to train well and make this strategy your own body. (Taught by word of mouth.)"
+    },
+    {
+     "frame": 119,
+     "page": 190,
+     "ja": "右書付る所、一流の劍術大形此卷に記し置事也、兵法太刀を取て、人に勝事を覺ゆるは、先五ツの表を以て、五方の構を知り、太刀の道を覺えて惣體自由になり、心のきゝ出て、道の拍子を知り、おのれと太刀も手さへて、身も足も心の儘にほどけたる時に隨ひ、一人に勝ち二人に勝ち、兵法の善惡を知る程になり、此一書の內を一ケ條〳〵と稽古して、敵と戰ひ、次第〳〵と道の利を得て、不斷心に懸いそぐ心なくして、折々手に觸れては德を覺え、何れの人共打合、其心を知つて、千里の道も一足づゝ運ぶなり、緩々と思ひ此法を行ふ事、武士の役也と心得て、今日は昨日の我に勝ち、あすは下手に勝ち、後は上手に勝と思ひ、此書物の如くにして、少しも脇の道へ心のゆがざる樣に思ふべし、縱ひ何程の敵に打勝ても、習ひに背く事に於ては實の道に有べからず、此利心にうかひては、一身を以て數十人にも勝心の辨へ有べし、然る上は劍術の智力にて、大分一分の兵法をも得道すべし、千日の稽古を鍛とし、萬日の稽古を錬とす、能々吟味有べきもの也、",
+     "en": "What is written above records, in broad outline, the swordsmanship of my school in this scroll. To learn to beat others with the sword in strategy: first learn the five guards through the five forms, learn the path of the sword so that your whole body becomes free, let your mind come alive, and know the rhythm of the way. When your sword and hands are skilled of themselves, and body and feet move freely as the mind wishes, then beat one person, beat two, and come to know good and bad in strategy. Practise what is in this book article by article, fight enemies, and little by little gain the principle of the way. Keep it always in your heart without hurry; take every chance to try it with your hands and learn its virtue; cross swords with anyone and know their mind. A road of a thousand ri is walked one step at a time. Take it slowly, and understand that practising this method is a warrior's duty. Today, beat yesterday's self; tomorrow, beat those less skilled; later, beat those more skilled. Follow this book and do not let your heart turn even a little to side paths. However many enemies you beat, if it goes against the teaching it is not the true way. When this principle rises in your heart, you will understand how one person can beat several dozen. Beyond that, with the wisdom of swordsmanship, you should master strategy for the many and for the one. A thousand days of practice to forge; ten thousand days of practice to refine. Study it well.",
+     "pageEnd": 192
+    },
+    {
+     "frame": 120,
+     "page": 192,
+     "kind": "colophon",
+     "ja": "正保二年五月十三日　新免武藏\n寺尾孫之丞殿\n寛文七年二月五日　寺尾夢世勝延（花押）\n山本源助殿",
+     "en": "Shōhō 2, fifth month, thirteenth day (1645). Shinmen Musashi.\nTo Terao Magonojō.\nKanbun 7, second month, fifth day (1667). Terao Yumeyo Katsunobu (seal).\nTo Yamamoto Gensuke."
+    }
+   ]
+  },
+  {
+   "id": "hi",
+   "ja": "火の巻",
+   "en": "The Fire Scroll",
+   "passages": [
+    {
+     "frame": 120,
+     "page": 192,
+     "ja": "二刀一流の兵法、戰の事を火に思ひとつて、戰勝負の事を火の卷として、此卷に書顯す也、先世間の人每に兵法の利をちひさく思ひなして、或は指先にて手くび五寸三寸の利を知り、或は扇を取て、ひぢより先の先後の勝を辨へ、又はしないなどにて、わつかのはやき利を覺え、手をきかせ習ひ足をきかせ習ひ、少の利の早き所を專とする事也、我兵法に於て、數度の勝負に一命をかけて打合、生死二ツの利をわけ、刀の道をおぼえ、敵の打太刀の强弱を知り、刀のはむねの道を辨へ、敵を打果所の鍛煉を得るに、ちひさき事弱き事思ひよらざる所也、殊に六具かためてなどの利にちひさき事思ひ出る事に非ず、更ば命をはかりの打合に於て、一人して五人十人共戰ひ、其勝道を慥に知る事、我道の兵法也、然るによつて一人して十人に勝ち、千人を以て萬人に勝つ道理、何の差別有んや、能々吟味有べし、去ながら常々の稽古の時、千人萬人を集め、此道し習ふ事成事に非ず、獨太刀を取ても、其敵々の智略をはかり、敵の强弱手だてを知り、兵法の智德を以て、萬人に勝所を極め、此道の達者となり、我兵法の直道世界に於て、誰か得ん、又何れか極めんと慥に思ひ取つて、朝鍛夕錬して磨きおほせて後、獨自由を得、自ら奇特を得、通力不思議有所、是兵として法をおこのふ息也、",
+     "en": "In the strategy of Nitō Ichi-ryū I think of fighting as fire, and so I write of fighting and winning in this scroll, the Fire scroll. To begin with, people in the world think of the principle of strategy as something small. Some learn tricks of the fingertips, the three or five inches of the wrist; some take up a fan and learn to win by being a moment ahead with the forearm; some use bamboo practice swords and learn small tricks of speed, training quick hands and quick feet and making a business of small, fast advantages. In my strategy I have staked my life in many contests, separated the principles of life and death, learned the path of the sword, known the strength and weakness of the enemy's blows, understood the edge and back of the blade, and trained in finishing off the enemy; and in this, small or weak things never come into it. Least of all do small things come to mind in matters such as fighting in full armour. To know surely the way of winning when lives are at stake, even alone against five or ten: that is the strategy of my way. So what difference is there between the principle by which one beats ten and that by which a thousand beat ten thousand? Study this well. Still, in daily practice you cannot gather a thousand or ten thousand people to train this way. Even alone with the sword, gauge the wisdom of each enemy, know their strengths, weaknesses and methods, and through the wisdom and virtue of strategy master how to beat ten thousand; become expert in this way. Resolve firmly: who in the world will reach the straight way of my strategy, if not I? Who will master it? Forge it in the morning, refine it in the evening, and when you have polished it through, you will alone gain freedom, gain wonders of yourself, and powers beyond understanding. This is the breath of practising the method as a warrior.",
+     "pageEnd": 194
+    },
+    {
+     "frame": 121,
+     "page": 194,
+     "ja": "一場の次第と云事　場の位を見分る所、場に於て日をおふと云事有、日をうしろになして構ふる也、若所により日をうしろにする事ならざる時は、右のわきへ日をなす樣にすべし、座敷にてもあかりをうしろ右脇となす事同前也、うしろの場つまらざる樣に、左の場をくつろけ、右の脇の場を詰めて構度事也、夜るにても敵の見ゆる所にては、火をうしろにおひ、あかりを右脇にする事同前と心得て構ふべきもの也、敵を見おろすと云て、少しも高き所に構ふる樣に心得べし、座敷にては、上座を高き所と思ふべし、扨戰になりて敵を追廻す事、我左の方へ追廻す心、難所を敵のうしろにさせ、何れにても難所へ追懸る事肝要也、難所は敵に場を見せずと云ひて、敵に顏をふらせず、油斷なくせめ詰る心也、座敷にても敷居鴨居戶障子椽など、又柱などの方へ追詰るにも、場を見せずと云事同前也、何れも敵を追懸る方、足場のわるき所、又は脇にかまひの有所、何れも場の德を用ひて、場の勝を得ると云ふ心專にして、能々吟味し鍛錬有るべきもの也、",
+     "en": "On the order of the ground. In reading the ground, there is what is called taking the sun at your back: take your guard with the sun behind you. If the place does not allow the sun at your back, keep it to your right side. Indoors too, keep the light behind you or to your right. Take your guard so that you are not hemmed in behind, with room on your left and the right side closed. At night too, where the enemy can be seen, keep the fire behind you and the light to your right in the same way. Understand that you should take your guard on ground even a little higher, which is called looking down on the enemy. Indoors, think of the seat of honour as the high ground. When the fight begins and you drive the enemy round, drive them toward your left, put difficult ground at their back, and in any case drive them onto difficult ground. With difficult ground, the idea is to keep the enemy from seeing the ground: do not let them turn their head, and press them hard without a moment's slack. Indoors as well, drive them toward sills, lintels, doors, screens, verandas and pillars, in the same way, without letting them see the ground. Always drive the enemy toward bad footing or obstacles at the side, use the virtue of the ground and win by the ground. Make this your business, study it well and train it.",
+     "pageEnd": 195
+    },
+    {
+     "frame": 121,
+     "page": 195,
+     "ja": "一三ツの先と云事　三ツの先、一ツは我方より敵へかゝるせんけんの先と云ふ也、又一ツは敵より我方へかゝる時の先、是はたいの先と云也、又一ツは我もかゝり敵もかゝりあふ時の先、體々の先と云、是三ツの先也、何れの戰ひ始にも、此三ツの先より外はなし、先の次第を以て勝事を得るものなれば、先と云事兵法の第一也、此先の子細樣々は有りと云へ共、其時の利を先とし、敵の心を見、我兵法の智慧を以て勝事なれば、こまやかに書分る事に非ず、第一懸の先、我かゝらんと思ふ時、靜かにして居、俄かにはやくかゝる先、うへを强くはやくして底を殘す心の先、又我心をいかにも强くして、足は常の足に少はやく、敵のわきへよると、早くもみたつる先、又心をはなつて、初中後同じ事に敵をひしぐ心にて、底まで强き心に勝、是何れも懸の先也、第二待の先、敵我方へかゝりくる時、少しもかまはずよわき樣に見せて、敵近くなつてづんとつよくはなれて、飛付樣に見せて、敵のたるみを見て、直に强く勝事、是一ツの先、又敵かゝりくる時、我も猶强くなつて出る時、敵のかゝる拍子のかはる間をうけ、",
+     "en": "On the three initiatives. Of the three initiatives, one is the initiative when you attack the enemy, called ken no sen, the initiative of attack. Another is the initiative when the enemy attacks you, called tai no sen, the initiative of waiting. The third is the initiative when you and the enemy attack each other, called tai-tai no sen, the initiative of meeting. These are the three. At the start of any fight there is nothing but these three initiatives. Since victory comes from the order of the initiative, initiative is the first thing in strategy. There are many details to it, but since you take as your initiative whatever advantage the moment holds, read the enemy's mind and win by the wisdom of your strategy, I will not write it out in detail. First, the initiative of attack. When you mean to attack, stay calm, then attack suddenly and fast. Or attack strong and fast on the surface while holding something back in the depths. Or make your mind as strong as you can, move your feet a little faster than usual, and as you close on the enemy, storm in at once. Or set the mind free, crush the enemy with the same spirit from beginning to middle to end, and win by a heart that is strong to the bottom. All of these are the initiative of attack. Second, the initiative of waiting. When the enemy comes at you, pay it no heed and seem weak; as they come close, spring strongly away, make as if to leap at them, see their slackness and win at once, strongly. That is one way. Or, when the enemy comes at you, become still stronger and go out to meet them, catch the interval where the rhythm of their attack changes,",
+     "pageEnd": 196
+    },
+    {
+     "frame": 122,
+     "page": 196,
+     "ja": "其儘勝を得る事、是待の先の理也、第三體々の先、敵はやくかゝるには、我靜に强くかゝり、敵近くなつて、づんと思ひける身にして、敵のゆとりの見ゆる時、直に强く勝、又敵靜かにかゝる時、我身うきやかに少はやくかゝりて、敵近くなりてひともみもみ、敵の色に隨て强く勝事、是體々の先也、此儀濃に云分がたし、此書付を以て、大形工夫有べし、此三ツの先、時に隨ひ理に隨ひ、いつにても、我方よりかゝる事には非るものなれ共同じくは我方よりかゝりて、敵をまはしたき事也、何れも先の事、兵法の智力を以て、必ず勝事を得る心、能々鍛錬有べし、",
+     "en": "and win right there. This is the principle of the initiative of waiting. Third, the initiative of meeting. When the enemy attacks fast, attack calmly and strongly; as they come close, set your body firm with resolve, and when you see them ease, win at once, strongly. When the enemy attacks calmly, attack a little fast with a light body; as they come close, give one surge, and win strongly according to their colour. This is the initiative of meeting. It is hard to put in detail; work it out broadly from what is written. These three initiatives depend on the moment and on the principle; you are not always the one who attacks first. Even so, if you can, attack first and lead the enemy round. In every case, the initiative is a matter of surely winning through the wisdom of strategy. Train it well.",
+     "pageEnd": 197
+    },
+    {
+     "frame": 122,
+     "page": 197,
+     "ja": "一枕をおさふると云事　枕をおさふるとは、かしらをあげさせずと云ふ心也、兵法勝負の道に限つて、人に我身をまはされて、あとにつく事惡し、いかにもして敵を自由にまはし度事也、然るによつて、敵も左樣に思ひ、我も其心あれ共、人のする事をうけがはすしては叶がたく、兵法に敵の打所をとめ、つく所をおさへ、くむ所をもぎはなしなどする事也、枕をおさふると云ふは、我實の道を得て、敵にかゝりあふ時、敵何事にても思ふきざしを敵のせぬ內に見知りて、敵の打と云うつのうの字のかしらをおさへて、後をさせざる心、枕をおさふる心也、たとへば敵のかゝると云かの字をおさへ、とぶと云との字のかしらをおさへ、きると云きの字のかしらをおさふる、皆以て同じ心也、敵我にわざをなす事につけて、役にたゝざる事を敵にまかせ、役にたつ事をばおさへて、敵にさせぬ樣にする所、兵法の專也、是も敵のする事をおさへん〳〵とする心後手也、先我は何事にても、道にまかせてわざをなす內に、敵もわざをせんと思ふかしらをおさへて、何事も役に立せず、敵をこなす所、是兵法の達者、鍛煉の故也、枕をおさふる事、能々吟味有べきなり、",
+     "en": "On holding down the pillow. Holding down the pillow means not letting the enemy raise their head. In the way of contests of strategy, it is bad to be led around by the enemy and to follow after. Lead the enemy round freely, whatever it takes. The enemy wants the same and so do you, so you cannot manage it without dealing with what the other does. In strategy you stop the enemy's strike, hold down their thrust, wrench free of their grapple. Holding down the pillow means: when you have the true way and engage the enemy, you see the first sign of whatever the enemy intends before they do it, hold down the head of it, the first letter of 'strike', and do not let them carry it through. That is holding down the pillow. Hold down the first letter of 'attack', the first letter of 'leap', the first letter of 'cut': it is all the same spirit. When the enemy tries a technique on you, leave to them what is of no use, and hold down what is of use so that they cannot do it: this is the essence of strategy. But trying to hold down whatever the enemy does is itself a following mind. First, while you do everything according to the way, hold down the head of the enemy's intent as they mean to act, so that nothing they do is of use, and handle them freely. This is the mastery of strategy, and comes from training. Study holding down the pillow well.",
+     "pageEnd": 199
+    },
+    {
+     "frame": 123,
+     "page": 199,
+     "ja": "一とをこすと云事　渡を越すと云は、たとへば海を渡るに、瀨戶と云所も有、又は四十里五十里とも長き海を越所を渡と云也、人間の世を渡るにも、一代の內にはとをこすと云所多かるべし、船路にして其との所を知り、船の位を知り、日なみを知りて、友船は出さず共、其時の位をうけ、或はひらきの風にたより、或は追風をも受、若し風替りても、二里三里はろかちをもつても港に着を心得て、船を乘とり渡を越所也、其心を得て人の世を渡るにも、一大事にかけて渡を越と思ふ心有べし、兵法戰のうちにも、とをこす事肝要也、敵の位を受我身の達者を覺え、其理を以てとをこす事、よき船頭の海路を越と同じ、渡を越ては亦心安き所也、とをこすと云事、敵によわみをつけ我身も先になりて、大形はや勝所也、大小の兵法の上にも、とをこすと云心肝要也、能々吟味有べし、",
+     "en": "On crossing over. To cross over is like crossing the sea: there are narrow straits, and long crossings of forty or fifty ri, and these are called crossings. In crossing through life too, there will be many points of crossing over in one lifetime. On a sea route you know the crossing, know the state of your ship, know the day; even with no companion ship, you take the conditions as they are, rely on a side wind or catch a following wind, and if the wind changes, know that you can row the last two or three ri to harbour; so you command the ship and make the crossing. With that understanding, in crossing through life too, take a crossing as a great matter and resolve to cross it. In a fight, crossing over is essential. Read the enemy's position, know your own skill, and cross by that principle, as a good captain crosses a sea route. Once you are across, you are at ease again. Crossing over means making the enemy weak and taking the initiative yourself; for the most part you have already won. In strategy large and small, the spirit of crossing over is essential. Study it well.",
+     "pageEnd": 200
+    },
+    {
+     "frame": 124,
+     "page": 200,
+     "ja": "一けいきを知ると云事　景氣を見ると云は、大分の兵法にして、敵の榮え衰へを知り、相手の人數の心を知り、其場の位を受け、敵の景氣を能見受け、我人數何としかけ、此兵法の理にて慥に勝と云所をのみこみて、先の位を知て戰所也、又一分の兵法も、敵のながれを辨へ、相手の人柄を見かけ、人の强き弱き所を見付け、敵の氣色にちがふ事をしかけ、敵のめりかりを知り、其間の拍子を能知りて、先をしかくる所肝要也、物事の景氣と云事は、我智力强ければ、必見ゆる所也、兵法自由の身に成ては、敵の心を能計て勝道多かるべき事也、工夫有べし、",
+     "en": "On knowing the situation. Seeing the situation means, in strategy on the large scale, knowing whether the enemy is rising or declining, knowing the mind of the opposing troops, taking in the state of the ground, reading the enemy's situation well, taking in how to set your troops on and where you can surely win by this principle, and fighting with knowledge of what lies ahead. In strategy for one person too, it is essential to understand the enemy's school, judge your opponent's character, find their strong and weak points, do what goes against their mood, know their highs and lows, know well the rhythm of the interval, and take the initiative. If your wisdom is strong, the situation of things will always be visible. Once you have become free in strategy, there will be many ways to win by measuring the enemy's mind well. Work at this.",
+     "pageEnd": 201
+    },
+    {
+     "frame": 124,
+     "page": 201,
+     "ja": "一けんをふむと云事　劍をふむと云心は、兵法に專ら用る儀也、先大きなる兵法にしては、弓鐵砲に於ても、敵我方へ打かけ、何事にてもしかくる時、敵の弓鐵砲にてもはなしかけて、其あとにかゝるによつて、又弓をつかひ又鐵砲に藥をこみてかゝりこむ時、こみ入かたし、弓鐵砲にても敵のはなつ內に、はやくかゝる心也、早くかゝれば矢もつかひがたし、鐵砲も打得ざる心也、物每を敵のしくると、其儘其理を受て、敵のする事を踏付て勝心也、又一の兵法も、敵の打出す太刀のあとへ打ては、とたん〳〵となりて、はかゆかざる所也、敵の打出す太刀は、足にてふみ付る心にして、打出す所をかち、二度目を敵の打得ざる樣にすべし、踏と云は足には限るべからず、身にてもふみ、心にてもふみ、勿論太刀にてもふみ付て、二の目を敵に能させざる樣に心得べし、是則物每の先の心也、敵と一度にといひてゆきあたる心にてはなし、其儘あとに付心也、能々吟味有べし、",
+     "en": "On treading down the sword. The spirit of treading down the sword is used constantly in strategy. First, in strategy on the large scale: with bows and guns, when the enemy shoots at you or makes any move, if you wait for them to loose their bows and guns and then attack, they will have nocked arrows again and loaded powder again, and it will be hard to break in. The spirit is to attack quickly while the enemy is still loosing. If you attack fast, they can hardly use their arrows or fire their guns. Whatever the enemy does, take its principle as it comes, tread it down and win. In strategy for one person too, if you strike after the enemy's sword has struck, it becomes clash after clash and gets nowhere. Tread down the enemy's sword as it comes out, as if with your feet; win where it comes out, and do not let them strike a second time. Treading is not only with the feet. Tread with the body, tread with the mind, and of course tread with the sword, and understand how not to let the enemy make a second move. This is the spirit of the initiative in all things. It does not mean meeting the enemy at the same instant; it means sticking right behind. Study it well.",
+     "pageEnd": 202
+    },
+    {
+     "frame": 125,
+     "page": 202,
+     "ja": "一くづれを知ると云事　崩と云事は物事ある物也、其家のくづるゝ身のくづるゝ、敵のくづるゝ事も、時のあたりて拍子ちがひになりてくづるゝ所也、大分の兵法にしても、敵のくづるゝ拍子を得て、其間をぬかさぬ樣に追たつる事肝要也、崩るゝ所のいきをぬかしては、たてかへす所有べし、又一分の兵法にも戰內に敵の拍子ちがひてくづれ目の付もの也、其ほとを油斷すれば、又たちかへり新敷なりて、はかゆかざる所也、其くづれめに付、敵のかほたてなをさゞる樣に慥に追かくる所肝要也、追かくるは直に强き心也、敵たてかへさゞる樣に打はなすもの也、打はなすと云事、能々分別有べし、はなれざればしたるき心有、工夫すべきもの也、",
+     "en": "On knowing collapse. Collapse happens in all things. A house collapses, a person collapses, an enemy collapses: things collapse when the moment comes and the rhythm goes wrong. In strategy on the large scale, it is essential to catch the rhythm of the enemy's collapse and pursue them without letting the moment slip. If you miss the breath of collapse, they may recover. In strategy for one person too, in a fight the enemy's rhythm goes wrong and the seam of collapse appears. If you are careless then, they recover and come back fresh, and you get nowhere. It is essential to pursue them surely at that seam so they cannot raise their face again. To pursue is a straight, strong spirit. Strike them apart so they cannot recover. Understand well what striking apart means. If they are not separated, things drag on. Work at this.",
+     "pageEnd": 203
+    },
+    {
+     "frame": 125,
+     "page": 203,
+     "ja": "一敵になると云事　敵になると云は、我身を敵になり替て思ふべきと云所也、世の中を見るに、ぬすみなどして家の內へ取籠る樣なるものをも、敵を强く思なすもの也、敵になりて思へば、世の中の人を皆相手とし、にげこみてせんかたなき心也、取籠るものは雉子也、打果しに入る人は鷹也、能々工夫有べし、大きなる兵法にしても、敵といへば强く思ひて、大事にかくるもの也、よき人數をもち、兵法の道理を能知り、敵に勝と云所を能うけては、氣遣すべき道に非ず、一分の兵法も敵になりて思ふべし、兵法能心得て道理强く、其道達者なるものに於ては、必ずまくると思ふ所也、能々吟味すべし、",
+     "en": "On becoming the enemy. Becoming the enemy means putting yourself in the enemy's place and thinking from there. In the world, even someone who has stolen and barricaded himself in a house is thought of as a strong enemy. But think as the enemy: he has the whole world as his opponent, has fled inside and has no way out. The one barricaded in is the pheasant; the one who goes in to finish him is the hawk. Work at this well. In strategy on the large scale too, people think of the enemy as strong and become cautious. If you have good troops, know the principle of strategy well and understand how to beat the enemy, there is nothing to worry about. In strategy for one person too, think as the enemy. Against someone who knows strategy well, is strong in its principle and is expert in the way, the enemy is sure to think he will lose. Study this well.",
+     "pageEnd": 204
+    },
+    {
+     "frame": 126,
+     "page": 204,
+     "ja": "一四手をはなすと云事　四手をはなすとは、敵も我も同じ心にはりやう心になつては、戰のはかゆかざるもの也、はりやう心になると思はゞ、其儘心をすてゝ、別の利にて勝事を知る也、大分の兵法にしても、四手の心にあれば、果敢ゆかず、ひとの先する事也、はやく心をすてゝ、敵の思はざる利にて勝事專也、亦一分の兵法にても、四手になると思はゞ、其儘心をかへて、敵の位を得て、各別替りたる利を以て勝を辨ふる事肝要也、能々分別すべし、",
+     "en": "On letting go of four hands. Letting go of four hands means: when you and the enemy are locked in the same mind, straining against each other, the fight gets nowhere. When you see that you are locked in this straining, drop that mind at once and know how to win by another principle. In strategy on the large scale too, with the four-hands mind you get nowhere and lose people. Quickly drop that mind and win by a principle the enemy does not expect; that is the essence. In strategy for one person too, when you feel you are locked four hands to four, change your mind at once, read the enemy's position, and know how to win by a completely different principle. This is essential. Discern it well."
+    },
+    {
+     "frame": 126,
+     "page": 204,
+     "ja": "一かげをうごかすと云事　陰を動かすと云は、敵の心の見えわかぬ時の事也、大分の兵法にしても、何共敵の位の見わけざる時は、我かたより强くしかくる樣に見せて、敵の手だてを見る者也、手だてを見ては、各別の利にて勝事やすき所也、又一分の兵法にしても、敵うしろに太刀を構へ、脇に構へたる樣なる時は、ふつと打んとすれば、敵思ふ心を太刀に顯す者也、顯れ知るゝに於ては、其儘利をうけて、慥に勝を知るべきもの也、油斷すれば拍子はぬくる者也、能々吟味有べし、",
+     "en": "On moving the shadow. Moving the shadow is for when you cannot see the enemy's mind. In strategy on the large scale, when you cannot read the enemy's position at all, make a show of attacking strongly and see their methods. Once you have seen their methods, it is easy to win by a different principle. In strategy for one person too, when the enemy holds their sword behind them or to the side, make a sudden feint to strike, and the enemy will show their intent in their sword. Once it is shown and known, take the advantage at once and win surely. If you are careless, the rhythm slips away. Study this well.",
+     "pageEnd": 205
+    },
+    {
+     "frame": 126,
+     "page": 205,
+     "ja": "一かげをおさふると云事　影をおさふると云は、敵のかたよりしかくる心の見えたる時の事也、大分の兵法にしては、敵のわざをせんとする所をおさふると云ひて、我方より其利をおさふる所を、敵に强く見すれば、强きにおされて敵の心替る事也、我も心をちがへて、空なる心より、先をしかけて勝所也、一分の兵法にしても、敵のおこる强き氣ざしを利の拍子を以てやめさせ、やみたる拍子に我勝利をうけて、先をしかくるもの也、能々工夫有べし、",
+     "en": "On holding down the shadow. Holding down the shadow is for when you see the enemy's intent to attack. In strategy on the large scale, this means holding down the very point where the enemy means to act: show the enemy strongly that you are holding down that advantage, and pressed by that strength, their mind changes. Then change your own mind too, and from an empty mind take the initiative and win. In strategy for one person too, stop the strong rising sign of the enemy with a rhythm of advantage, and in the rhythm where it stops, take your victory and seize the initiative. Work at this well.",
+     "pageEnd": 206
+    },
+    {
+     "frame": 127,
+     "page": 206,
+     "ja": "一うつらかすと云事　移らかすと云は、物每に有もの也、或はねむりなども移り、或はあくびなどのうつるもの也、時のうつるも有、大分の兵法にして、敵うはきにしてことをいそぐ心の見ゆる時は、少しも夫にかまはざる樣にして、いかにもゆるりとなりて見すれば、敵も我事に受てきざしたるむ物なり、其うつりたると思ふ時、我方より空の心にして、はやく强くしかけて、勝利を得るもの也、一分の兵法にしても、我身も心もゆるりとして、敵のたるみの間をうけて、强く早く先にしかけて勝所專也、亦よわすると云て、是に似たる事有、一ツはたいくつの心、一ツはうかつく心、一ツはよわくなる心、能々工夫有べし、",
+     "en": "On passing it on. Passing it on happens in all things. Sleepiness passes from one to another, and yawning passes on. The mood of a moment passes on too. In strategy on the large scale, when the enemy is restless and you see they are in a hurry, pay it no heed at all and make a show of being completely relaxed; the enemy takes it from you and their edge slackens. When you think it has passed to them, empty your mind, attack fast and strong, and win. In strategy for one person too, relax body and mind, catch the moment when the enemy slackens, and attack first, strong and fast; this is the essence. There is a similar thing called making them drunk: one is a bored mind, one is a careless mind, and one is a weakened mind. Work at this well.",
+     "pageEnd": 207
+    },
+    {
+     "frame": 127,
+     "page": 207,
+     "ja": "一むかつかすると云事　むかつかすると云は、物每に有、一ツにはきはどき心、二ツにはむりなる心、三ツには思はざる心、能吟味有べし、大分の兵法にして、むかつかする事肝要也、敵の思はざる所へ、いきとふしくしかけて、敵の心のきはまらざる內に、我利を以て先をしかけて勝事肝要也、又一分の兵法にしても、はじめゆるりと見せて、俄に强くかゝり、敵の心のめりかり働くにしたがひ、いきをぬかさず、其儘利をうけて勝を辨ふる事肝要なり、能々吟味有べき也、",
+     "en": "On unsettling. Unsettling happens in all things. One is a mind on the edge; two, an unreasonable mind; three, an unexpected mind. Study it well. In strategy on the large scale, unsettling is essential. Attack fiercely where the enemy does not expect it, and before their mind is settled, seize the initiative with your advantage and win: this is essential. In strategy for one person too, seem relaxed at first, then suddenly attack strongly, and as the enemy's mind rises and falls, do not let the breath slip; take the advantage at once and win. This is essential. Study it well."
+    },
+    {
+     "frame": 127,
+     "page": 207,
+     "ja": "一おびやかすと云事　おびゆると云事、物每に有事也、思ひよらぬ事におびゆる心也、大分の兵法にしても、敵をおびやかす事、眼前の事に非ず、或は物の聲にてもおびやかし、或は小を大にしておびやかし、又かたわきより不斗おびやかす事、是おびゆる所也、其おびゆる拍子を得て、其利を以て勝べし、一分の兵法にしても、身を以ておびやかし、太刀を以ておびやかし、聲を以ておびやかし、敵の心になき事をしかけておびゆる所の利を受て、其儘勝を得る事肝要也、能々吟味有べし、",
+     "en": "On frightening. Fright happens in all things: the mind is frightened by what it does not expect. In strategy on the large scale, frightening the enemy is not only a matter of what is in front of their eyes. Frighten them with noise, frighten them by making the small seem large, frighten them suddenly from the flank: this is where fright comes. Catch the rhythm of their fright and win by that advantage. In strategy for one person too, frighten with the body, frighten with the sword, frighten with the voice; do what the enemy does not have in mind, take the advantage of their fright, and win right there. This is essential. Study it well.",
+     "pageEnd": 208
+    },
+    {
+     "frame": 128,
+     "page": 208,
+     "ja": "一まぶるゝと云事　まぶるゝと云は、敵我手近くなつて、互に强くはりあひて、果敢ゆかざると見れば、其儘敵と一ツにまぶれあひて、まぶれあひたる其內に、利を以て勝事肝要也、大分小分の兵法にも、敵我方わけては、互に心はりあひて勝のつかざる時は、其儘敵にまぶれて、互にわけなくなる樣にして、其內の德を得、其內の勝を知りて、强く勝事專也、能々吟味有べし、",
+     "en": "On mingling. Mingling means: when you and the enemy are close and straining hard against each other and you see it getting nowhere, mingle with the enemy as one, and in that mingling win by advantage. This is essential. In strategy large and small, when the sides are divided, straining against each other with no decision, mingle with the enemy at once so that there is no division between you, find the advantage within it, know the victory within it, and win strongly; this is the essence. Study it well.",
+     "pageEnd": 209
+    },
+    {
+     "frame": 128,
+     "page": 209,
+     "ja": "一かどにさはると云事　角にさはると云は、物事强き物をおすに、其儘直におしこみがたきもの也、大分の兵法にしても、敵の人數を見てはり出强き所の角にあたりて、其利を得べし、角のめるに隨ひ、惣もみなめる心有、其なめる內にもかどかどに心得て、勝利を受る事肝要也、一分の兵法にしても、敵の體のかどにいたみをつけ、其體少しもよわくなりくづるゝ體になりては、勝事やすきもの也、此事能々吟味して、勝所を辨ふる事專也、",
+     "en": "On injuring the corners. Injuring the corners: when you push against something strong, it is hard to push it straight in. In strategy on the large scale, look at the enemy's troops, strike the corner where they jut out strongest, and gain the advantage. As the corner weakens, the whole weakens with it. Even as it weakens, keep your mind on each corner and take the victory. This is essential. In strategy for one person too, if you injure the corners of the enemy's body, once the body weakens even a little and begins to collapse, winning is easy. Study this well and know where victory lies; this is the essence."
+    },
+    {
+     "frame": 128,
+     "page": 209,
+     "ja": "一うろめかすと云事　うろめかすと云は、敵に慥なる心をもたせざるやうにする所也、大分の兵法にしても、戰の場に於て敵の心を計り、我兵法の智力を以て、敵の心をそこゝとなし、とのかうのと思はせ、おそしはやしと思はせ、敵うろめく心になる拍子を得て、慥に勝所を辨ふる事也、又一分の兵法にして、我時にあたりて色々のわざをしかけ、或は打と見せ、或はつくと見せ、又は入込と思はせ、敵のうろめく氣ざしを得て、自由に勝所、是戰の專也、能々吟味有べし、",
+     "en": "On confusing. Confusing means not letting the enemy have a sure mind. In strategy on the large scale, on the field of battle, gauge the enemy's mind, and with the wisdom of your strategy, set their mind wandering here and there, make them think this or that, think slow or fast; catch the rhythm when they become confused, and know how to win surely. In strategy for one person too, at the right moment try various techniques: seem to strike, seem to thrust, make them think you will close in; catch the sign of the enemy's confusion and win freely. This is the essence of fighting. Study it well.",
+     "pageEnd": 210
+    },
+    {
+     "frame": 129,
+     "page": 210,
+     "ja": "一三ツの聲と云事　三ツの聲とは、初中後の聲と云て、三ツにかけ分る事也、所により聲をかくると云事專也、聲はいきほひなるによつて、火事などにもかけ、風波にもかけ、聲は勢力を見するもの也、大分の兵法にしても、戰より初めにかくる聲は、いか程もかさをかけて聲をかけ、又戰ふ間の聲は、調子をひきて、底より出る聲にてかゝり、勝て後あとに大きに强くかくる、是三ツの聲也、又一分の兵法にしても、敵をうごかさん爲、打と見せて、頭よりゑいと聲をかけ、聲の跡より太刀を打出すもの也、亦敵を打て、跡に聲をかくる事、勝を知らする聲也、是を先後の聲と云、太刀と一度に大きに聲をかくる事なし、若戰の內にかくるは、拍子にのる聲、ひきてかくるなり、能々吟味有べし、",
+     "en": "On the three shouts. The three shouts are the shouts of beginning, middle and after, divided into three. To shout according to the situation is essential. The voice is momentum: people shout at fires, shout at wind and waves; the voice shows force. In strategy on the large scale, the shout at the start of battle is raised as large and full as possible. The shout during the fight is low in pitch, rising from the depths, as you attack. After you win, you shout loud and strong. These are the three shouts. In strategy for one person too, to move the enemy, feint a strike and shout 'Ei!' at the head of it, and bring the sword out after the shout. After striking the enemy, shout to announce the win. This is called the shout of before and after. One does not shout loudly at the same moment as the sword. If you shout during a fight, it is a shout that rides the rhythm, kept low. Study it well.",
+     "pageEnd": 211
+    },
+    {
+     "frame": 129,
+     "page": 211,
+     "ja": "一まぎるゝと云事　まぎるゝと云は、大分の戰にしては、人數を互にたて、合敵の强き時、まぎるゝと云て、敵の一方へかかり、敵くづるゝを見ばすてゝ、又强き方へかゝる、大形つゞらをりにかゝる心也、一分の兵法にして敵を大勢よするも、此心專也、方々をかたす方々にけは又强き方へかゝり、敵の拍子を得てよき拍子に左右とつゞらをりの心におもひて、敵の色を見合てかゝるもの也、其敵の位を得打とほるに於ては、少も引心なく、强くかつ利也、一分入身の時も、敵の强きには其心ありまぎるゝと云事、一足も引事をしらず、まぎれゆくと云心、能々分別すべし、",
+     "en": "On weaving through. Weaving through means, in a battle on the large scale, when the troops are deployed and the enemy is strong, attacking one side of the enemy, and when you see it collapse, leaving it and attacking the strong side, as if zigzagging back and forth. In strategy for one person against many, this spirit is the essence. Do not defeat them side by side; when one side gives way, go at the strong side, catch the enemy's rhythm, and moving left and right on a good rhythm, zigzagging, attack as you read the enemy's colour. When you have the measure of the enemy and break through, the advantage is to win strongly without the least thought of drawing back. When you enter against a single strong enemy, the spirit is the same. Weaving through means not knowing how to take a single step back, and pressing on through. Discern this well.",
+     "pageEnd": 212
+    },
+    {
+     "frame": 130,
+     "page": 212,
+     "ja": "一ひしぐと云事　ひしぐと云は、縱ば敵をよわく見なして、我つよめになつて、ひしぐと云ふ心專也、大分の兵法にしても、敵に人數のくらゐを見こなし、又は大勢なり共、敵うろめきてよわみつく所なれば、ひしぐと云て、かしらよりかさをかけて、おつひしぐ心なり、ひしぐ事よわければもてかへす事有、手の內ににぎつてひしぐ心能々分別すべし、又一分の兵法の時も、我手にふそくのもの、又は敵の拍子ちがひすさりめになる時、少しもいきをくれず、目を見合ざる樣になし、眞直にひしぎつくる事肝要也、少しもおきたてさせぬ所第一也、能々吟味有べし、",
+     "en": "On crushing. Crushing means seeing the enemy as weak, becoming strong yourself, and crushing them; that is the spirit. In strategy on the large scale, when you see through the enemy's numbers, or when, many as they are, the enemy is confused and weakening, crush them: bear down from the top and crush them flat. If the crushing is weak, they may recover. Discern well the spirit of crushing them as if held in your fist. In strategy for one person too, when the opponent is less skilled than you, or when the enemy's rhythm goes wrong and they begin to back away, do not give them a breath, do not even meet their eyes, and crush them straight through; this is essential. Not letting them rise again in the least is the first thing. Study it well.",
+     "pageEnd": 213
+    },
+    {
+     "frame": 130,
+     "page": 213,
+     "ja": "一さんかいのかわりと云事　山海の心と云は、敵我戰の內に同じ事を度々する事惡き所也、同じ事二度は是非に及ばず、三度するに非ず、敵にわざをしかくるに、一度にて用ひずば、今一ツもせきかけて其利におよばず、各別替りたる事をほつとしかけ、それにもはかゆかずば、又各別の事をしかくべし、然るによつて、敵山と思はゞ海としかけ、海と思はゞ山としかくる心、兵法の道なり、能々吟味有べき事也、",
+     "en": "On changing between mountain and sea. The spirit of mountain and sea means that it is bad to do the same thing again and again when fighting the enemy. Doing the same thing twice cannot be helped, but do not do it three times. When you try a technique on the enemy and it does not work the first time, pressing again will gain nothing; try something quite different, suddenly. If that too gets nowhere, try something different again. So, if the enemy thinks mountain, attack as sea; if they think sea, attack as mountain. This is the way of strategy. Study it well."
+    },
+    {
+     "frame": 130,
+     "page": 213,
+     "ja": "一そこをぬくと云事　底を拔と云は、敵と戰ふに、其道の利を以て上は勝と見ゆれ共、心をたへさゞるによつて、上にてはまけ下の心はまけぬ事有、其儀に於ては、我俄に替りたる心になつて、敵の心をたやし、底よりまくる心に敵のなる所見る事也、此底を拔く事、太刀にても拔、又身にてもぬき、心にてもぬく所有、一道には辨ふべからず、底より崩れたるは我心殘すに及ばず、さなき時は殘す心也、殘す心あれば、敵くづれがたき事也、大分小分の兵法にしても、底をぬく所能々鍛錬有べし、",
+     "en": "On knocking out the bottom. Knocking out the bottom means: when you fight the enemy and by the principle of the way you seem to have won on the surface, the enemy's spirit is not yet extinguished, so they are beaten on the surface but not beaten in the heart beneath. In that case, change your mind suddenly, extinguish the enemy's spirit, and see that they come to feel beaten from the bottom. You knock out the bottom with the sword, with the body, and with the mind. It cannot be understood in one way only. When the enemy has collapsed from the bottom, you need not keep your guard; otherwise, keep it. If the enemy keeps something back, they are hard to break. In strategy large and small, train well in knocking out the bottom.",
+     "pageEnd": 214
+    },
+    {
+     "frame": 131,
+     "page": 214,
+     "ja": "一あらたになると云事　新たになるとは、敵我戰ふ時、もつるゝ心になつて、はかゆかざる時、我氣を振捨て、物每をあらしくはじむる心に思ひて、其拍子を受て勝を辨ふる所なり、新になる事は、何時も敵と我きしむ心になると思はゞ、其儘心を替て、各別の利を以て勝べき也、大分の兵法に於ても、新たになると云所辨ふる事肝要也、兵法の智力にては忽ち見ゆる所也、能々吟味有べし、",
+     "en": "On becoming new. Becoming new means: when you and the enemy are fighting and become entangled and get nowhere, throw off your mood, think as if beginning everything afresh, take that rhythm and know how to win. Becoming new means that whenever you feel you and the enemy are grinding against each other, you change your mind at once and win by a different principle. In strategy on the large scale too, it is essential to understand becoming new. With the wisdom of strategy, it shows itself at once. Study it well."
+    },
+    {
+     "frame": 131,
+     "page": 215,
+     "ja": "一そとうごしゆと云事　鼠頭午首と云ふは、敵と戰のうちに、互にこまかなる所を思ひ合て、もつるゝ心になる時、兵法の道を常に鼠頭午首〳〵と思ひて、いかにもこまかなる內に、俄に大きなる心にして、大小にかはる事、兵法一ツの心だて也、平生人の心も鼠頭午首と思ふべき所、武士の肝心也、兵法大分小分にしても、此心をはなるべからず、此事能々吟味有るべきもの也、",
+     "en": "On the rat's head and the ox's neck. Rat's head and ox's neck means: when, in fighting the enemy, both sides are absorbed in small details and become entangled, always think of the way of strategy as rat's head, ox's neck: in the midst of the smallest detail, suddenly become large of mind, changing between large and small. This is one of the dispositions of strategy. In everyday life too, a warrior should keep in mind rat's head and ox's neck; this is the heart of the warrior. In strategy large and small, do not part from this spirit. Study it well."
+    },
+    {
+     "frame": 131,
+     "page": 215,
+     "ja": "一しやうそつをしると云事　將卒を知るとは、いづれも戰に及ぶ時、わが思ふ道に至ては、たえず此法を行ひ、兵法の智力を得て、我敵たるものをば、皆我卒なりと思ひとつて、なしたき樣になすべしと心得、敵を自由にまはさんと思ふ所、我は將也、敵は卒也、工夫有べし、",
+     "en": "On knowing general and soldier. Knowing general and soldier means: whenever it comes to a fight and you have reached the way you mean, practise this method without pause, gain the wisdom of strategy, take all who are your enemies as your own soldiers, understand that you will make them do as you wish, and mean to lead the enemy round freely. You are the general; the enemy are the soldiers. Work at this."
+    },
+    {
+     "frame": 132,
+     "page": 216,
+     "ja": "一つかをはなすと云事　束をはなすと云に色々心有事也、無刀にて勝心有、又太刀にてかたざる心有、さま〳〵心のゆく所書付るに非ず、能々鍛錬すべし、",
+     "en": "On letting go of the hilt. Letting go of the hilt has several meanings. There is the spirit of winning without a sword, and the spirit of not winning with the sword. The many ways the mind can go I will not write. Train it well."
+    },
+    {
+     "frame": 132,
+     "page": 216,
+     "ja": "一いはをの身と云事　岩尾の身と云事、兵法を得道して、忽ち岩尾の如くに成て、萬事あたらざる所、うごかざる所、口傳",
+     "en": "On the body of a rock. The body of a rock means that when you have mastered strategy you become at once like a great rock, where nothing can touch you and nothing can move you. (Taught by word of mouth.)"
+    },
+    {
+     "frame": 132,
+     "page": 216,
+     "ja": "右書付る所、一流劍術の場にして、たえず思ひよる事のみ云顯し置もの也、今初て此利を書記物なれば、あとさきと書まぎるゝ心有て、こまやかに云わけがたし、乍去此道を學ぶべき人の爲には、心しゆるしに成るべきもの也、我若年より以來兵法の道に心をかけて、劍術一通りの事にも手をからし、身をからし、色々樣々の心に成り、他の流々をも尋見るに、或は口にていひかこつけ、或は手にてこまかなるわざをし、人目によき樣に見すると云ても、一ツも實の心に有べからず、勿論かやうの事しならひても、身をきかせならひ、心をきかせつくる事と思へ共、皆是道のやまひとなりて、後々までもうせがたくして、兵法の直道世にくちて道のすたる基也、劍術實の道になつて、敵と戰ひ勝事、此法聊替事有べからず、我兵法の智力を得て、直なる所を行ふに於ては、勝事うたがひ有べからざるもの也、",
+     "en": "What is written above is only what comes to my mind again and again in the field of my school's swordsmanship. Since I write down this principle for the first time, the order is sometimes confused and it is hard to explain in detail. Still, for those who would learn this way, it should serve as a guide for the mind. Since my youth my heart has been set on the way of strategy. I have worn out my hands and worn out my body on swordsmanship alone, taken up every kind of state of mind, and looked into the other schools. Some talk their way around things; some do fine tricks with the hands; however good they look to others, not one has true heart in it. Of course, learning such things may seem to train the body and the mind, but all of them become sicknesses of the way that are hard to lose even later, and they are the root by which the straight way of strategy rots in the world and the way decays. When swordsmanship becomes the true way and you fight and beat an enemy, this method does not change in the least. When you have gained the wisdom of my strategy and walk what is straight, there can be no doubt that you will win.",
+     "pageEnd": 217
+    },
+    {
+     "frame": 132,
+     "page": 217,
+     "kind": "colophon",
+     "ja": "正保二年五月十二日　新免武藏\n寺尾孫之丞殿\n寛文七年二月五日　寺尾夢世勝延（花押）\n山本源介殿",
+     "en": "Shōhō 2, fifth month, twelfth day (1645). Shinmen Musashi.\nTo Terao Magonojō.\nKanbun 7, second month, fifth day (1667). Terao Yumeyo Katsunobu (seal).\nTo Yamamoto Gensuke."
+    }
+   ]
+  },
+  {
+   "id": "kaze",
+   "ja": "風の巻",
+   "en": "The Wind Scroll",
+   "passages": [
+    {
+     "frame": 133,
+     "page": 218,
+     "ja": "兵法他流の道を知る事、他の兵法の流々を書付、風の卷として此卷に顯す所也、他流の道を知らずしては、我一の道慥に辨へがたく、他の兵法を尋見るに、大きなる太刀をとつて、强き事を專らにして、其わざをなすながれと有、或は小太刀と云ひて、短き太刀を以て道を勤るながれと有、或は太刀かず多くたくみ、太刀の搆を以て、おもてと云ひ、奧として道をつたふる流も有、是皆實の道に非る事、此卷の奧に慥に書顯し、善惡理非を知らする也、我一流の道理各別の儀也、他の流々藝にわたつて、身すぎの爲にして、色をかざり花をさかせ、うりものにこしらへたるによつて、實の道に非る事歟、亦世の中の兵法、劍術斗にちひさく見たて、太刀をふり習ひ、身をきかせて、手のかるゝ所を以て、勝事を辨へたるものか、何れも慥なる道に非ず、他流の不足成所、一々此書に書顯す也、能々吟味して、二刀一流の利を辨ふべきもの也、",
+     "en": "On knowing the ways of other schools. I write down the various schools of other strategies and set them out in this scroll as the Wind scroll. Without knowing the ways of other schools, it is hard to understand surely the way of my own school. Looking into other strategies, there are schools that take up a big sword, make strength their business and build their technique on it. There are schools called kodachi that work at the way with a short sword. There are schools that devise many sword techniques and hand down the way through sword guards, calling some outer forms and others inner secrets. That none of these is the true way I set out plainly later in this scroll, to make known good and bad, right and wrong. The principle of my school is of another order. Other schools have spread into the arts as a means of livelihood, dressing up in colour, making the flower bloom and fashioning themselves into goods for sale; is that not why they are not the true way? Or else they take the world's strategy to be small, swordsmanship alone, learn to swing the sword, train the body, and understand winning as a matter of skilled hands. None of these is a sure way. I set out in this book the shortcomings of other schools one by one. Study them well and understand the principle of Nitō Ichi-ryū.",
+     "pageEnd": 219
+    },
+    {
+     "frame": 133,
+     "page": 219,
+     "ja": "一他流に大きなる太刀を持事　他に大きなる太刀をこのむ流有、我兵法よりして、是をよわき流と見立る也、其故は他の兵法いかさまにも、人に勝と云理を知らずして、太刀の長きを德として、敵相遠き所より勝度と思ふによつて、長き太刀このむ心有べし、世の中にいふ一寸手まさりとて、兵法知らぬものゝ沙汰也、然るによつて兵法の利なくして、長きを以て遠く勝んとする、それは心のよわき故なるによつて、よわき兵法と見立る也、若敵相近く組合ほどの時は、太刀長き程打事もきかず、太刀のもとをりすくなく、太刀をにゝして小脇差手振の人におとるもの也、長き太刀好む身にしては、其云わけは有ものなれ共、夫は其身ひとりの理也、世の中の實の道より見る時は道理なき事也、長き太刀もたずして、短き太刀にては必まくべき事歟、或は其場により、うへしたわきなどのつまりたる所、或は脇差斗の坐にても、長きを好む心、兵法のうたがひとてあしき心也、人により小刀なるものも有、其身により長かたなさす事ならざる身も有、昔より大は小をかぬると云へば、むさと長きをきらふには非ず、長きとかたよる心を嫌ふ儀也、大分の兵法にして、長太刀は大人數也、短きは小人數也、小人數と大人數にて合戰はなるまじきものか、小人數にて大人數に勝たる例多し、我一流に於て左やうにかたつきせまき心嫌ふ事也、能々吟味有べし、",
+     "en": "On other schools that use an extra-long sword. Some schools favour an extra-long sword. From the standpoint of my strategy, I see these as weak schools. The reason is that these other strategies do not know the principle of beating others by any means at all; they count the length of the sword as a virtue and want to win from far off, and so they favour the long sword. The saying 'an inch longer, an inch ahead' is the talk of people who do not know strategy. So, without the principle of strategy, they try to win at a distance by length; that comes from a weak mind, and so I see it as weak strategy. If the enemy comes close enough to grapple, the longer the sword the harder it is to strike; it has little room to work, it becomes a burden, and they do worse than someone with a short sword or bare hands. Those who favour the long sword have their reasons, but those are reasons for themselves alone; seen from the true way of the world, they make no sense. Without a long sword, must one always lose with a short one? Or, depending on the place, where it is cramped above, below or to the sides, or where only short swords are worn, the mind that favours the long sword is a doubtful mind in strategy, and bad. Some people are small; some by their build cannot wear a long sword. Since of old it has been said that the large includes the small, I do not dislike length for no reason; what I dislike is a mind that leans toward length. In strategy on the large scale, the long sword is a large force and the short sword a small one. Can a small force not do battle with a large force? There are many examples of a small force beating a large one. In my school I dislike such a narrow, lopsided mind. Study this well.",
+     "pageEnd": 220
+    },
+    {
+     "frame": 134,
+     "page": 220,
+     "ja": "一他流に於てつよみの太刀と云事　太刀につよき太刀、よわき太刀と云事は有べからず、つよき心にてふる太刀はあらきもの也、あらき斗にては勝がたし、又つよき太刀と云て、人をきる時にして、むりにつよくきらんとすればきれざる心也、ためしものなどにきる心にも、つよくきらんとする事あしゝ、誰に於てもかたきときりやふに、よわくきらん、つよくきらんと思ふものなし、唯人をきりころさんと思ふ時は、つよき心もあらず、勿論よわき心にもあらず、敵のしぬる程と思ふ儀也、若はつよみの太刀にて、人の太刀つよくはればはりあまりて必あしき心也、人の太刀に强くあたれば、我太刀もおれくだくる所也、然るによつて、つよみの太刀などゝ云事なき事也、大分の兵法にしても、つよき人數を持、合戰に於てつよくかたんと思へば、敵もつよき人を持、戰もつよくせんと思ふ、それはいづれも同じ事也、物每に勝と云事、道理なくしては勝事あたはず、我道に於ては、少も無理なる事を思はず、兵法の智力を以て、如何樣にも勝所を得る心也、能々工夫有べし、",
+     "en": "On the 'strong sword' in other schools. There should be no such thing as a strong sword or a weak sword. A sword swung with a strong mind is rough, and with roughness alone it is hard to win. And with a so-called strong sword, if you try to cut a person forcefully, you will not cut. Even in test-cutting it is bad to try to cut strongly. No one, facing an enemy and cutting, thinks 'I will cut weakly' or 'I will cut strongly'. When you mean only to cut the person down, there is no strong mind, and of course no weak mind; you think only of cutting enough to kill. If you parry the enemy's sword strongly with a strong sword, you will overdo the parry, and that is always bad. If you hit the enemy's sword hard, your own sword may break. So there is no such thing as a strong sword. In strategy on the large scale too, if you have strong troops and think to win the battle by strength, the enemy too has strong people and thinks to fight strongly; both are the same. Winning at anything is impossible without principle. In my way I think nothing unreasonable, and through the wisdom of strategy I find how to win in any way. Work at this well.",
+     "pageEnd": 222
+    },
+    {
+     "frame": 135,
+     "page": 222,
+     "ja": "一他流に短き太刀を用ふる事　短き太刀斗にて勝んと思ふ所、實の道に非ず、昔より太刀かたなと云て、長きと短きと云ふ事を顯し置也、世の中に强力なる者は、大きなる太刀をもかろく振なれば、むりに短きを好む可にあらず、其故は長きを用て、鑓長太刀をも持物也、短き太刀を以て人の振太刀の透間をきらん、飛いらん、つかまんなどと思ふ心かたつきて惡し、又すきまをねらふ所、萬事後手に見えもつるゝと云心有て嫌事也、若は短かき物にて、敵へ入くまん、とらんとする事、大敵の中にて役に立ざる心也、短きにてし得たるものは、大勢をもきりはらはん、自由に飛ばんくるはんと思ふ共、皆うけ太刀と云物になりて、とりまぎるゝ心有て、慥成道にてはなき事也、同くは我身は强く直にして、人を追廻し、人に飛はねさせ、人のうろめく樣にしかけて、慥に勝所を專とする道也、大分の兵法に於ても其理有、同じくは人數かさを以て、敵を矢場にゑほし、卽時にせめつぶす心、兵法の專也、世の中人の物をしならふ事、へいぜいもうけつかはしつぬけつくゞりつしならへば、心道にひかされて、人にまはさるゝ心有、兵法の道直に正しき所なれば、正理を以て人を追廻し、人をしたがふる心肝要也、能く吟味有べし、",
+     "en": "On other schools that use a short sword. To think of winning with a short sword alone is not the true way. Since of old the long and short have been distinguished as tachi and katana. In the world, strong people swing even a large sword lightly, so there is no reason for them to force themselves to favour the short sword. Because they use length, they also carry spears and halberds. With a short sword, to think of cutting into the gaps in the enemy's swing, leaping in, or seizing them, is lopsided and bad. And aiming at gaps means everything is done in reply, which looks tangled; so it is disliked. To try to close in, grapple and seize the enemy with a short weapon is of no use among many enemies. Those who have trained with the short sword may think to cut through a crowd and leap and whirl freely, but it all becomes the sword that only receives, the mind becomes confused, and it is not a sure way. Rather, keep your own body strong and straight, drive the enemy round, make them jump and leap, set them confused, and make sure victory your business; that is the way. In strategy on the large scale the principle is the same: rather, with the weight of your numbers, take the enemy by surprise and crush them at once; this is the essence of strategy. When people in the world learn things, if day by day they practise receiving, parrying, slipping and ducking, their mind is pulled along that path and they are led round by others. The way of strategy is straight and right, so it is essential to drive others round by right principle and make them follow. Study this well.",
+     "pageEnd": 223
+    },
+    {
+     "frame": 135,
+     "page": 223,
+     "ja": "一他流に太刀かず多き事　太刀の數餘多にして、人に傳ふる事、道をうり物にしたてゝ、太刀數多くしりたるを、初心のものに深く思はせん爲成べし、兵法に嫌ふ心也、其故は人をきる事、色々あると思ふ所、まよふ心也、世の中に於て人をきる事替る道なし、知る者も知らざる者も、女童子も打たゝききると云道は、多くなき所也、若かわりてはつくそなくそと云外はなし、先きる所の道なれば、數の多かるべき子細にあらず、され共場により道に隨ひ、上わきなどのつまりたる所などいはゞ、太刀のつかへざるやうに持道なれば、五方とて五ツの數は有べきもの也、夫より外にとりつけて、手をねじ、身をひねりて飛ひらき、人をきる事、實の道に非ず、人をきるにねじてきられず、ひねりてきられず、飛てきられず、ひらいてきれず、かつて役に立ざる事也、我兵法に於ては、身なりも心も直にして、敵をひずませゆがませて、敵の心のねぢひねる所を勝事肝心也、能々吟味有べし、",
+     "en": "On the many sword techniques of other schools. Teaching a great number of sword techniques must be a way of making the way into goods for sale, so that beginners will think deeply of someone who knows many techniques. In strategy this mind is disliked. The reason is that to think there are many ways of cutting a person is a confused mind. In the world there is no different way of cutting a person. Whether you know or not, woman or child, the way of striking and cutting is not many things. If there are differences, they are no more than thrusting and sweeping. Since this is first of all the way of cutting, there is no reason for many techniques. Still, depending on the place and as the way requires, in places cramped above or at the side, there is a way of holding the sword so it does not catch, so there should be the five positions. To add anything beyond that, twisting the hands, turning the body, leaping and dodging to cut, is not the true way. To cut a person, you cannot cut by twisting, cannot cut by turning, cannot cut by leaping, cannot cut by dodging; it is of no use at all. In my strategy it is essential to keep body and mind straight, make the enemy twist and warp, and win where the enemy's mind twists and turns. Study it well.",
+     "pageEnd": 225
+    },
+    {
+     "frame": 136,
+     "page": 225,
+     "ja": "一他に太刀の搆を用る事　太刀の搆へを專らにする所ひが事也、世の中に搆のあらん事は、敵のなき時の事なるべし、其子細は、昔よりの例、今の世の法などゝして、法例をたつる事は、勝負の道には有べからず、其あいてのあしき樣にたくむ事也、物每に搆と云事は、ゆるがぬ所を用る心也、或は城をかまゆる、或は陣をかまゆるなどは、人にしかけられても、つよくうごかぬ心、是常の儀也、兵法勝負の道に於ては、何事も先手〳〵と心懸る事也、かまゆると云心は先手を待心也、能々工夫有べし、兵法勝負の道、人の搆をうごかせ、敵の心になき事をしかけ、或は敵をうろめかせ、或はむかつかせ、又はおびやかし、敵のまぎるゝ所の拍子の理をうけて勝事なれば、搆と云後手の心を嫌ふ也、然る故に我道に有搆無搆といひて、搆は有りて搆は無きと云所也、大分の兵法にも敵の人數の多少を覺え、其戰場の所を受、我人數の位を知り、其德を得て人數をたて戰をはじむる事、それ合戰の專也、人に先をしかけられたる事と、我人にしかくる時は、一倍もかはる心也、太刀を能搆へ、敵の太刀を能受、能はるとおぼゆるは、鑓長太刀を持て、さくにふりたると同じ、敵を打時は、又さく木をぬきて鑓長太刀につかふ程の心也、能々可有吟味事也、",
+     "en": "On the use of sword guards in other schools. To make the sword guard one's main concern is wrong. Guards in the world are things for when there is no enemy. The reason is that setting up rules from old precedent or the laws of the present day has no place in the way of contests. You must contrive things so that it goes badly for your opponent. In all things, a guard is a matter of using what does not waver. To guard a castle or set up a camp is to be strong and unmoving even when attacked; that is the ordinary sense. But in the way of contests in strategy, the mind is always on the first move, the first move. A guarding mind is a mind that waits for the first move. Work at this well. In the way of contests in strategy, you win by moving the enemy's guard, doing what is not in their mind, confusing them, unsettling them, frightening them, and taking the principle of the rhythm where they are thrown into disorder. So I dislike the after-the-fact mind called guarding. That is why in my way we speak of guard and no guard: there are guards, and there are no guards. In strategy on the large scale, to learn the size of the enemy's forces, take in the battlefield, know the state of your own troops, gain the advantage, deploy and begin the battle: this is the essence of warfare. When the enemy attacks first and when you attack first, the difference is twofold. To think you should guard well with the sword, receive well and parry well is like setting up spears and halberds as a palisade. When you strike the enemy, you should be ready to pull up the palisade stakes and use them as spears and halberds. Study this well.",
+     "pageEnd": 226
+    },
+    {
+     "frame": 137,
+     "page": 226,
+     "ja": "一他流に目付と云事　目付と云ひて、其流により敵の太刀に目を付るも有、又は手に目を付る流も有、或は顏に目を付、或は足などに目を付るも有、其ごとくとりわけて目を付んとしては、まぎるゝ心有て、兵法のやまひといふ物になるなり、其子細は鞠をける人は、鞠に能目を付ね共、びんすりをけ、おいまりをしながしてもけまはりてもける事、物になるゝと云所あれば、慥に目に見るに及ばず、又ほうかなとするものゝわざにも、其道になれては、戶びらを鼻にたて、刀を幾腰もたまなどにとる事、是皆慥に目付とはなけれ共、不斷手にふれぬれば、おのづから見ゆる所也、兵法の道に於ても、其敵〳〵としなれ、人の心の輕重を覺え、道を行得ては、太刀の遠近遲速迄も皆見ゆる儀也、兵法の目付は、大形其人の心に付たる眼也、大分の兵法に至ても、其敵の人數の位に付たる眼也、觀見二ツの見やう、觀の目つよくして、敵の心を見、其場の位を見、大きに目を付て、其戰のけいきを見、其折ふしの强弱を見て、まさしく勝事を得る事也、大小兵法に於て、ちひさく目を付る事なし、前にもしるす如く、濃にちひさく目を付るによつて、大きなる事をとりわすれ、まよふ心出きて、慥なる勝をぬかすもの也、此利能々吟味して鍛錬有べき也、",
+     "en": "On the gaze in other schools. On the gaze, depending on the school, some fix their eyes on the enemy's sword, some on the hands, some on the face, and some on the feet. Trying to fix the eyes on one particular thing like that confuses the mind and becomes what is called a sickness of strategy. The reason is this. Someone who kicks a ball does not fix their eyes hard on the ball, yet they can kick it past their temple, keep it up, kick it as they turn; once you are used to a thing, you need not look at it with the eyes. Or among jugglers, once they are at home in their art, they balance a door on their nose and toss several swords like balls. None of this is done by a fixed gaze; by constant handling, things become visible of themselves. In the way of strategy too, once you are used to one enemy after another, know the weight of people's minds and walk the way, you see even the distance and speed of the sword. The gaze of strategy is mainly an eye on the person's mind. In strategy on the large scale too, it is an eye on the state of the enemy's forces. Of the two ways of seeing, kan and ken, make the eye that perceives strong: see the enemy's mind, see the state of the ground, look broadly, see the situation of the battle, see the strength and weakness of the moment, and win surely. In strategy large and small, one does not fix the eyes on small things. As I wrote before, if you fix your eyes on small details, you forget the large things, the mind falls into confusion, and you let a sure victory slip. Study this principle well and train it.",
+     "pageEnd": 228
+    },
+    {
+     "frame": 138,
+     "page": 228,
+     "ja": "一他流に足つかひ有事　足のふみ樣に、浮足、飛足、はぬる足、ふみつむる足、からす足などゝ云て、色々さつそくをふむ事有、是皆我兵法より見ては不足に思ふ所也、浮足を嫌ふ事、其故は戰になりては、必ず足の浮たがるものなれば、いかにも慥にふむ道也、又飛足を好まざる事、飛足はとぶをこり有て飛びていつく心有、幾飛も飛と云理のなきによつて、飛足惡し、亦はぬる足、はぬると云心にて、はかの行かぬるもの也、踏つむる足、待の足とて、殊に嫌ふ事也、其外からす足、色々のさつそくなど有、或は沼ふけ、或は山川石原細道にても、敵ときり合ものなれば、所により飛はぬる事もならず、さつそくのふまれざる所有もの也、我兵法に於て、足に替る事なし、常の道をあゆむが如し、敵の拍子に隨ひ、いそぐ時、靜なる時の身の位を得て、たらずあまらず、足のしどろになき樣に有べき也、大分の兵法にしても、足をはこぶ事肝要也、其故は敵の心を知ず、むさとはやくかゝれば、拍子ちがひ勝がたきもの也、又足ふみ靜にては、敵うろめきありて、くづるゝと云所を見つけずして、勝事をぬかして、はやく勝負つけ得ざるもの也、うろめきくづるゝ場を見わけて、少も敵をくつろがせざる樣に勝事肝要也、能々鍛錬有べし、",
+     "en": "On footwork in other schools. In stepping there are the floating foot, the leaping foot, the springing foot, the stamping foot, the crow's foot and so on, many kinds of quick steps. From the standpoint of my strategy, all of these fall short. I dislike the floating foot because in a fight the feet always tend to float, so the way is to tread as surely as possible. I do not like the leaping foot, because leaping has a starting push and a mind that sticks once landed, and there is no principle in leaping again and again; so the leaping foot is bad. The springing foot, with its springing mind, gets nowhere. The stamping foot is a waiting foot, and especially disliked. There are other quick steps, such as the crow's foot. But you may have to fight an enemy in marsh or bog, on mountains, in rivers, on stony ground or narrow paths, where you cannot leap or spring and there is no room for quick steps. In my strategy the feet do not change; it is like walking an ordinary road. Follow the enemy's rhythm, take the body's position for hurrying and for calm, neither too little nor too much, so that the feet do not stumble. In strategy on the large scale too, moving the feet is essential. The reason is that if you attack fast and carelessly without knowing the enemy's mind, the rhythm goes wrong and it is hard to win. And if you tread too calmly, you will not catch the moment when the enemy is confused and collapsing, you will let the victory slip and not finish the contest quickly. It is essential to see the point where they are confused and collapsing and win without giving them a moment's ease. Train this well.",
+     "pageEnd": 229
+    },
+    {
+     "frame": 138,
+     "page": 229,
+     "ja": "一他の兵法にはやきを用る事　兵法のはやきと云所、實の道に非ず、はやきと云事は、物每の拍子の間にあはざるによつて、はやきおそきと云ふ心也、其道上手になりては、はやく見えざるもの也、縱人にはや道と云て、四十里五十里行ものも有、是も朝より晩迄はやくはしるにてはなし、道のぶかんなるものは、一日はしる樣なれ共、はかゆかざるもの也、亂舞の道に、上手の謠ふうたひに、下手のつけてうたへば、後るゝ心有て、いそがしきもの也、又皷太皷に老松をうつに、靜なる位なれ共、下手は是にもおくれさきたつ心有、高砂は急なる位なれ共、はやきと云事惡し、はやきはこけると云て、間に合ず、勿論おそきも惡し、是も上手のする事は、緩々と見えて間のぬけざる所也、諸事しつけたるものゝする事は、いそがしく見えざるもの也、此たとへを以て、道の理を知るべし、殊に兵法の道に於て、はやきと云事惡し、其子細は是も所によりて、沼ふけなどにて身足共に早くゆきがたし、太刀はいよいよはやくきる事なし、早くきらんとすれば、扇小刀の樣にはあらで、ちやくときれば、少もきれざるもの也、能々分別すべし、大分の兵法にしても、はやくいそぐ心惡し、枕をおさふると云心にては、少もおそき事はなき事也、人のむさとはやき事などには、そむくと云て靜になり、人につかざる所肝要也、此心の工夫鍛錬有べき事也、",
+     "en": "On speed in other strategies. Speed in strategy is not the true way. Speed is a matter of fast and slow, because things are out of rhythm with the interval. When one becomes skilled in a way, one does not look fast. There are people called fast walkers who go forty or fifty ri, but they do not run fast from morning to night. Someone unskilled may seem to run all day and still get nowhere. In the way of dance, when a poor singer sings along with a fine singer, they feel behind and get flustered. Or when drums play Oimatsu, though it is a calm piece, a poor drummer is behind or ahead. Takasago is a fast piece, but speed is bad. They say speed stumbles and misses the interval. Of course slowness is bad too. What a skilled person does looks unhurried and never loses the interval. Whatever an experienced person does, it does not look busy. From these examples, know the principle of the way. In the way of strategy especially, speed is bad. The reason is that here too, depending on the place, in marsh or bog, body and feet cannot move fast. The sword cuts even less by speed. If you try to cut fast, it is not like a fan or a knife; if you flick it, it does not cut at all. Discern this well. In strategy on the large scale too, a hurrying mind is bad. With the spirit of holding down the pillow, you are never the least bit slow. When others are carelessly fast, go against it and become calm; it is essential not to be drawn along by them. Work at this spirit and train it.",
+     "pageEnd": 231
+    },
+    {
+     "frame": 139,
+     "page": 231,
+     "ja": "一他流に奧表と云事　兵法の事に於て何れを表といひ何れを奧と云ん、藝によりことにふれて、極意秘傳などゝいひて、奧口あれ共、敵と打合時の理に於ては、表にて戰ひ、奧をもつてきると云事に非ず、我兵法のおしへ樣は、始て道を學ぶ人には、其わざのなりよき所をさせならはせ、合點の早くゆく理を先に敎へ、心の及がたき事をば、其人の心をほどくる所を見分て、次第〳〵に深き所の理を後に敎る心也、され共大形は其事に對したる事樣を覺えさするによつて、奧口と云所なき事也、されば世の中に山の奧を尋るに、猶奧へ行んと思へば、又口に出るもの也、何事の道に於ても、奧の出合所も有、口を出してよき事も有、此戰の理に於て、何をかかくし何をか顯さん、然によつて、我道を傳るに、誓紙罰文など云事を好まず、此道を學ぶ人の智力をうかゞひ、直なる道を敎へ、兵法の五道六道の惡しき所をすてさせ、おのづから武士の法の實の道に入、うたがひなき心になす事、我兵法の敎への道也、能々鍛錬有べし、",
+     "en": "On inner and outer in other schools. In matters of strategy, what is to be called outer and what inner? Depending on the art, and as occasion arises, people speak of secret teachings and hidden traditions, of inner and entrance; but in the principle of crossing swords with an enemy, it is not that you fight with the outer and cut with the inner. My way of teaching strategy is this. For those just beginning the way, I have them practise the techniques that come easily and first teach principles that are quickly grasped. Things the mind cannot yet reach I teach later, little by little, the deeper principles, watching for where the person's mind opens. But for the most part I have them learn what fits the matter at hand, so there is no inner and entrance. In the world, when you search into the depths of a mountain and want to go deeper still, you come out at the entrance again. In any way, there are times when the inner is what you meet, and times when it is good to bring out the entrance. In the principle of this fighting, what is there to hide, what to reveal? So in handing down my way I do not like written oaths and penalties. I gauge the wisdom of the one who studies this way, teach the straight way, have them throw away what is bad in the five or six ways of strategy, and bring them of themselves into the true way of the warrior's law, to a mind without doubt. This is the way of teaching my strategy. Train it well.",
+     "pageEnd": 232
+    },
+    {
+     "frame": 140,
+     "page": 233,
+     "ja": "右他流の兵法を九ヶ條として、風の卷に有增書付る所、一々流々口より奧に至るまで、さたかに書顯すべき事なれ共、わざと何流の何の大事共、名を書しるさず、其故は一流々々の見たて、其道々のいひわけ、人により心に任せて、それ〳〵の存分有ものなれば、同じ流にも少々の替るものなれば、後々までの爲に、ながれ筋共書のせず、他流の大體九ツに云分て、世の中の道、人の直なる道理より見せば、長きにかたつき、短きを理にし、强き弱きもかたつき、あらきこまかなると云事も、皆へんなる道なれば、他流の口奧と顯はさず共、皆人の知るべき儀也、我一流に於て、太刀に奧口なし、搆に極りなし、唯心を以て其德を辨ふる事、是兵法の肝心也、",
+     "en": "Above I have written in outline, in nine articles in the Wind scroll, about the strategies of other schools. I should set out each school clearly from entrance to inner teaching, but I have purposely not written the names of any school or its key teachings. The reason is that each school has its own view and each way its own explanation, and people hold their own opinions as they please, so even within one school there are small differences. So, for the sake of later times, I have not named the lines of the schools. I have divided the other schools broadly into nine, and seen from the way of the world and the straight principle of people, leaning to length, making a principle of shortness, leaning to strength or weakness, roughness or fineness, are all crooked ways; so even without setting out the entrance and inner teachings of other schools, everyone should understand. In my school there is no inner and entrance to the sword, and no final form of guard. Only to understand its virtue with the mind: this is the heart of strategy."
+    },
+    {
+     "frame": 140,
+     "page": 233,
+     "pageEnd": 234,
+     "kind": "colophon",
+     "ja": "正保二年五月十二日　新免武藏\n寺尾孫之丞殿\n寛文七年二月五日　寺尾夢世勝延（花押）\n山本源介殿",
+     "en": "Shōhō 2, fifth month, twelfth day (1645). Shinmen Musashi.\nTo Terao Magonojō.\nKanbun 7, second month, fifth day (1667). Terao Yumeyo Katsunobu (seal).\nTo Yamamoto Gensuke."
+    }
+   ]
+  },
+  {
+   "id": "ku",
+   "ja": "空の巻",
+   "en": "The Void Scroll",
+   "passages": [
+    {
+     "frame": 141,
+     "page": 234,
+     "ja": "二刀一流の兵法の道、空の卷として書顯はす事、空と云心は、物每のなき所、しれざる事を空と見たつる也、勿論空はなき也、有所を知りて無所を知る、是則空也、世の中に於てあしく見れば、物を辨へざる所を空と見る所、實の空には非ず、皆迷ふ心也、此兵法の道に於ても、武士として道を行ふに、士の法を知らざる所、空には非ずして、色々迷有りて、せんかたなき所を空と云なれ共、是實の空にはあらざる也、武士は兵法の道を慥に覺え、其外武藝を能つとめ、武士の行ふ道少しもくらからず、心の迷ふ所なく、朝々時々におこたらず、心意二ツの心をみがき、觀見二ツの眼をとぎ、少もくもりなく、迷ひの雲の晴たる所こそ、實の空と知るべき也、實の道を知らざる間は、佛法によらず、世法によらず、おのれ〳〵は慥なる道と思ひ、よき事と思へ共、心の直道よりして、世の大かねにあはせて見る時は、其身々々の心のひいき、其目々々のひずみによつて、實の道にはそむくもの也、其心をしつて、直なる所を本とし、實の心を道として、兵法を廣く行ひ、正しく明らかに、大きなる所を思ひとつて、空を道とし、道を空と見るべき也、",
+     "en": "On setting out the way of Nitō Ichi-ryū strategy as the Void scroll. The spirit of the void is that what has no form and cannot be known is seen as void. Of course the void is nothing. To know what is, and so to know what is not: that is the void. In the world, people see it wrongly: they take whatever they do not understand to be the void. That is not the true void; it is all a confused mind. In this way of strategy too, as a warrior walking the way, not knowing the warrior's law is not the void; there is confusion of all kinds, and people call helplessness the void, but that is not the true void. A warrior learns the way of strategy surely, works well at the other martial arts, is not the least bit in the dark about the way a warrior walks, has no confusion in the mind, does not slacken morning after morning, hour after hour, polishes the two minds of heart and intent, sharpens the two eyes of perceiving and looking, without the least cloud. Where the clouds of confusion have cleared, know that this is the true void. While you do not know the true way, whether by the Buddhist law or the law of the world, each person thinks their way is sure and good. But seen from the straight way of the mind, measured against the great measure of the world, each person's partiality of mind and each person's warped eyes turn them from the true way. Know that mind, take what is straight as the root, make the true heart your way, practise strategy broadly, rightly and clearly, take hold of what is great, make the void the way, and see the way as void.",
+     "pageEnd": 235
+    },
+    {
+     "frame": 141,
+     "page": 235,
+     "ja": "空有善無惡　智は有也　利は有也　道は有也　心は空也",
+     "en": "In the void there is good and no evil. Wisdom is. Principle is. The way is. The mind is void."
+    },
+    {
+     "frame": 141,
+     "page": 235,
+     "pageEnd": 236,
+     "kind": "colophon",
+     "ja": "正保二年五月十二日　新免武藏\n寺尾孫之丞殿\n寛文七年二月五日　寺尾夢世勝延（花押）\n山本源介殿",
+     "en": "Shōhō 2, fifth month, twelfth day (1645). Shinmen Musashi.\nTo Terao Magonojō.\nKanbun 7, second month, fifth day (1667). Terao Yumeyo Katsunobu (seal).\nTo Yamamoto Gensuke."
+    }
+   ]
+  }
  ],
  "quoted": [
-  {"ja": "物ごとにつき、拍子ハ有ものなれども", "en": "In all things there is rhythm.", "where": "地の巻, 拍子の事", "manga": 0},
-  {"ja": "役に立ぬ事をせざる事", "en": "Do nothing that is of no use.", "where": "地の巻, the ninth rule", "manga": 5},
-  {"ja": "観の目つよく、見の目よわく", "en": "See into things strongly; merely look at them lightly.", "where": "水の巻, 目付", "manga": 6},
-  {"ja": "空なる事におゐても、拍子ハあり", "en": "Even in emptiness there is rhythm.", "where": "地の巻, 拍子の事", "manga": 7},
-  {"ja": "千日の稽古を鍛とし、万日の稽古を錬とす", "en": "A thousand days of practice to forge; ten thousand days to refine.", "where": "水の巻, closing", "manga": 8}
- ]
+  {
+   "ja": "物ごとにつき、拍子ハ有ものなれども",
+   "en": "In all things there is rhythm.",
+   "where": "地の巻, 拍子の事",
+   "manga": 0
+  },
+  {
+   "ja": "役に立ぬ事をせざる事",
+   "en": "Do nothing that is of no use.",
+   "where": "地の巻, the ninth rule",
+   "manga": 5
+  },
+  {
+   "ja": "観の目つよく、見の目よわく",
+   "en": "See into things strongly; merely look at them lightly.",
+   "where": "水の巻, 目付",
+   "manga": 6
+  },
+  {
+   "ja": "空なる事におゐても、拍子ハあり",
+   "en": "Even in emptiness there is rhythm.",
+   "where": "地の巻, 拍子の事",
+   "manga": 7
+  },
+  {
+   "ja": "千日の稽古を鍛とし、万日の稽古を錬とす",
+   "en": "A thousand days of practice to forge; ten thousand days to refine.",
+   "where": "水の巻, closing",
+   "manga": 8
+  }
+ ],
+ "copyright": "Transcription and translation © Computational Classnotes · CC BY-NC-SA 4.0"
 }
