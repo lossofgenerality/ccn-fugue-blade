@@ -80,3 +80,5 @@
 22. Black shadows (Dara, 7 December 2026, 03:15: "your shadow needs to black"). Her shadow on the ground is solid black on the cover, page 3 (nukitsuke), page 4 (jodan) and page 7 (chiburi) (tools/colour_drawing.py: shadow regions).
 
 23. The notes on the screen coloured by role (Dara, 7 December 2026, 03:16: "colorize the notes as you did in the video and in your papers"). The piano roll on page 2 uses the Fugue Composer's own role colours on its paper ground: subject and answer red, countersubject blue, episode green, free counterpoint ink, cadence amber.
+
+24. Her affiliation (Dara, 7 December 2026, 03:18: "page one you need to add your affiliation with CCN's AI System Programming Lab"). The name tag on page 1 now reads 星野ヌール · HIKARI NOOR HOSHINO, then CCN AIシステムプログラミング研究所 and CCN AI System Programming Lab.
