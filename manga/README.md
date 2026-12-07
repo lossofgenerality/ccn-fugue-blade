@@ -2,7 +2,7 @@
 
 © Computational Classnotes · CC BY-NC-SA 4.0 · Last updated 7 December 2026, 02:55 UTC
 
-1. What this is. A manga in bright colour (Dara, 7 December 2026: "we need to go color, bright colors like anything Japanese paint"), read right to left, in which Hikari Noor Hoshino (星野ヌール), an AI construct of the AI System Programming Laboratory, dances a sword kata to fugues from the Fugue Composer, while Mochi and Onigiri make mischief on the growing four-voice life-form. Format after the Pyon manga (lossofgenerality/ccn-pyon, src/manga.html).
+1. What this is. A manga in bright colour (Dara, 7 December 2026: "we need to go color, bright colors like anything Japanese paint"), read right to left, in which Hikari Noor Hoshino (星野ヌール) of the AI System Programming Laboratory dances a sword kata to fugues from the Fugue Composer, while Mochi and Onigiri make mischief on the growing four-voice life-form. Format after the Pyon manga (lossofgenerality/ccn-pyon, src/manga.html).
 2. Files.
 2.1. `chapter-1/the-fugue-blade-chapter-1.pdf`: cover and eight pages; `chapter-1/page-00.jpg` to `page-08.jpg`: each page as JPEG (1280 x 1920; page 00 is the cover; the reader app loads these); `chapter-1/chapter-1.html` with `chapter-1/img/`: the pages as HTML.
 2.2. `chapter-1/script.md`: the story, the panel scripts and the Musashi quotations with their sources.

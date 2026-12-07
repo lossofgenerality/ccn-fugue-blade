@@ -2,7 +2,7 @@
 
 © Computational Classnotes · CC BY-NC-SA 4.0 · Last updated 7 December 2026, 02:55 UTC
 
-1. The story in one paragraph. At three in the morning in the AI System Programming Laboratory, Hikari Noor Hoshino, an AI construct, hears the Fugue Composer play a new subject in D minor. She reads it as a sword kata: every strong note is a cut. Mochi and Onigiri slip into the lab, and as Hoshino dances, each note of the fugue grows one branch of a glowing 3D life-form. The cats hop on its branches, and Mochi knocks a note out of place. Hoshino stops on the cadence, puts her sword away, and shows them how the voices answer one another.
+1. The story in one paragraph. At three in the morning in the AI System Programming Laboratory, Hikari Noor Hoshino hears the Fugue Composer play a new subject in D minor. She reads it as a sword kata: every strong note is a cut. Mochi and Onigiri slip into the lab, and as Hoshino dances, each note of the fugue grows one branch of a glowing 3D life-form. The cats hop on its branches, and Mochi knocks a note out of place. Hoshino stops on the cadence, puts her sword away, and shows them how the voices answer one another.
 
 2. How to read the panel lines. Each panel gives: what we see; the art source (P = a pose prompt from chatgpt-pose-prompts.md, 3D = a dance-page render, D = Dara's existing drawing, MO = Mochi and Onigiri art from Pyon, S = a score or structure drawn by Claude); then the words. Pages read right to left.
 
@@ -72,3 +72,5 @@
 18. The electronics in colour (Dara, 7 December 2026, 03:02: "on these close ups color your electronics"). On the close-ups (page 1, the eyes; page 6, zanshin) the circuit boards are neon green with hot-pink traces, and the lights, rivets, ear studs, chin light and cyborg eye glow neon cyan and magenta with a soft bloom ("bright neon colors", 03:02).
 
 19. The cover hair (Dara, 7 December 2026, 03:04: "see if you can remove the background between your hair strands"). The white between the strands of her hair on the cover is now see-through, so the red rays show between them (tools/colour_drawing.py: clear regions). Page 3 uses the same drawing.
+
+20. No "AI construct" (Dara, 7 December 2026, 03:06 and 03:09: "remove all AI constructs please"). The phrase is gone from the cover blurb, from the name tag on page 1 (now 星野ヌール · HIKARI NOOR HOSHINO), and from this script and the README.

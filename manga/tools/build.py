@@ -98,7 +98,7 @@ pages.append(f'''<section class="page cover2" data-label="Cover">{IMG("hoshino-c
 
 # Page 1: the sample page
 pages.append(PAGE('Ch. 1 · 1', G("'b a' 1.3fr 'c c' 150px 'e d' 1.2fr/1fr 1.2fr",
-  P('a', 'blk', IMG('hoshino-samurai-colour.webp', 'left:-38px;top:-6px;width:400px') + N('AI System Programming Laboratory. 03:00.<br><b>研究所 · 午前三時</b>', 'right:8px;top:8px;width:150px;font-size:12.5px', 'inv') + '<div class="tag2" style="left:8px;bottom:10px">星野ヌール · AI CONSTRUCT</div>') +
+  P('a', 'blk', IMG('hoshino-samurai-colour.webp', 'left:-38px;top:-6px;width:400px') + N('AI System Programming Laboratory. 03:00.<br><b>研究所 · 午前三時</b>', 'right:8px;top:8px;width:150px;font-size:12.5px', 'inv') + '<div class="tag2" style="left:8px;bottom:10px">星野ヌール · HIKARI NOOR HOSHINO</div>') +
   P('b', '', IMG('hoshino-eyes-colour.webp', 'left:-150px;top:0;width:470px;height:100%;object-fit:cover;object-position:60% 50%') + B('Four bars. One subject.<br>And every voice must answer it.', 'left:6px;bottom:34px;width:178px;padding:14px 16px;font-size:15px', 'tr', '主題は四小節。')) +
   P('c', '', N('The subject 主題 · alto · D minor', 'right:8px;top:6px;font-size:12.5px') + staff(SUBJECT) + X('ボォォン', 'the organ', 'left:10px;top:4px;transform:rotate(-5deg)', 's')) +
   P('d', 'speed', IMG('hoshino-kiri-colour.png', 'left:-30px;top:6px;width:330px') + X('ザンッ', '', 'right:14px;top:30px', 'l v') + X('', 'ZAN!', 'right:12px;top:6px', 's') + N('<b>Kiri-oroshi 切り下ろし</b>: the downward cut, on the first note.', 'left:8px;bottom:8px;right:8px;font-size:12.5px')) +
