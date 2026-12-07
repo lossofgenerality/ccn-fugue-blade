@@ -8,11 +8,11 @@ import sys, json, numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 
 MAPS = {  # stops: (tone 0-1, hex)
-    'lacquer': [(0, '#140c16'), (.22, '#4a0d16'), (.45, '#a3192a'), (.66, '#d9472c'), (.82, '#f0b23e'), (.93, '#fbe6a8'), (1, '#ffffff')],
-    'skin':    [(0, '#2a1410'), (.35, '#7a4532'), (.62, '#d89b7c'), (.82, '#f6d3b8'), (1, '#fff6ee')],
-    'hair':    [(0, '#05060d'), (.45, '#1d2140'), (.75, '#4a5590'), (1, '#c9d2ff')],
-    'steel':   [(0, '#121820'), (.4, '#4c6178'), (.75, '#a9c0d6'), (1, '#ffffff')],
-    'indigo':  [(0, '#070b1e'), (.35, '#14275c'), (.65, '#2f5aa8'), (.88, '#8fb4ea'), (1, '#ffffff')],
+    'lacquer': [(0, '#0b0a12'), (.22, '#4a0d16'), (.45, '#a3192a'), (.66, '#d9472c'), (.82, '#f0b23e'), (.93, '#fbe6a8'), (1, '#ffffff')],
+    'skin':    [(0, '#0b0a12'), (.35, '#7a4532'), (.62, '#d89b7c'), (.82, '#f6d3b8'), (1, '#fff6ee')],
+    'hair':    [(0, '#0b0a12'), (.45, '#1d2140'), (.75, '#4a5590'), (1, '#c9d2ff')],
+    'steel':   [(0, '#0b0a12'), (.4, '#4c6178'), (.75, '#a9c0d6'), (1, '#ffffff')],
+    'indigo':  [(0, '#0b0a12'), (.35, '#14275c'), (.65, '#2f5aa8'), (.88, '#8fb4ea'), (1, '#ffffff')],
 }
 
 def lut(stops):
@@ -29,12 +29,16 @@ for x, y in [(0, 0), (W - 1, 0), (0, H - 1), (W - 1, H - 1)] + [(x, 0) for x in 
     if m.getpixel((x, y)) == 255: ImageDraw.floodfill(m, (x, y), 128)
 for x, y in cfg.get('seeds', []):   # white ground enclosed by the figure (between the legs)
     if m.getpixel((x, y)) == 255: ImageDraw.floodfill(m, (x, y), 128)
-ground = np.asarray(m) == 128
+ground = (np.asarray(m) == 128) & (not cfg.get('keep_ground'))   # keep_ground: a close-up with no white ground
 alpha = Image.fromarray(np.where(ground, 0, 255).astype('uint8')).filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(0.8))
 G = np.asarray(g)
 rgb = lut(MAPS[cfg.get('base', 'lacquer')])[G]
 for r in cfg.get('regions', []):
     mk = Image.new('L', (W, H), 0); ImageDraw.Draw(mk).polygon([tuple(p) for p in r['poly']], fill=255)
     mk = np.asarray(mk.filter(ImageFilter.GaussianBlur(3))).astype(float)[..., None] / 255
-    rgb = (rgb * (1 - mk) + lut(MAPS[r['map']])[G] * mk).astype('uint8')
+    if r['map'] == 'hairface':   # hair over a face: dark tones take the hair map, light tones the skin map
+        w = np.clip((G.astype(float) / 255 - 0.45) / 0.3, 0, 1)[..., None]; w = w * w * (3 - 2 * w)
+        layer = lut(MAPS['hair'])[G] * (1 - w) + lut(MAPS['skin'])[G] * w
+    else: layer = lut(MAPS[r['map']])[G]
+    rgb = (rgb * (1 - mk) + layer * mk).astype('uint8')
 Image.fromarray(np.dstack([rgb, np.asarray(alpha)])).save(out, optimize=True)

@@ -2,7 +2,7 @@
 import math, random, shutil, pathlib
 W = pathlib.Path('/home/user/manga-work'); BK = W / 'book'
 (BK / 'img').mkdir(parents=True, exist_ok=True)
-for f in list((W / 'poses').glob('*.jpg')) + [W / 'art' / x for x in ['hoshino-samurai-bw.png', 'hoshino-eyes.png', 'hoshino-kiri-colour.png', 'hoshino-kesa-colour.png', 'hoshino-spin-colour.png', 'hoshino-cover-colour.webp']]:
+for f in list((W / 'poses').glob('*.jpg')) + list((W / 'art').glob('pose-*-colour.webp')) + [W / 'art' / x for x in ['hoshino-samurai-colour.webp', 'hoshino-eyes-colour.webp', 'hoshino-kiri-colour.png', 'hoshino-kesa-colour.png', 'hoshino-spin-colour.png', 'hoshino-cover-colour.webp']]:
     shutil.copy(f, BK / 'img' / f.name)
 css = (W / 'pyon.css').read_text(); poses = (W / 'poses.svg').read_text()
 CR = '© Computational Classnotes · CC BY-NC-SA 4.0'
@@ -98,8 +98,8 @@ pages.append(f'''<section class="page cover2" data-label="Cover">{IMG("hoshino-c
 
 # Page 1: the sample page
 pages.append(PAGE('Ch. 1 · 1', G("'b a' 1.3fr 'c c' 150px 'e d' 1.2fr/1fr 1.2fr",
-  P('a', 'blk', IMG('hoshino-samurai-bw.png', 'left:-38px;top:-6px;width:400px') + N('AI System Programming Laboratory. 03:00.<br><b>研究所 · 午前三時</b>', 'right:8px;top:8px;width:150px;font-size:12.5px', 'inv') + '<div class="tag2" style="left:8px;bottom:10px">星野ヌール · AI CONSTRUCT</div>') +
-  P('b', '', IMG('hoshino-eyes.png', 'left:-150px;top:0;width:470px;height:100%;object-fit:cover;object-position:60% 50%') + B('Four bars. One subject.<br>And every voice must answer it.', 'left:6px;bottom:34px;width:178px;padding:14px 16px;font-size:15px', 'tr', '主題は四小節。')) +
+  P('a', 'blk', IMG('hoshino-samurai-colour.webp', 'left:-38px;top:-6px;width:400px') + N('AI System Programming Laboratory. 03:00.<br><b>研究所 · 午前三時</b>', 'right:8px;top:8px;width:150px;font-size:12.5px', 'inv') + '<div class="tag2" style="left:8px;bottom:10px">星野ヌール · AI CONSTRUCT</div>') +
+  P('b', '', IMG('hoshino-eyes-colour.webp', 'left:-150px;top:0;width:470px;height:100%;object-fit:cover;object-position:60% 50%') + B('Four bars. One subject.<br>And every voice must answer it.', 'left:6px;bottom:34px;width:178px;padding:14px 16px;font-size:15px', 'tr', '主題は四小節。')) +
   P('c', '', N('The subject 主題 · alto · D minor', 'right:8px;top:6px;font-size:12.5px') + staff(SUBJECT) + X('ボォォン', 'the organ', 'left:10px;top:4px;transform:rotate(-5deg)', 's')) +
   P('d', 'speed', IMG('hoshino-kiri-colour.png', 'left:-30px;top:6px;width:330px') + X('ザンッ', '', 'right:14px;top:30px', 'l v') + X('', 'ZAN!', 'right:12px;top:6px', 's') + N('<b>Kiri-oroshi 切り下ろし</b>: the downward cut, on the first note.', 'left:8px;bottom:8px;right:8px;font-size:12.5px')) +
   P('e', 'dots gr', C('mochi-surprise', 150, 'left:-12px;bottom:-6px') + C('onigiri-think', 130, 'right:-8px;bottom:-6px', 'flipx') + B('Nya! She cuts on the beat!', 'left:4px;top:8px;width:150px;padding:10px 12px;font-size:14px', 'tl', '拍で斬った！') + B('Only the strong beats. Watch for the leaps.', 'right:4px;top:118px;width:138px;padding:10px 12px;font-size:13px', 'tr'))
@@ -108,14 +108,14 @@ pages.append(PAGE('Ch. 1 · 1', G("'b a' 1.3fr 'c c' 150px 'e d' 1.2fr/1fr 1.2fr
 # Page 2: the bow
 pages.append(PAGE('Ch. 1 · 2 The bow', G("'a a' 200px 'c b' 1fr 'c d' 170px/1fr 1.1fr",
   P('a', 'blk', composer_screen() + N('The Fugue Composer · four voices<br><b>フーガ作曲機 · 四声</b>', 'right:8px;top:8px;font-size:12.5px', 'inv') + X('ピッ', 'beep', 'left:14px;top:10px', 's')) +
-  P('b', '', IMG('pose-2.1-rei.jpg', 'left:50%;top:-10px;height:112%;transform:translateX(-50%)') + N('<b>Rei 礼</b>: first, the bow.', 'right:6px;bottom:8px;font-size:13px')) +
-  P('c', 'dots', IMG('pose-2.2-tsuka-ni-te.jpg', cover_fit + ';object-position:40% 20%') + B('The alto begins. I begin with it.', 'left:6px;bottom:20px;width:160px;padding:12px;font-size:14px', 'tu', 'アルトが始まる。')) +
+  P('b', '', IMG('pose-2.1-rei-colour.webp', 'left:50%;top:-10px;height:112%;transform:translateX(-50%)') + N('<b>Rei 礼</b>: first, the bow.', 'right:6px;bottom:8px;font-size:13px')) +
+  P('c', 'dots', IMG('pose-2.2-tsuka-ni-te-colour.webp', cover_fit + ';object-position:40% 20%') + B('The alto begins. I begin with it.', 'left:6px;bottom:20px;width:160px;padding:12px;font-size:14px', 'tu', 'アルトが始まる。')) +
   P('d', 'tn2', C('mochi-surprise', 130, 'left:50%;bottom:-14px;transform:translateX(-50%)') + X('ピクッ', 'twitch', 'right:10px;top:8px', '') + N('Behind the desk…', 'left:6px;top:8px;font-size:12px'))
 ), '— 2 —'))
 
 # Page 3: the drawing cut
 pages.append(PAGE('Ch. 1 · 3 Nukitsuke', G("'a b' 1.2fr 'a c' 1fr 'd d' 150px/1.35fr 1fr",
-  P('a', 'spd', IMG('pose-2.3-nukitsuke.jpg', 'left:-60px;top:0;height:100%') + X('シャッ', 'shaa', 'right:8px;bottom:70px', 'xl v') + N('<b>Nukitsuke 抜き付け</b>: the drawing cut.', 'left:8px;bottom:8px;width:200px;font-size:13px')) +
+  P('a', 'spd', IMG('hoshino-cover-colour.webp', 'left:-60px;top:0;height:100%') + X('シャッ', 'shaa', 'right:8px;bottom:70px', 'xl v') + N('<b>Nukitsuke 抜き付け</b>: the drawing cut.', 'left:8px;bottom:8px;width:200px;font-size:13px')) +
   P('b', 'tn', C('onigiri-sing', 150, 'left:50%;bottom:-8px;transform:translateX(-50%)') + B('And the soprano answers, a fifth higher.', 'left:6px;top:8px;width:170px;padding:10px;font-size:13px', 'tl', 'ソプラノが答える。')) +
   P('c', 'focus', structure(11, 7, spread=.7, pad='46px') + X('ニョキッ', 'sprout', 'left:8px;top:6px', '') + N('Where her foot lands, something grows.', 'right:6px;bottom:8px;width:150px;font-size:12px')) +
   P('d', '', N('The answer 答唱 · soprano · A minor', 'right:8px;top:6px;font-size:12.5px') + staff(ANSWER, flat=False) + X('ボォン', '', 'left:10px;top:4px;transform:rotate(-5deg)', 's'))
@@ -124,7 +124,7 @@ pages.append(PAGE('Ch. 1 · 3 Nukitsuke', G("'a b' 1.2fr 'a c' 1fr 'd d' 150px/1
 # Page 4: the structure grows
 pages.append(PAGE('Ch. 1 · 4 Growth', G("'a a' 1.15fr 'c b' 1fr 'd b' 1fr/1fr 1fr",
   P('a', 'night', structure(5, 14, 600, 330, spread=1.4, glow=True) + N('One branch for each voice.<br><b>声ごとに枝が一本。</b>', 'right:8px;top:8px;font-size:12.5px', 'inv') + X('グン グン', 'grow, grow', 'left:10px;top:10px', 's')) +
-  P('b', '', IMG('pose-2.4-jodan.jpg', 'left:50%;top:-8px;height:108%;transform:translateX(-50%)') + B('Each voice grows its own branch.', 'left:6px;bottom:24px;width:150px;padding:10px;font-size:13.5px', 'tr', '<b>Jōdan 上段</b>')) +
+  P('b', '', IMG('pose-2.4-jodan-colour.webp', 'left:50%;top:-8px;height:108%;transform:translateX(-50%)') + B('Each voice grows its own branch.', 'left:6px;bottom:24px;width:150px;padding:10px;font-size:13.5px', 'tr', '<b>Jōdan 上段</b>')) +
   P('c', 'tn', C('onigiri-think', 170, 'right:0;bottom:-6px', 'flipx') + B('Every note is a sphere. The long notes are the big ones.', 'left:6px;top:8px;width:150px;padding:10px;font-size:12.5px', 'tr')) +
   P('d', 'spdv', structure(8, 6, 300, 260, spread=.6) + C('mochi-jump', 120, 'left:30px;top:6px') + B('Nya! It’s a staircase!', 'right:6px;top:10px;width:118px;padding:8px;font-size:13px', 'tl'))
 ), '— 4 —'))
@@ -141,21 +141,21 @@ pages.append(PAGE('Ch. 1 · 5 Mischief', G("'b a' 1fr 'c c' 150px 'e d' 1.1fr/1f
 # Page 6: stretto
 pages.append(PAGE('Ch. 1 · 6 Stretto', G("'a a' 1.15fr 'c b' 1fr/1.1fr 1fr",
   P('a', 'flash', IMG('hoshino-spin-colour.png', 'left:50%;top:44px;height:88%;transform:translateX(-50%)') + X('ヒュンヒュン', 'whoosh whoosh', 'left:10px;top:10px;transform:rotate(-6deg)', 'l') + N('<b>Stretto</b>: the voices crowd in, one on top of another.<br><b>ストレット</b>', 'right:8px;bottom:8px;width:230px;font-size:12.5px')) +
-  P('b', 'blk', IMG('pose-2.6-zanshin.jpg', cover_fit + ';object-position:50% 30%') + Q('観の目つよく、見の目よわく', 'See into things strongly; merely look at them lightly.', 'left:6px;bottom:8px;width:190px')) +
+  P('b', 'blk', IMG('pose-2.6-zanshin-colour.webp', cover_fit + ';object-position:50% 30%') + Q('観の目つよく、見の目よわく', 'See into things strongly; merely look at them lightly.', 'left:6px;bottom:8px;width:190px')) +
   P('c', 'night', structure(5, 18, spread=1.2, glow=True) + X('キラキラ', 'glitter', 'left:8px;top:8px', 's'))
 ), '— 6 —', credit=MODEL))
 
 # Page 7: the cadence
 pages.append(PAGE('Ch. 1 · 7 Cadence', G("'b a' 1.2fr 'd c' 1fr/1fr 1fr",
-  P('a', 'speed', IMG('pose-2.5-kiri-oroshi.jpg', 'left:50%;top:0;height:100%;transform:translateX(-50%)') + X('ザンッ', 'ZAN!', 'right:8px;top:8px', 'l') + N('The last chord.', 'left:6px;bottom:8px;font-size:12.5px')) +
-  P('b', '', IMG('pose-2.7-chiburi.jpg', 'left:50%;top:-6px;height:106%;transform:translateX(-52%)') + X('ピッ', 'flick', 'right:8px;top:30px', 's') + N('<b>Chiburi 血振り</b>', 'left:6px;bottom:8px;font-size:12.5px')) +
-  P('c', '', IMG('pose-2.8-noto.jpg', cover_fit + ';object-position:50% 40%') + N('<b>Nōtō 納刀</b>: the music ends when the blade is home.', 'left:6px;bottom:8px;right:6px;font-size:12px')) +
+  P('a', 'speed', IMG('pose-2.5-kiri-oroshi-colour.webp', 'left:50%;top:0;height:100%;transform:translateX(-50%)') + X('ザンッ', 'ZAN!', 'right:8px;top:8px', 'l') + N('The last chord.', 'left:6px;bottom:8px;font-size:12.5px')) +
+  P('b', '', IMG('pose-2.7-chiburi-colour.webp', 'left:50%;top:-6px;height:106%;transform:translateX(-52%)') + X('ピッ', 'flick', 'right:8px;top:30px', 's') + N('<b>Chiburi 血振り</b>', 'left:6px;bottom:8px;font-size:12.5px')) +
+  P('c', '', IMG('pose-2.8-noto-colour.webp', cover_fit + ';object-position:50% 40%') + N('<b>Nōtō 納刀</b>: the music ends when the blade is home.', 'left:6px;bottom:8px;right:6px;font-size:12px')) +
   P('d', 'night', structure(5, 18, spread=1.2, glow=True) + X('シーン', 'silence', 'left:10px;top:10px', 's') + Q('空なる事におゐても、拍子ハあり', 'Even in emptiness there is rhythm.', 'right:6px;bottom:8px;width:180px'))
 ), '— 7 —'))
 
 # Page 8: the lesson
 pages.append(PAGE('Ch. 1 · 8 The lesson', G("'a b' 1.4fr 'a c' 1fr 'l l' 110px/1.15fr 1fr",
-  P('a', '', IMG('pose-2.10-with-creatures.jpg', 'left:50%;top:-10px;height:106%;transform:translateX(-50%)') + C('mochi-wave', 120, 'right:0;bottom:6px') + C('onigiri-wave', 110, 'right:100px;bottom:6px', 'flipx')) +
+  P('a', '', IMG('pose-2.10-with-creatures-colour.webp', 'left:50%;top:-10px;height:106%;transform:translateX(-50%)') + C('mochi-wave', 120, 'right:0;bottom:6px') + C('onigiri-wave', 110, 'right:100px;bottom:6px', 'flipx')) +
   P('b', 'tn', B('A fugue is one idea, answered by every voice.<br>Tomorrow, you two write the subject.', 'left:8px;top:16px;right:8px;padding:22px 18px;font-size:14px', 'tr', '明日は君たちが主題を書く番。') + Q('千日の稽古を鍛とし、万日の稽古を錬とす', 'A thousand days of practice to forge; ten thousand days to refine.', 'left:10px;right:10px;bottom:10px')) +
   P('c', 'focus', C('both-hop', 250, 'left:50%;bottom:-6px;transform:translateX(-50%)') + X('にゃっ！', 'nya!', 'right:10px;top:8px', 'l')) +
   P('l', 'bare', L('<b>Notes on the form, 1.</b> A fugue begins with a <b>subject</b> in one voice. Another voice gives the <b>answer</b>, a fifth higher. When the voices crowd in together it is a <b>stretto</b>, and the ending is a <b>cadence</b>. <i>Next: Chapter 2 · The Answer 答唱.</i>', 'inset:0'))
