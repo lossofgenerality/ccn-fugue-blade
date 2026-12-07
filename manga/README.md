@@ -4,7 +4,7 @@
 
 1. What this is. A manga in bright colour (Dara, 7 December 2026: "we need to go color, bright colors like anything Japanese paint"), read right to left, in which Hikari Noor Hoshino (星野ヌール) of the AI System Programming Laboratory dances a sword kata to fugues from the Fugue Composer, while Mochi and Onigiri make mischief on the growing four-voice life-form. Format after the Pyon manga (lossofgenerality/ccn-pyon, src/manga.html).
 2. Files.
-2.1. `chapter-1/the-fugue-blade-chapter-1.pdf`: cover and eight pages; `chapter-1/page-00.jpg` to `page-08.jpg`: each page as JPEG (1280 x 1920; page 00 is the cover; the reader app loads these); `chapter-1/chapter-1.html` with `chapter-1/img/`: the pages as HTML.
+2.1. `chapter-1/the-fugue-blade-chapter-1.pdf`: cover and eight pages; `chapter-1/page-00.jpg` to `page-08.jpg`: each page as JPEG (1280 x 1920; page 00 is the cover; the reader app loads these); `chapter-1/chapter-1.html` with `chapter-1/img/`: the pages as HTML; `chapter-1/flipbook.html`: the chapter as a flip book (read right to left; tap the left half, press ← or swipe for the next page).
 2.2. `chapter-1/script.md`: the story, the panel scripts and the Musashi quotations with their sources.
 2.3. `pose-prompts.md`: the pose prompts; `art/`: the nine pose drawings as generated (OpenAI image API, gpt-image-2.6-sunburst, edit endpoint with Dara's black-and-white drawing as reference).
 2.4. `tools/`: `build.py` lays out and letters the pages; `ink.py` inks a render of the 3D dance model (ccn-fugue-composer, ui/hoshino-dance_v002) into manga tones; `shoot.js` photographs the model in a named pose; `snapall.js` saves each page as an image.

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Fugue Blade · フーガの剣 · Chapter 1 · flip book</title>
+<meta name="description" content="The Fugue Blade, Chapter 1: The Subject. A manga in colour, read right to left as a flip book. © Computational Classnotes · CC BY-NC-SA 4.0">
+<link rel="icon" href="../../favicon-32.png">
+<!-- The Fugue Blade, Chapter 1, as a flip book: read right to left; the page turns over its right edge.
+     © Computational Classnotes · CC BY-NC-SA 4.0 -->
+<style>
+:root{--bg:#1b1a17;--fg:#f3efe6;--muted:#a39d91;--red:#d7261e}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:radial-gradient(circle at 50% 40%,#2c2924,var(--bg));color:var(--fg);font:500 14px/1.4 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
+body{display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:12px;padding:12px;min-height:100vh;user-select:none;-webkit-user-select:none}
+h1{margin:0;text-align:center;font:800 16px/1.2 inherit;letter-spacing:.04em}
+h1 small{font-weight:500;color:var(--muted);margin-left:8px}
+.book{flex:none;position:relative;height:min(80vh,calc((100vw - 24px) * 1.5));aspect-ratio:2/3;perspective:2600px;cursor:pointer}
+.leaf{position:absolute;inset:0;transform-origin:right center;transform-style:preserve-3d;transition:transform .75s cubic-bezier(.3,.1,.2,1);will-change:transform}
+.leaf img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:4px;box-shadow:0 8px 30px rgba(0,0,0,.55);backface-visibility:hidden;-webkit-backface-visibility:hidden;pointer-events:none}
+.leaf .shade{position:absolute;inset:0;border-radius:4px;background:linear-gradient(to left,rgba(0,0,0,.35),rgba(0,0,0,0) 40%);opacity:0;transition:opacity .75s;backface-visibility:hidden;-webkit-backface-visibility:hidden;pointer-events:none}
+.leaf.turned{transform:rotateY(-180deg)}
+.leaf.turning .shade{opacity:1}
+.nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:center}
+button,a.btn{font:600 14px inherit;padding:8px 14px;border-radius:8px;border:1px solid #4a463f;background:#2a2723;color:var(--fg);cursor:pointer;text-decoration:none}
+button:disabled{opacity:.35;cursor:default}
+#count{min-width:120px;text-align:center;color:var(--muted)}
+.hint{color:var(--muted);font-size:12px;text-align:center;max-width:640px}
+.thumbs{display:flex;gap:6px;flex-direction:row-reverse;flex-wrap:wrap;justify-content:center}
+.thumbs img{height:54px;border-radius:3px;opacity:.55;cursor:pointer;border:2px solid transparent}
+.thumbs img.now{opacity:1;border-color:var(--red)}
+footer{color:var(--muted);font-size:11px}
+</style>
+</head>
+<body>
+<h1>フーガの剣 · The Fugue Blade<small>第1話 · Chapter 1 · The Subject 主題</small></h1>
+<div class="book" id="book" aria-label="Manga pages; tap the left half for the next page"></div>
+<div class="nav">
+  <button id="next" aria-label="Next page">← Next</button>
+  <span id="count">Cover</span>
+  <button id="prev" aria-label="Previous page">Back →</button>
+</div>
+<div class="thumbs" id="thumbs"></div>
+<p class="hint">Manga reads right to left: tap the left half of the page, press ←, or swipe right for the next page. <a href="the-fugue-blade-chapter-1.pdf" style="color:var(--fg)">PDF</a> · <a href="chapter-1.html" style="color:var(--fg)">all pages on one sheet</a> · <a href="../../index.html" style="color:var(--fg)">Fugue Blade home</a></p>
+<footer>© Computational Classnotes · CC BY-NC-SA 4.0</footer>
+<script>
+const N = 9, book = document.getElementById("book"), leaves = [];
+for (let i = 0; i < N; i++) {
+  const d = document.createElement("div"); d.className = "leaf"; d.style.zIndex = N - i;
+  d.innerHTML = `<img src="page-0${i}.jpg" alt="${i ? "Page " + i : "Cover"}" ${i > 2 ? 'loading="lazy"' : ""}><div class="shade"></div>`;
+  book.appendChild(d); leaves.push(d);
+}
+document.getElementById("thumbs").innerHTML = leaves.map((_, i) => `<img src="page-0${i}.jpg" data-i="${i}" alt="${i ? "page " + i : "cover"}">`).join("");
+let cur = 0;
+function go(i) {
+  i = Math.max(0, Math.min(N - 1, i)); if (i === cur) return;
+  leaves.forEach((l, k) => {
+    const turned = k < i;
+    if (turned !== l.classList.contains("turned")) {
+      l.classList.add("turning"); l.style.zIndex = 100 + (turned ? k : N - k);
+      l.classList.toggle("turned", turned);
+      setTimeout(() => { l.classList.remove("turning"); l.style.zIndex = turned ? k : N - k; }, 760);
+    }
+  });
+  cur = i; show();
+}
+function show() {
+  document.getElementById("count").textContent = cur ? `Page ${cur} of ${N - 1}` : "Cover";
+  document.getElementById("next").disabled = cur === N - 1; document.getElementById("prev").disabled = cur === 0;
+  document.querySelectorAll(".thumbs img").forEach((t, k) => t.classList.toggle("now", k === cur));
+  history.replaceState(null, "", cur ? "#p" + cur : location.pathname);
+}
+document.getElementById("next").onclick = () => go(cur + 1);
+document.getElementById("prev").onclick = () => go(cur - 1);
+document.getElementById("thumbs").onclick = e => { if (e.target.dataset.i) go(+e.target.dataset.i); };
+book.onclick = e => { const r = book.getBoundingClientRect(); go(cur + (e.clientX - r.left < r.width / 2 ? 1 : -1)); };
+document.addEventListener("keydown", e => { if (e.key === "ArrowLeft" || e.key === " ") go(cur + 1); if (e.key === "ArrowRight") go(cur - 1); if (e.key === "Home") go(0); if (e.key === "End") go(N - 1); });
+let x0 = null;
+book.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, { passive: true });
+book.addEventListener("touchend", e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 40) { e.preventDefault(); go(cur + (dx > 0 ? 1 : -1)); } });
+const m = location.hash.match(/^#p(\d)$/); if (m) { cur = 0; leaves.forEach((l, k) => { if (k < +m[1]) { l.classList.add("turned"); l.style.zIndex = k; } }); cur = +m[1]; }
+show();
+</script>
+</body>
+</html>

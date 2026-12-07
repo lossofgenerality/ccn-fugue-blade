@@ -14,7 +14,7 @@ An installable reader app from Computational Classnotes, modelled on Han Kitab, 
 | `scores/<n>/page-*.svg`, `notes.json`, `*.mid` | One folder per piece (Bach-Gesellschaft numbering, as in the Mutopia sources), built by `python3 tools/build_scores.py` (LilyPond 2.24, `mido`). `scores/catalogue.json` lists them. |
 | `sources/art-of-fugue-ly/` | The Mutopia Project LilyPond sources (public domain), updated to LilyPond 2.24 with `convert-ly`; obsolete beaming commands removed. |
 | `texts/gorin-no-sho.json` | 五輪書: passages (Japanese, our English, page and NDL frame), and the quotations used in the manga. |
-| `manga/chapter-1/` | The Fugue Blade, Chapter 1: cover and pages (JPEG) and PDF. |
+| `manga/chapter-1/` | The Fugue Blade, Chapter 1: cover and pages (JPEG), PDF, and a flip book (`flipbook.html`). |
 | `samples/` | Recorded instruments copied from CCN Fugue Composer (see `samples/CREDITS.md`). |
 
 ## Rights
