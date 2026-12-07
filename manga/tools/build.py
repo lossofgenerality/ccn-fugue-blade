@@ -94,7 +94,7 @@ pages = []
 pages.append(f'''<section class="page cover2" data-label="Cover">{IMG("hoshino-cover-colour.webp", "left:-20px;top:90px;width:680px")}
 <div class="ttl">フーガの剣</div><div class="ettl">THE FUGUE BLADE</div>
 <div class="vol">第<b>1</b>話 · Chapter 1 · The Subject 主題</div>
-<div class="qt cv" style="right:16px;bottom:186px;width:240px"><div class="j">物ごとにつき、拍子ハ有ものなれども</div><div class="e">In all things there is rhythm.</div><div class="s">宮本武蔵『五輪書』地之巻 · Miyamoto Musashi, <i>The Book of Five Rings</i></div></div><div class="obi"><div class="a">一つの主題、四つの声、一振りの剣。</div><div class="b">One subject, four voices, one sword. Hikari Noor Hoshino, an AI construct of the AI System Programming Laboratory, dances a fugue.</div><div class="lic">{CR}</div></div></section>''')
+<div class="qt cv" style="right:16px;bottom:186px;width:240px"><div class="j">物ごとにつき、拍子ハ有ものなれども</div><div class="e">In all things there is rhythm.</div><div class="s">宮本武蔵『五輪書』地之巻 · Miyamoto Musashi, <i>The Book of Five Rings</i></div></div><div class="obi"><div class="a">一つの主題、四つの声、一振りの剣。</div><div class="b">One subject, four voices, one sword. Hikari Noor Hoshino dances a fugue.</div><div class="lic">{CR}</div></div></section>''')
 
 # Page 1: the sample page
 pages.append(PAGE('Ch. 1 · 1', G("'b a' 1.3fr 'c c' 150px 'e d' 1.2fr/1fr 1.2fr",
