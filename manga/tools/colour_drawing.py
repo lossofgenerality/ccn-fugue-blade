@@ -13,8 +13,8 @@ MAPS = {  # stops: (tone 0-1, hex)
     'hair':    [(0, '#0b0a12'), (.45, '#1d2140'), (.75, '#4a5590'), (1, '#c9d2ff')],
     'steel':   [(0, '#0b0a12'), (.4, '#4c6178'), (.75, '#a9c0d6'), (1, '#ffffff')],
     'pcb':     [(0, '#0b0a12'), (.15, '#003b2a'), (.3, '#00c853'), (.5, '#39ff14'), (.7, '#ff2bd6'), (1, '#fff0ff')],   # circuit board in neon: green with hot-pink traces
-    'glow':    [(0, '#001a40'), (.25, '#0080ff'), (.45, '#00f0ff'), (.7, '#b8ffff'), (1, '#ffffff')],   # neon cyan lights
-    'glowpink': [(0, '#2a0040'), (.25, '#b000ff'), (.45, '#ff2bd6'), (.7, '#ffc2f5'), (1, '#ffffff')],   # neon magenta lights
+    'glow':    [(0, '#0060ff'), (.2, '#00c8ff'), (.4, '#7ff6ff'), (.6, '#e6ffff'), (1, '#ffffff')],   # neon cyan LEDs, lit
+    'glowpink': [(0, '#c000ff'), (.2, '#ff2bd6'), (.4, '#ff8ef0'), (.6, '#ffe6fb'), (1, '#ffffff')],   # neon magenta LEDs, lit
     'indigo':  [(0, '#0b0a12'), (.35, '#14275c'), (.65, '#2f5aa8'), (.88, '#8fb4ea'), (1, '#ffffff')],
 }
 
@@ -58,7 +58,8 @@ HALO = {'glow': (0, 240, 255), 'glowpink': (255, 43, 214)}
 for r in cfg.get('regions', []):
     if r['map'] in HALO:
         mk = Image.new('L', (W, H), 0); ImageDraw.Draw(mk).polygon([tuple(p) for p in r['poly']], fill=255)
-        h = np.asarray(mk.filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.GaussianBlur(14))).astype(float)[..., None] / 255 * 0.9
+        h = np.asarray(mk.filter(ImageFilter.MaxFilter(15)).filter(ImageFilter.GaussianBlur(22))).astype(float)[..., None] / 255 * 1.0
+        h = np.clip(h + np.asarray(mk.filter(ImageFilter.MaxFilter(7)).filter(ImageFilter.GaussianBlur(7))).astype(float)[..., None] / 255 * 0.8, 0, 1)   # bright inner bloom
         col = np.array(HALO[r['map']], float)
         rgb = (255 - (255 - rgb.astype(float)) * (255 - col * h) / 255).astype('uint8')
 Image.fromarray(np.dstack([rgb, np.asarray(alpha)])).save(out, optimize=True)
