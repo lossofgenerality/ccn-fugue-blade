@@ -63,16 +63,17 @@ DEFS = '''<svg width="0" height="0" style="position:absolute"><defs>
 <pattern id="hatchc" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="5" height="5" fill="#3eb370"/><path d="M0 0V5" stroke="#0d5c2e" stroke-width="1.8"/></pattern>
 <radialGradient id="halo"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs></svg>'''
 
-def composer_screen():
+def composer_screen():   # the piano roll coloured by role, as in the Fugue Composer: subject and answer red, countersubject blue, episode green, free ink, cadence amber
     rnd = random.Random(3); s = '<svg viewBox="0 0 600 300" style="left:50%;top:50%;transform:translate(-50%,-50%);height:88%">'
-    s += '<rect x="20" y="10" width="560" height="240" rx="10" fill="#111" stroke="#fff" stroke-width="3"/><rect x="36" y="26" width="528" height="208" fill="#222"/>'
+    s += '<rect x="20" y="10" width="560" height="240" rx="10" fill="#111" stroke="#fff" stroke-width="3"/><rect x="36" y="26" width="528" height="208" fill="#f3efe6"/>'
     s += '<rect x="270" y="250" width="60" height="30" fill="#111" stroke="#fff" stroke-width="2"/><rect x="220" y="280" width="160" height="10" rx="3" fill="#111" stroke="#fff" stroke-width="2"/>'
-    for v, (y0, f) in enumerate([(60, '#fff'), (105, 'url(#dot)'), (150, '#bbb'), (195, 'url(#hatch)')]):
-        x = 50 + v * 70
+    for v, y0 in enumerate([60, 105, 150, 195]):
+        x = x0 = 50 + v * 70
         while x < 540:
             d = rnd.choice([18, 18, 36, 9]); dy = rnd.randint(-14, 14)
-            s += f'<rect x="{x}" y="{y0+dy-5}" width="{d-2}" height="9" fill="{f}" stroke="#111" stroke-width="1"/>'; x += d
-    s += '<path d="M300 30V230" stroke="#fff" stroke-width="2" stroke-dasharray="5 4"/>'
+            f = '#9a2f2a' if x < x0 + 140 else '#2c4f8f' if x < x0 + 210 else '#a0670f' if x >= 480 else '#3d6b45' if 330 <= x < 400 else '#26231e'
+            s += f'<rect x="{x}" y="{y0+dy-5}" width="{min(d - 2, 558 - x)}" height="9" rx="2" fill="{f}"/>'; x += d
+    s += '<path d="M300 30V230" stroke="#9a2f2a" stroke-width="2" stroke-dasharray="5 4"/>'
     return s + '</svg>'
 
 # --- helpers in the Pyon manner ---
