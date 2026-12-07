@@ -2,7 +2,7 @@
 import math, random, shutil, pathlib
 W = pathlib.Path('/home/user/manga-work'); BK = W / 'book'
 (BK / 'img').mkdir(parents=True, exist_ok=True)
-for f in list((W / 'poses').glob('*.jpg')) + [W / 'art' / x for x in ['hoshino-samurai-bw.png', 'hoshino-eyes.png', 'hoshino-kiri-colour.png', 'hoshino-kesa-colour.png', 'hoshino-spin-colour.png']]:
+for f in list((W / 'poses').glob('*.jpg')) + [W / 'art' / x for x in ['hoshino-samurai-bw.png', 'hoshino-eyes.png', 'hoshino-kiri-colour.png', 'hoshino-kesa-colour.png', 'hoshino-spin-colour.png', 'hoshino-cover-colour.webp']]:
     shutil.copy(f, BK / 'img' / f.name)
 css = (W / 'pyon.css').read_text(); poses = (W / 'poses.svg').read_text()
 CR = '© Computational Classnotes · CC BY-NC-SA 4.0'
@@ -91,7 +91,7 @@ cover_fit = 'inset:0;width:100%;height:100%;object-fit:cover'
 pages = []
 
 # Cover
-pages.append(f'''<section class="page cover2" data-label="Cover">{IMG("pose-2.3-nukitsuke.jpg", "left:-20px;top:90px;width:680px")}
+pages.append(f'''<section class="page cover2" data-label="Cover">{IMG("hoshino-cover-colour.webp", "left:-20px;top:90px;width:680px")}
 <div class="ttl">フーガの剣</div><div class="ettl">THE FUGUE BLADE</div>
 <div class="vol">第<b>1</b>話 · Chapter 1 · The Subject 主題</div>
 <div class="qt cv" style="right:16px;bottom:186px;width:240px"><div class="j">物ごとにつき、拍子ハ有ものなれども</div><div class="e">In all things there is rhythm.</div><div class="s">宮本武蔵『五輪書』地之巻 · Miyamoto Musashi, <i>The Book of Five Rings</i></div></div><div class="obi"><div class="a">一つの主題、四つの声、一振りの剣。</div><div class="b">One subject, four voices, one sword. Hikari Noor Hoshino, an AI construct of the AI System Programming Laboratory, dances a fugue.</div><div class="lic">{CR}</div></div></section>''')
@@ -134,13 +134,13 @@ pages.append(PAGE('Ch. 1 · 5 Mischief', G("'b a' 1fr 'c c' 150px 'e d' 1.1fr/1f
   P('a', '', structure(8, 6, 300, 260, spread=.6) + C('mochi-run', 120, 'left:20px;top:30px') + '<svg viewBox="0 0 60 60" style="right:30px;bottom:30px;width:44px"><circle cx="30" cy="30" r="22" fill="url(#dot)" stroke="#111" stroke-width="3"/></svg>' + X('コロコロ', 'roll, roll', 'right:14px;top:10px', 's')) +
   P('b', 'tn2', C('onigiri-surprise', 140, 'left:50%;bottom:-10px;transform:translateX(-50%)') + B('Mochi, no!', 'left:6px;top:8px;width:110px;padding:8px;font-size:14px', 'tr')) +
   P('c', '', N('A wrong note: a C♯ where a D should be.', 'right:8px;top:6px;font-size:12.5px') + staff(WRONG, crooked=3) + X('ブッ', 'bwomp', 'left:12px;top:6px;transform:rotate(-8deg)', 's')) +
-  P('d', 'spd', IMG('hoshino-kesa-colour.png', 'left:-40px;top:20px;width:330px') + B('Mochi. That one was not in the score.', 'right:6px;top:8px;width:160px;padding:10px;font-size:13px', 'tl', '楽譜にない音です。') + Q('役に立ぬ事をせざる事', 'Do nothing that is of no use.', 'right:6px;bottom:8px;width:170px')) +
+  P('d', 'spd', IMG('hoshino-kesa-colour.png', 'left:-30px;top:118px;width:300px') + B('Mochi. That one was not in the score.', 'right:6px;top:8px;width:160px;padding:10px;font-size:13px', 'tl', '楽譜にない音です。') + Q('役に立ぬ事をせざる事', 'Do nothing that is of no use.', 'right:6px;bottom:8px;width:170px')) +
   P('e', 'dots gr', C('mochi-heart', 170, 'left:50%;bottom:-10px;transform:translateX(-50%)') + B('It sounded lonely…', 'left:8px;top:10px;width:140px;padding:8px;font-size:14px', 'tr', 'さみしそうだったの…'))
 ), '— 5 —', credit=MODEL))
 
 # Page 6: stretto
 pages.append(PAGE('Ch. 1 · 6 Stretto', G("'a a' 1.15fr 'c b' 1fr/1.1fr 1fr",
-  P('a', 'flash', IMG('hoshino-spin-colour.png', 'left:50%;top:20px;height:92%;transform:translateX(-50%)') + X('ヒュンヒュン', 'whoosh whoosh', 'left:10px;top:10px;transform:rotate(-6deg)', 'l') + N('<b>Stretto</b>: the voices crowd in, one on top of another.<br><b>ストレット</b>', 'right:8px;bottom:8px;width:230px;font-size:12.5px')) +
+  P('a', 'flash', IMG('hoshino-spin-colour.png', 'left:50%;top:44px;height:88%;transform:translateX(-50%)') + X('ヒュンヒュン', 'whoosh whoosh', 'left:10px;top:10px;transform:rotate(-6deg)', 'l') + N('<b>Stretto</b>: the voices crowd in, one on top of another.<br><b>ストレット</b>', 'right:8px;bottom:8px;width:230px;font-size:12.5px')) +
   P('b', 'blk', IMG('pose-2.6-zanshin.jpg', cover_fit + ';object-position:50% 30%') + Q('観の目つよく、見の目よわく', 'See into things strongly; merely look at them lightly.', 'left:6px;bottom:8px;width:190px')) +
   P('c', 'night', structure(5, 18, spread=1.2, glow=True) + X('キラキラ', 'glitter', 'left:8px;top:8px', 's'))
 ), '— 6 —', credit=MODEL))
@@ -176,7 +176,7 @@ extra = '''html,body{overflow:visible;height:auto;background:#1a1a1a}
 .bw .flash::before{background:repeating-conic-gradient(from 3deg at 50% 45%,rgba(0,0,0,.5) 0 1.4deg,transparent 1.4deg 6deg);-webkit-mask-image:radial-gradient(ellipse at 50% 45%,transparent 35%,#000 80%);mask-image:radial-gradient(ellipse at 50% 45%,transparent 35%,#000 80%)}
 .bw .focus::before{background:repeating-conic-gradient(from 0deg at 50% 52%,rgba(0,0,0,.45) 0 1.2deg,transparent 1.2deg 6.5deg)}
 .tag2{background:#111;color:#fff;font:700 10.5px var(--jp);letter-spacing:.14em;padding:2px 6px;z-index:9;position:absolute}
-.cover2{background:#fff;padding:0;overflow:hidden}
+.cover2{background:radial-gradient(circle at 340px 250px,#d7261e 0 116px,transparent 118px),repeating-conic-gradient(from 0deg at 340px 250px,#d7261e 0 6.5deg,#fff4e0 6.5deg 15deg);padding:0;overflow:hidden}
 .cover2>img{position:absolute}
 .cover2 .ttl{position:absolute;right:18px;top:20px;writing-mode:vertical-rl;font:900 78px/1 var(--jpm);color:#111;-webkit-text-stroke:2px #fff;paint-order:stroke;text-shadow:0 0 6px #fff;letter-spacing:.06em;z-index:5}
 .cover2 .ettl{position:absolute;left:22px;top:22px;font:900 40px/1 var(--en);letter-spacing:.06em;color:#111;background:#fff;padding:4px 10px;border:4px solid #111;z-index:5}

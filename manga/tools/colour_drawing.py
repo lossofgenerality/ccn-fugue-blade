@@ -1,0 +1,40 @@
+# Colour a black-and-white pose drawing without any image service: lift the figure off its white ground
+# (flood fill from the edges), then gradient-map its tones, with separate maps inside named regions
+# (face, hair, blade). Output is RGBA with a transparent ground.
+# Usage: python colour_drawing.py in.jpg out.png regions.json
+# regions.json: {"base": "lacquer", "regions": [{"map": "skin", "poly": [[x,y], ...]}, ...]}
+# © Computational Classnotes · CC BY-NC-SA 4.0
+import sys, json, numpy as np
+from PIL import Image, ImageDraw, ImageFilter
+
+MAPS = {  # stops: (tone 0-1, hex)
+    'lacquer': [(0, '#140c16'), (.22, '#4a0d16'), (.45, '#a3192a'), (.66, '#d9472c'), (.82, '#f0b23e'), (.93, '#fbe6a8'), (1, '#ffffff')],
+    'skin':    [(0, '#2a1410'), (.35, '#7a4532'), (.62, '#d89b7c'), (.82, '#f6d3b8'), (1, '#fff6ee')],
+    'hair':    [(0, '#05060d'), (.45, '#1d2140'), (.75, '#4a5590'), (1, '#c9d2ff')],
+    'steel':   [(0, '#121820'), (.4, '#4c6178'), (.75, '#a9c0d6'), (1, '#ffffff')],
+    'indigo':  [(0, '#070b1e'), (.35, '#14275c'), (.65, '#2f5aa8'), (.88, '#8fb4ea'), (1, '#ffffff')],
+}
+
+def lut(stops):
+    xs = np.array([s[0] for s in stops]); cs = np.array([[int(h[i:i + 2], 16) for i in (1, 3, 5)] for _, h in stops], float)
+    t = np.linspace(0, 1, 256)
+    return np.stack([np.interp(t, xs, cs[:, k]) for k in range(3)], 1).astype('uint8')
+
+src, out, cfg = sys.argv[1], sys.argv[2], json.load(open(sys.argv[3]))
+g = Image.open(src).convert('L')
+W, H = g.size
+# ground: near-white pixels connected to the border
+m = g.point(lambda v: 255 if v > 232 else 0)
+for x, y in [(0, 0), (W - 1, 0), (0, H - 1), (W - 1, H - 1)] + [(x, 0) for x in range(0, W, 40)] + [(x, H - 1) for x in range(0, W, 40)] + [(0, y) for y in range(0, H, 40)] + [(W - 1, y) for y in range(0, H, 40)]:
+    if m.getpixel((x, y)) == 255: ImageDraw.floodfill(m, (x, y), 128)
+for x, y in cfg.get('seeds', []):   # white ground enclosed by the figure (between the legs)
+    if m.getpixel((x, y)) == 255: ImageDraw.floodfill(m, (x, y), 128)
+ground = np.asarray(m) == 128
+alpha = Image.fromarray(np.where(ground, 0, 255).astype('uint8')).filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(0.8))
+G = np.asarray(g)
+rgb = lut(MAPS[cfg.get('base', 'lacquer')])[G]
+for r in cfg.get('regions', []):
+    mk = Image.new('L', (W, H), 0); ImageDraw.Draw(mk).polygon([tuple(p) for p in r['poly']], fill=255)
+    mk = np.asarray(mk.filter(ImageFilter.GaussianBlur(3))).astype(float)[..., None] / 255
+    rgb = (rgb * (1 - mk) + lut(MAPS[r['map']])[G] * mk).astype('uint8')
+Image.fromarray(np.dstack([rgb, np.asarray(alpha)])).save(out, optimize=True)
