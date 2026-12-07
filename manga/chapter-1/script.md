@@ -1,6 +1,6 @@
 # The Fugue Blade (フーガの剣) · Chapter 1: The Subject (第一話 主題)
 
-© Computational Classnotes · CC BY-NC-SA 4.0 · Last updated 6 December 2026, 16:40 UTC
+© Computational Classnotes · CC BY-NC-SA 4.0 · Last updated 7 December 2026, 02:55 UTC
 
 1. The story in one paragraph. At three in the morning in the AI System Programming Laboratory, Hikari Noor Hoshino, an AI construct, hears the Fugue Composer play a new subject in D minor. She reads it as a sword kata: every strong note is a cut. Mochi and Onigiri slip into the lab, and as Hoshino dances, each note of the fugue grows one branch of a glowing 3D life-form. The cats hop on its branches, and Mochi knocks a note out of place. Hoshino stops on the cadence, puts her sword away, and shows them how the voices answer one another.
 
@@ -62,3 +62,5 @@
 13. Readership (Dara, 5 December 2026, 22:02): The Fugue Blade is for adult readers, not children. On 5 December the cats' lines were made dry rather than cute ("Nya!" removed), the closing box renamed "Notes on the form" (覚書), and pages 1, 3, 4, 5 and 8 re-lettered.
 
 14. The cats again, and Hoshino drawn from the sword rig (6 December 2026). The cats' playful lines are back ("Nya! She cuts on the beat!", "Nya! It's a staircase!", "Mochi, no!", "It sounded lonely…", and both cats hopping with にゃっ！); the book stays for adult readers and keeps "Notes on the form". Hoshino's action panels on pages 1, 5 and 6 (kiri-oroshi, kesa-giri, the stretto swing) are now inked renders of the Exponent model posed with the Fugue Blade sword rig (ccn-hoshino-and-colleagues, projects/fugue-blade-sword-rig), with the fierce and kiai faces. Model: Exponent by One Cahd. The model itself is never redistributed; only the rendered images are in this repository.
+
+15. Colour (Dara, 7 December 2026, 02:51: "we need to go color, bright colors like anything Japanese paint"). The pages are now in bright colour: vivid panel grounds (sky blue, yamabuki gold, peach pink, wisteria, bamboo green), a vermilion and indigo palette for dark panels, the cats in colour, and the four voices of the life-form as vermilion, gold, lapis and bamboo green. The Exponent renders on pages 1, 5 and 6 are in colour with a vermilion-gold sword arc. The earlier black-and-white pose drawings are still to be coloured.

@@ -2,7 +2,7 @@
 import math, random, shutil, pathlib
 W = pathlib.Path('/home/user/manga-work'); BK = W / 'book'
 (BK / 'img').mkdir(parents=True, exist_ok=True)
-for f in list((W / 'poses').glob('*.jpg')) + [W / 'art' / x for x in ['hoshino-samurai-bw.png', 'hoshino-eyes.png', 'hoshino-kiri-ink.png', 'hoshino-kesa-ink.png', 'hoshino-spin-ink.png']]:
+for f in list((W / 'poses').glob('*.jpg')) + [W / 'art' / x for x in ['hoshino-samurai-bw.png', 'hoshino-eyes.png', 'hoshino-kiri-colour.png', 'hoshino-kesa-colour.png', 'hoshino-spin-colour.png']]:
     shutil.copy(f, BK / 'img' / f.name)
 css = (W / 'pyon.css').read_text(); poses = (W / 'poses.svg').read_text()
 CR = '© Computational Classnotes · CC BY-NC-SA 4.0'
@@ -31,7 +31,7 @@ SUBJECT = [(-1, 1), (3, 1), (1, 1), (-1, 1), (-2, 1, 1), (-1, 1), (0, 1), (1, 2)
 ANSWER = [(3, 1), (7, 1), (5, 1), (3, 1), (2, 1, 1), (3, 1), (4, 1), (5, 2), (6, .5), (5, .5), (4, 2)]
 WRONG = [(-1, 1), (3, 1), (1, 1), (-2, 1), (-2, 1, 1), (-1, 1), (0, 1), (1, 2), (2, .5), (1, .5), (0, 2)]
 
-FILLS = ['#fff', 'url(#dot)', '#111', 'url(#hatch)']
+FILLS = ['#e83929', 'url(#dotc)', '#1e50a2', 'url(#hatchc)']   # the four voices in colour: vermilion, gold, lapis, bamboo green
 def structure(seed, steps, w=600, h=400, base=None, spread=1.0, glow=False, pad='40px'):
     """The fugue's life-form: one branch per voice, a chain of shrinking spheres, seeded random turns, branching late."""
     rnd = random.Random(seed); out = []
@@ -59,6 +59,8 @@ def structure(seed, steps, w=600, h=400, base=None, spread=1.0, glow=False, pad=
 DEFS = '''<svg width="0" height="0" style="position:absolute"><defs>
 <pattern id="dot" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fff"/><circle cx="3" cy="3" r="1.5" fill="#111"/></pattern>
 <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="5" height="5" fill="#fff"/><path d="M0 0V5" stroke="#111" stroke-width="1.8"/></pattern>
+<pattern id="dotc" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#f8b500"/><circle cx="3" cy="3" r="1.5" fill="#8a3b00"/></pattern>
+<pattern id="hatchc" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="5" height="5" fill="#3eb370"/><path d="M0 0V5" stroke="#0d5c2e" stroke-width="1.8"/></pattern>
 <radialGradient id="halo"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs></svg>'''
 
 def composer_screen():
@@ -84,7 +86,7 @@ def C(pose, w, pos, cls=''): return f'<svg class="cr {cls}" viewBox="0 0 {"440 2
 def Q(jp, en, pos, src='宮本武蔵『五輪書』'): return f'<div class="qt" style="{pos}"><div class="j">{jp}</div><div class="e">{en}</div><div class="s">{src}</div></div>'
 def L(t, pos): return f'<div class="lesson" style="{pos}">{t}</div>'
 MODEL = ' · Model: Exponent by One Cahd'   # credit on the pages that show the Exponent renders (1, 5, 6)
-def PAGE(label, html, n, cls='bw', credit=''): return f'<section class="page {cls}" data-label="{label}">{html}<div class="foot"><span>{CR}{credit}</span><b>{n}</b></div></section>'
+def PAGE(label, html, n, cls='col', credit=''): return f'<section class="page {cls}" data-label="{label}">{html}<div class="foot"><span>{CR}{credit}</span><b>{n}</b></div></section>'
 cover_fit = 'inset:0;width:100%;height:100%;object-fit:cover'
 pages = []
 
@@ -99,7 +101,7 @@ pages.append(PAGE('Ch. 1 · 1', G("'b a' 1.3fr 'c c' 150px 'e d' 1.2fr/1fr 1.2fr
   P('a', 'blk', IMG('hoshino-samurai-bw.png', 'left:-38px;top:-6px;width:400px') + N('AI System Programming Laboratory. 03:00.<br><b>研究所 · 午前三時</b>', 'right:8px;top:8px;width:150px;font-size:12.5px', 'inv') + '<div class="tag2" style="left:8px;bottom:10px">星野ヌール · AI CONSTRUCT</div>') +
   P('b', '', IMG('hoshino-eyes.png', 'left:-150px;top:0;width:470px;height:100%;object-fit:cover;object-position:60% 50%') + B('Four bars. One subject.<br>And every voice must answer it.', 'left:6px;bottom:34px;width:178px;padding:14px 16px;font-size:15px', 'tr', '主題は四小節。')) +
   P('c', '', N('The subject 主題 · alto · D minor', 'right:8px;top:6px;font-size:12.5px') + staff(SUBJECT) + X('ボォォン', 'the organ', 'left:10px;top:4px;transform:rotate(-5deg)', 's')) +
-  P('d', 'speed', IMG('hoshino-kiri-ink.png', 'left:-30px;top:6px;width:330px') + X('ザンッ', '', 'right:14px;top:30px', 'l v') + X('', 'ZAN!', 'right:12px;top:6px', 's') + N('<b>Kiri-oroshi 切り下ろし</b>: the downward cut, on the first note.', 'left:8px;bottom:8px;right:8px;font-size:12.5px')) +
+  P('d', 'speed', IMG('hoshino-kiri-colour.png', 'left:-30px;top:6px;width:330px') + X('ザンッ', '', 'right:14px;top:30px', 'l v') + X('', 'ZAN!', 'right:12px;top:6px', 's') + N('<b>Kiri-oroshi 切り下ろし</b>: the downward cut, on the first note.', 'left:8px;bottom:8px;right:8px;font-size:12.5px')) +
   P('e', 'dots gr', C('mochi-surprise', 150, 'left:-12px;bottom:-6px') + C('onigiri-think', 130, 'right:-8px;bottom:-6px', 'flipx') + B('Nya! She cuts on the beat!', 'left:4px;top:8px;width:150px;padding:10px 12px;font-size:14px', 'tl', '拍で斬った！') + B('Only the strong beats. Watch for the leaps.', 'right:4px;top:118px;width:138px;padding:10px 12px;font-size:13px', 'tr'))
 ), '— 1 —', credit=MODEL))
 
@@ -132,13 +134,13 @@ pages.append(PAGE('Ch. 1 · 5 Mischief', G("'b a' 1fr 'c c' 150px 'e d' 1.1fr/1f
   P('a', '', structure(8, 6, 300, 260, spread=.6) + C('mochi-run', 120, 'left:20px;top:30px') + '<svg viewBox="0 0 60 60" style="right:30px;bottom:30px;width:44px"><circle cx="30" cy="30" r="22" fill="url(#dot)" stroke="#111" stroke-width="3"/></svg>' + X('コロコロ', 'roll, roll', 'right:14px;top:10px', 's')) +
   P('b', 'tn2', C('onigiri-surprise', 140, 'left:50%;bottom:-10px;transform:translateX(-50%)') + B('Mochi, no!', 'left:6px;top:8px;width:110px;padding:8px;font-size:14px', 'tr')) +
   P('c', '', N('A wrong note: a C♯ where a D should be.', 'right:8px;top:6px;font-size:12.5px') + staff(WRONG, crooked=3) + X('ブッ', 'bwomp', 'left:12px;top:6px;transform:rotate(-8deg)', 's')) +
-  P('d', 'spd', IMG('hoshino-kesa-ink.png', 'left:-40px;top:20px;width:330px') + B('Mochi. That one was not in the score.', 'right:6px;top:8px;width:160px;padding:10px;font-size:13px', 'tl', '楽譜にない音です。') + Q('役に立ぬ事をせざる事', 'Do nothing that is of no use.', 'right:6px;bottom:8px;width:170px')) +
+  P('d', 'spd', IMG('hoshino-kesa-colour.png', 'left:-40px;top:20px;width:330px') + B('Mochi. That one was not in the score.', 'right:6px;top:8px;width:160px;padding:10px;font-size:13px', 'tl', '楽譜にない音です。') + Q('役に立ぬ事をせざる事', 'Do nothing that is of no use.', 'right:6px;bottom:8px;width:170px')) +
   P('e', 'dots gr', C('mochi-heart', 170, 'left:50%;bottom:-10px;transform:translateX(-50%)') + B('It sounded lonely…', 'left:8px;top:10px;width:140px;padding:8px;font-size:14px', 'tr', 'さみしそうだったの…'))
 ), '— 5 —', credit=MODEL))
 
 # Page 6: stretto
 pages.append(PAGE('Ch. 1 · 6 Stretto', G("'a a' 1.15fr 'c b' 1fr/1.1fr 1fr",
-  P('a', 'flash', IMG('hoshino-spin-ink.png', 'left:50%;top:20px;height:92%;transform:translateX(-50%)') + X('ヒュンヒュン', 'whoosh whoosh', 'left:10px;top:10px;transform:rotate(-6deg)', 'l') + N('<b>Stretto</b>: the voices crowd in, one on top of another.<br><b>ストレット</b>', 'right:8px;bottom:8px;width:230px;font-size:12.5px')) +
+  P('a', 'flash', IMG('hoshino-spin-colour.png', 'left:50%;top:20px;height:92%;transform:translateX(-50%)') + X('ヒュンヒュン', 'whoosh whoosh', 'left:10px;top:10px;transform:rotate(-6deg)', 'l') + N('<b>Stretto</b>: the voices crowd in, one on top of another.<br><b>ストレット</b>', 'right:8px;bottom:8px;width:230px;font-size:12.5px')) +
   P('b', 'blk', IMG('pose-2.6-zanshin.jpg', cover_fit + ';object-position:50% 30%') + Q('観の目つよく、見の目よわく', 'See into things strongly; merely look at them lightly.', 'left:6px;bottom:8px;width:190px')) +
   P('c', 'night', structure(5, 18, spread=1.2, glow=True) + X('キラキラ', 'glitter', 'left:8px;top:8px', 's'))
 ), '— 6 —', credit=MODEL))
@@ -186,6 +188,7 @@ extra = '''html,body{overflow:visible;height:auto;background:#1a1a1a}
 .qt .j{font:900 14px/1.4 var(--jpm);letter-spacing:.04em}.qt .e{font:italic 700 12px/1.3 Georgia,serif;margin-top:2px}.qt .s{font:700 9.5px var(--jp);color:#555;margin-top:3px;text-align:right}
 .qt.cv{background:rgba(255,255,255,.9)}
 .lesson::before{content:'覚\\A書';white-space:pre;writing-mode:horizontal-tb;line-height:1.25;padding:6px 3px}
+.page.col{background:#fff8e7}.col .grid>.pn{background:#5ec8ef}.col .grid>.pn:nth-child(5n+2){background:#ffc93c}.col .grid>.pn:nth-child(5n+3){background:#ff8fb1}.col .grid>.pn:nth-child(5n+4){background:#9fa8ff}.col .grid>.pn:nth-child(5n+5){background:#6fd49a}.col .grid>.pn.blk{background:#c0392b}.col .grid>.pn.night,.col .night{background:linear-gradient(#0f2350,#5b2a6e)}.col .grid>.pn.focus{background:#ffd23f}.col .grid>.pn.bare{background:transparent}.col .cr,.col .night .cr,.col .gr .cr{filter:none}.col .lesson{background:#fff3c4}
 '''
 html = f'''<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>フーガの剣 The Fugue Blade · Chapter 1 · Computational Classnotes</title><style>{css}{extra}</style></head><body>{poses}{DEFS}
