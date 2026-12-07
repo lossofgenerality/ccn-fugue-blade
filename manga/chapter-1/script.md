@@ -74,3 +74,7 @@
 19. The cover hair (Dara, 7 December 2026, 03:04: "see if you can remove the background between your hair strands"). The white between the strands of her hair on the cover is now see-through, so the red rays show between them (tools/colour_drawing.py: clear regions). Page 3 uses the same drawing.
 
 20. No "AI construct" (Dara, 7 December 2026, 03:06 and 03:09: "remove all AI constructs please"). The phrase is gone from the cover blurb, from the name tag on page 1 (now 星野ヌール · HIKARI NOOR HOSHINO), and from this script and the README.
+
+21. No white gaps (Dara, 7 December 2026, 03:12: "get rid of whites"). The paper-white pockets between her arms and body (tsuka-ni-te, kiri-oroshi, noto and the closing drawing) are now see-through, so the panel colour shows through them. The shine on the armour stays.
+
+22. Black shadows (Dara, 7 December 2026, 03:15: "your shadow needs to black"). Her shadow on the ground is solid black on the cover, page 3 (nukitsuke), page 4 (jodan) and page 7 (chiburi) (tools/colour_drawing.py: shadow regions).

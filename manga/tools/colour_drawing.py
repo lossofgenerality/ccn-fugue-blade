@@ -62,4 +62,14 @@ for r in cfg.get('regions', []):
         h = np.clip(h + np.asarray(mk.filter(ImageFilter.MaxFilter(7)).filter(ImageFilter.GaussianBlur(7))).astype(float)[..., None] / 255 * 0.8, 0, 1)   # bright inner bloom
         col = np.array(HALO[r['map']], float)
         rgb = (255 - (255 - rgb.astype(float)) * (255 - col * h) / 255).astype('uint8')
-Image.fromarray(np.dstack([rgb, np.asarray(alpha)])).save(out, optimize=True)
+A = np.asarray(alpha)
+# shadow: inside these polygons the hatched cast shadow on the ground becomes solid black
+if cfg.get('shadow'):
+    sm = Image.new('L', (W, H), 0); ds = ImageDraw.Draw(sm)
+    for poly in cfg['shadow']: ds.polygon([tuple(p) for p in poly], fill=255)
+    ink = Image.fromarray(np.where((G < 215) & (np.asarray(sm) > 0), 255, 0).astype('uint8'))
+    ink = np.asarray(ink.filter(ImageFilter.MaxFilter(7)).filter(ImageFilter.GaussianBlur(1.5))).astype(float) / 255
+    ink = ink * np.asarray(sm.filter(ImageFilter.GaussianBlur(1))).astype(float) / 255
+    rgb = (rgb * (1 - ink[..., None]) + np.array([11, 10, 18]) * ink[..., None]).astype('uint8')
+    A = np.maximum(A, (ink * 255).astype('uint8'))
+Image.fromarray(np.dstack([rgb, A])).save(out, optimize=True)
