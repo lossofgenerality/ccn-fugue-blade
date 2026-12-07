@@ -1,9 +1,11 @@
 # Fugue Blade · フーガの剣
 
+<a href="https://lossofgenerality.github.io/ccn-fugue-blade/manga/chapter-1/flipbook.html"><img src="manga/chapter-1/cover-small.jpg" alt="The Fugue Blade, Chapter 1: cover" width="200" align="right"></a>
+
 An installable reader app from Computational Classnotes, modelled on Han Kitab, for three books that belong together:
 
 1. **Die Kunst der Fuge · The Art of Fugue** (J. S. Bach, BWV 1080): all 19 pieces of the Bach-Gesellschaft edition (Breitkopf & Härtel, 1885), engraved as readable scores and playable with CCN Fugue Composer's recorded instruments.
-2. **フーガの剣 · The Fugue Blade**: our manga. Chapter 1, The Subject.
+2. **フーガの剣 · The Fugue Blade**: our manga, in colour. Chapter 1, The Subject: [read it as a flip book](https://lossofgenerality.github.io/ccn-fugue-blade/manga/chapter-1/flipbook.html) or [download the PDF](manga/chapter-1/the-fugue-blade-chapter-1.pdf).
 3. **五輪書 · The Book of Five Rings** (Miyamoto Musashi, 1643–45): the Japanese of the 1909 printing beside our own English translation, with links to the page images at the National Diet Library.
 
 ## Files

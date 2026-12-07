@@ -4,7 +4,7 @@
 
 1. The story in one paragraph. At three in the morning in the AI System Programming Laboratory, Hikari Noor Hoshino hears the Fugue Composer play a new subject in D minor. She reads it as a sword kata: every strong note is a cut. Mochi and Onigiri slip into the lab, and as Hoshino dances, each note of the fugue grows one branch of a glowing 3D life-form. The cats hop on its branches, and Mochi knocks a note out of place. Hoshino stops on the cadence, puts her sword away, and shows them how the voices answer one another.
 
-2. How to read the panel lines. Each panel gives: what we see; the art source (P = a pose prompt from chatgpt-pose-prompts.md, 3D = a dance-page render, D = Dara's existing drawing, MO = Mochi and Onigiri art from Pyon, S = a score or structure drawn by Claude); then the words. Pages read right to left.
+2. How to read the panel lines. Each panel gives: what we see; the art source (P = a pose prompt from chatgpt-pose-prompts.md, 3D = a dance-page render, D = Dara's existing drawing, MO = Mochi and Onigiri art from Pyon, S = a score or structure drawn in code); then the words. Pages read right to left.
 
 3. Page 1 (the sample page, already made): the lab at 03:00; Hoshino's eye; the subject on the staff; kiri-oroshi; the cats watching.
 
