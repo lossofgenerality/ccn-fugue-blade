@@ -12,8 +12,9 @@ MAPS = {  # stops: (tone 0-1, hex)
     'skin':    [(0, '#0b0a12'), (.35, '#7a4532'), (.62, '#d89b7c'), (.82, '#f6d3b8'), (1, '#fff6ee')],
     'hair':    [(0, '#0b0a12'), (.45, '#1d2140'), (.75, '#4a5590'), (1, '#c9d2ff')],
     'steel':   [(0, '#0b0a12'), (.4, '#4c6178'), (.75, '#a9c0d6'), (1, '#ffffff')],
-    'pcb':     [(0, '#0b0a12'), (.3, '#0b3d2a'), (.55, '#1f8a4c'), (.78, '#e0b83a'), (1, '#fff6c8')],   # circuit board: green with gold traces
-    'glow':    [(0, '#0b0a12'), (.45, '#0b5c8e'), (.75, '#38d6ff'), (1, '#effdff')],   # lights and studs
+    'pcb':     [(0, '#0b0a12'), (.15, '#003b2a'), (.3, '#00c853'), (.5, '#39ff14'), (.7, '#ff2bd6'), (1, '#fff0ff')],   # circuit board in neon: green with hot-pink traces
+    'glow':    [(0, '#001a40'), (.25, '#0080ff'), (.45, '#00f0ff'), (.7, '#b8ffff'), (1, '#ffffff')],   # neon cyan lights
+    'glowpink': [(0, '#2a0040'), (.25, '#b000ff'), (.45, '#ff2bd6'), (.7, '#ffc2f5'), (1, '#ffffff')],   # neon magenta lights
     'indigo':  [(0, '#0b0a12'), (.35, '#14275c'), (.65, '#2f5aa8'), (.88, '#8fb4ea'), (1, '#ffffff')],
 }
 
@@ -43,4 +44,12 @@ for r in cfg.get('regions', []):
         layer = lut(MAPS['hair'])[G] * (1 - w) + lut(MAPS['skin'])[G] * w
     else: layer = lut(MAPS[r['map']])[G]
     rgb = (rgb * (1 - mk) + layer * mk).astype('uint8')
+# neon bloom: a soft screen-blended halo around every light
+HALO = {'glow': (0, 240, 255), 'glowpink': (255, 43, 214)}
+for r in cfg.get('regions', []):
+    if r['map'] in HALO:
+        mk = Image.new('L', (W, H), 0); ImageDraw.Draw(mk).polygon([tuple(p) for p in r['poly']], fill=255)
+        h = np.asarray(mk.filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.GaussianBlur(14))).astype(float)[..., None] / 255 * 0.9
+        col = np.array(HALO[r['map']], float)
+        rgb = (255 - (255 - rgb.astype(float)) * (255 - col * h) / 255).astype('uint8')
 Image.fromarray(np.dstack([rgb, np.asarray(alpha)])).save(out, optimize=True)

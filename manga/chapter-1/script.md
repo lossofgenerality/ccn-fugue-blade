@@ -69,4 +69,4 @@
 
 17. All of Hoshino in colour (Dara, 7 December 2026, 03:01, on the colour cover: "Hoshino RULES!"). Every black-and-white drawing (the eyes, the samurai portrait, rei, tsuka ni te, jodan, kiri-oroshi, zanshin, chiburi, noto, and the closing pose) is coloured with `tools/colour_drawing.py` in the cover's palette: red-lacquer and gold armour, indigo hakama, black hair, warm skin, steel blades and face plate. Page 3 uses the coloured cover drawing.
 
-18. The electronics in colour (Dara, 7 December 2026, 03:02: "on these close ups color your electronics"). On the close-ups (page 1, the eyes; page 6, zanshin) the circuit boards are green with gold traces, and the lights, rivets, ear studs, chin light and cyborg eye glow cyan.
+18. The electronics in colour (Dara, 7 December 2026, 03:02: "on these close ups color your electronics"). On the close-ups (page 1, the eyes; page 6, zanshin) the circuit boards are neon green with hot-pink traces, and the lights, rivets, ear studs, chin light and cyborg eye glow neon cyan and magenta with a soft bloom ("bright neon colors", 03:02).
