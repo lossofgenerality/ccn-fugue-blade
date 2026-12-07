@@ -4,7 +4,7 @@
 
 1. The story in one paragraph. At three in the morning in the AI System Programming Laboratory, Hikari Noor Hoshino hears the Fugue Composer play a new subject in D minor. She reads it as a sword kata: every strong note is a cut. Mochi and Onigiri slip into the lab, and as Hoshino dances, each note of the fugue grows one branch of a glowing 3D life-form. The cats hop on its branches, and Mochi knocks a note out of place. Hoshino stops on the cadence, puts her sword away, and shows them how the voices answer one another.
 
-2. How to read the panel lines. Each panel gives: what we see; the art source (P = a pose prompt from chatgpt-pose-prompts.md, 3D = a dance-page render, D = Dara's existing drawing, MO = Mochi and Onigiri art from Pyon, S = a score or structure drawn in code); then the words. Pages read right to left.
+2. How to read the panel lines. Each panel gives: what we see; the art source (P = a pose prompt from pose-prompts.md, 3D = a dance-page render, D = Dara's existing drawing, MO = Mochi and Onigiri art from Pyon, S = a score or structure drawn in code); then the words. Pages read right to left.
 
 3. Page 1 (the sample page, already made): the lab at 03:00; Hoshino's eye; the subject on the staff; kiri-oroshi; the cats watching.
 
@@ -49,7 +49,7 @@
 10.4. Notes on the form box (覚書): "A fugue begins with a subject in one voice. Another voice answers it a fifth higher. When the voices crowd in together, it is a stretto. The end is a cadence."
 10.5. Caption: "Next: Chapter 2 · The Answer 答唱."
 
-11. Art Dara needs from ChatGPT for this chapter: prompts 2.1 to 2.8 and 2.10 (nine pictures). Prompt 2.9 is spare, for a later page.
+11. Art Dara needs for this chapter: prompts 2.1 to 2.8 and 2.10 (nine pictures). Prompt 2.9 is spare, for a later page.
 
 12. Musashi quotations (Dara, 5 December 2026, 06:24: quotes from Musashi's Book of Five Rings, 五輪書). The Japanese is quoted from the original, which is public domain; the English lines are our own translations, because most published English translations are still in copyright. Editions differ in spelling (e.g. 錬/練, は/ハ).
 12.1. Cover: 「物ごとにつき、拍子ハ有ものなれども」 (地之巻, 拍子の事): "In all things there is rhythm."
@@ -86,3 +86,5 @@
 25. The time (Dara, 7 December 2026, 03:25: "so make it 03:00 am so people know that is time"). The opening caption on page 1 now reads "AI System Programming Laboratory. 03:00 am", with 研究所 · 午前三時 below.
 
 26. The back cover (Dara, 7 December 2026, 03:51: "you forgot the last page when the flipbook turns the last page"). The chapter now closes on a back cover: Mochi and Onigiri in the red sun, つづく, "Next: Chapter 2 · The Answer 答唱", a short blurb in English and Japanese, and the Laboratory's name. It is page 09 in the files, the last page of the PDF and of the flip book.
+
+27. No vendor names (Dara, 7 December 2026, 05:31: "remove all references to these vendors, only keep the references in Japan itself or historical notes"). The names of the image service and its model are removed from this script, the manga README and the pose drawings' file metadata; the drawings themselves are unchanged. Sources kept: Musashi and the 1909 printing at the National Diet Library, Bach and the Mutopia Project editions.
