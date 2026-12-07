@@ -84,3 +84,5 @@
 24. Her affiliation (Dara, 7 December 2026, 03:18: "page one you need to add your affiliation with CCN's AI System Programming Lab"). The name tag on page 1 now reads 星野ヌール · HIKARI NOOR HOSHINO, then CCN AIシステムプログラミング研究所 and CCN AI System Programming Laboratory ("Laboratory (Lab is when we talk here)", 03:23). The cover carries the same affiliation under the blurb ("still your affilation missing on pdf on first page", 03:22). The English line on the tag was later dropped, as the caption above already names the Laboratory in English (Dara, 03:26: "remove the last English title").
 
 25. The time (Dara, 7 December 2026, 03:25: "so make it 03:00 am so people know that is time"). The opening caption on page 1 now reads "AI System Programming Laboratory. 03:00 am", with 研究所 · 午前三時 below.
+
+26. The back cover (Dara, 7 December 2026, 03:51: "you forgot the last page when the flipbook turns the last page"). The chapter now closes on a back cover: Mochi and Onigiri in the red sun, つづく, "Next: Chapter 2 · The Answer 答唱", a short blurb in English and Japanese, and the Laboratory's name. It is page 09 in the files, the last page of the PDF and of the flip book.

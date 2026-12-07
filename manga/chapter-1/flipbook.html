@@ -44,13 +44,14 @@ footer{color:var(--muted);font-size:11px}
 <p class="hint">Manga reads right to left: tap the left half of the page, press ←, or swipe right for the next page. <a href="the-fugue-blade-chapter-1.pdf" style="color:var(--fg)">PDF</a> · <a href="chapter-1.html" style="color:var(--fg)">all pages on one sheet</a> · <a href="../../index.html" style="color:var(--fg)">Fugue Blade home</a></p>
 <footer>© Computational Classnotes · CC BY-NC-SA 4.0</footer>
 <script>
-const N = 9, book = document.getElementById("book"), leaves = [];
+const lab = i => i === 0 ? "Cover" : i === 9 ? "Back cover" : `Page ${i} of 8`;
+const N = 10, book = document.getElementById("book"), leaves = [];
 for (let i = 0; i < N; i++) {
   const d = document.createElement("div"); d.className = "leaf"; d.style.zIndex = N - i;
-  d.innerHTML = `<img src="page-0${i}.jpg" alt="${i ? "Page " + i : "Cover"}" ${i > 2 ? 'loading="lazy"' : ""}><div class="shade"></div>`;
+  d.innerHTML = `<img src="page-0${i}.jpg" alt="${lab(i)}" ${i > 2 ? 'loading="lazy"' : ""}><div class="shade"></div>`;
   book.appendChild(d); leaves.push(d);
 }
-document.getElementById("thumbs").innerHTML = leaves.map((_, i) => `<img src="page-0${i}.jpg" data-i="${i}" alt="${i ? "page " + i : "cover"}">`).join("");
+document.getElementById("thumbs").innerHTML = leaves.map((_, i) => `<img src="page-0${i}.jpg" data-i="${i}" alt="${lab(i)}">`).join("");
 let cur = 0;
 function go(i) {
   i = Math.max(0, Math.min(N - 1, i)); if (i === cur) return;
@@ -65,7 +66,7 @@ function go(i) {
   cur = i; show();
 }
 function show() {
-  document.getElementById("count").textContent = cur ? `Page ${cur} of ${N - 1}` : "Cover";
+  document.getElementById("count").textContent = lab(cur);
   document.getElementById("next").disabled = cur === N - 1; document.getElementById("prev").disabled = cur === 0;
   document.querySelectorAll(".thumbs img").forEach((t, k) => t.classList.toggle("now", k === cur));
   history.replaceState(null, "", cur ? "#p" + cur : location.pathname);

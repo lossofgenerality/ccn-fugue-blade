@@ -210,7 +210,7 @@ a{color:var(--accent2)}
 <script>
 const $ = id => document.getElementById(id);
 const CAT = JSON.parse($("cat-data").textContent), GORIN = JSON.parse($("gorin-data").textContent);
-const MANGA = { pages: 9, dir: "manga/chapter-1/" };
+const MANGA = { pages: 10, dir: "manga/chapter-1/" };
 
 /* ---------- views ---------- */
 function show(v) {
@@ -315,8 +315,8 @@ let mPage = -1;
 $("mThumbs").innerHTML = Array.from({ length: MANGA.pages }, (_, i) => `<img src="${MANGA.dir}page-0${i}.jpg" data-i="${i}" alt="page ${i}">`).join("");
 function mangaGo(i) {
   mPage = Math.max(0, Math.min(MANGA.pages - 1, i));
-  $("mImg").src = `${MANGA.dir}page-0${mPage}.jpg`; $("mImg").alt = mPage ? `Page ${mPage}` : "Cover";
-  $("mPage").textContent = mPage ? `Page ${mPage} of ${MANGA.pages - 1}` : "Cover";
+  $("mImg").src = `${MANGA.dir}page-0${mPage}.jpg`; $("mImg").alt = mPage === 0 ? "Cover" : mPage === MANGA.pages - 1 ? "Back cover" : `Page ${mPage}`;
+  $("mPage").textContent = mPage === 0 ? "Cover" : mPage === MANGA.pages - 1 ? "Back cover" : `Page ${mPage} of ${MANGA.pages - 2}`;
   document.querySelectorAll("#mThumbs img").forEach((t, j) => t.classList.toggle("on", j === mPage));
 }
 $("mThumbs").onclick = e => { if (e.target.dataset.i) mangaGo(+e.target.dataset.i); };
