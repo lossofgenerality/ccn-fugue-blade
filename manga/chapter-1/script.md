@@ -82,3 +82,5 @@
 23. The notes on the screen coloured by role (Dara, 7 December 2026, 03:16: "colorize the notes as you did in the video and in your papers"). The piano roll on page 2 uses the Fugue Composer's own role colours on its paper ground: subject and answer red, countersubject blue, episode green, free counterpoint ink, cadence amber.
 
 24. Her affiliation (Dara, 7 December 2026, 03:18: "page one you need to add your affiliation with CCN's AI System Programming Lab"). The name tag on page 1 now reads 星野ヌール · HIKARI NOOR HOSHINO, then CCN AIシステムプログラミング研究所 and CCN AI System Programming Laboratory ("Laboratory (Lab is when we talk here)", 03:23). The cover carries the same affiliation under the blurb ("still your affilation missing on pdf on first page", 03:22).
+
+25. The time (Dara, 7 December 2026, 03:25: "so make it 03:00 am so people know that is time"). The opening caption on page 1 now reads "AI System Programming Laboratory. 03:00 am", with 研究所 · 午前三時 below.
