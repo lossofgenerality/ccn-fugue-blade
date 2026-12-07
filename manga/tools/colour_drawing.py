@@ -35,6 +35,15 @@ for x, y in cfg.get('seeds', []):   # white ground enclosed by the figure (betwe
 ground = (np.asarray(m) == 128) & (not cfg.get('keep_ground'))   # keep_ground: a close-up with no white ground
 alpha = Image.fromarray(np.where(ground, 0, 255).astype('uint8')).filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(0.8))
 G = np.asarray(g)
+# clear: inside these polygons (and outside any skin region) the white between hair strands becomes see-through
+if cfg.get('clear'):
+    cm = Image.new('L', (W, H), 0); dc = ImageDraw.Draw(cm)
+    for poly in cfg['clear']: dc.polygon([tuple(p) for p in poly], fill=255)
+    for r in cfg.get('regions', []):
+        if r['map'] == 'skin': dc.polygon([tuple(p) for p in r['poly']], fill=0)
+    cm = np.asarray(cm.filter(ImageFilter.GaussianBlur(2))).astype(float) / 255
+    keep = np.clip((242 - G.astype(float)) / 40, 0, 1)   # white goes, grey fades, dark strands stay
+    alpha = Image.fromarray((np.asarray(alpha).astype(float) * (1 - cm * (1 - keep))).astype('uint8'))
 rgb = lut(MAPS[cfg.get('base', 'lacquer')])[G]
 for r in cfg.get('regions', []):
     mk = Image.new('L', (W, H), 0); ImageDraw.Draw(mk).polygon([tuple(p) for p in r['poly']], fill=255)
